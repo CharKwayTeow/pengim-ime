@@ -1,0 +1,70 @@
+name: Missing character, reading, or Teochew phrase
+description: Report a missing character, colloquial/literary reading, or Teochew phrase
+title: "[Lexicon] "
+labels: ["lexicon"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you for helping improve **pengim-ime**! You don't need to know Git or TSV to suggest new characters or Teochew phrases—just fill out what you know below.
+
+  - type: dropdown
+    id: entry_type
+    attributes:
+      label: Entry type
+      options:
+        - Single character / missing reading (單字或漏收讀音)
+        - Multi-character Teochew phrase (潮語詞彙)
+        - Correction to existing entry (更正現有讀音或字形)
+    validations:
+      required: true
+
+  - type: input
+    id: text
+    attributes:
+      label: Character or phrase (Traditional Chinese preferred / 推薦繁體字)
+      placeholder: "e.g. 囥, 貼, 食飯, 𨑨迌"
+    validations:
+      required: true
+
+  - type: input
+    id: pengim
+    attributes:
+      label: Teochew pronunciation (Peng'im with tone 1-8 if known / 潮拼與聲調)
+      placeholder: "e.g. keng3, dah4, ziah8 bung7"
+    validations:
+      required: true
+
+  - type: checkboxes
+    id: accents
+    attributes:
+      label: Which accent(s) does this apply to? (適用口音)
+      options:
+        - label: All 6 accents (全部六種口音)
+        - label: Chaozhou / 潮州 (dieziu)
+        - label: Shantou / 汕頭 (suantau)
+        - label: Chenghai / 澄海 (tenghai)
+        - label: Raoping / 饒平 (riaupeng)
+        - label: Jieyang / 揭陽 (gekion)
+        - label: Chaoyang / 潮陽 (dioion)
+
+  - type: dropdown
+    id: layer
+    attributes:
+      label: Reading / character layer (文白讀或用字類型，可選)
+      options:
+        - Unspecified / Not sure
+        - C — 白讀 (Colloquial reading)
+        - L — 文讀 (Literary reading)
+        - B — 本字 (Etymological character)
+        - S — 俗字 (Common vernacular form)
+        - J — 借字 (Phonetic loan / borrowed character)
+        - H — 訓讀 (Semantic reading)
+        - F — 合音 (Fused contraction)
+        - T — 臺語 (Taiwanese / Hokkien convention)
+
+  - type: textarea
+    id: context
+    attributes:
+      label: Meaning, example usage, or dictionary reference (釋義、例句或出處)
+      placeholder: "e.g. Meaning: to hide / put away. Example: 囥起來. Reference: 《新潮汕字典》 / native speaker."

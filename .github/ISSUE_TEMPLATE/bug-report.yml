@@ -1,0 +1,34 @@
+name: Bug report
+description: Report a schema, spelling, build, or platform issue
+title: "[Bug] "
+labels: ["bug"]
+body:
+  - type: dropdown
+    id: platform
+    attributes:
+      label: Platform & Rime client
+      options:
+        - Windows (Weasel / 小狼毫)
+        - macOS (Squirrel / 鼠鬚管)
+        - macOS (Fcitx5-macOS)
+        - Linux (Fcitx5-Rime / IBus-Rime)
+        - Android (Fcitx5-Android + Rime plugin)
+        - Android (Trime / 同文)
+        - iOS (Hamster / 仓输入法 / 元书输入法)
+        - Build / Validation scripts
+    validations:
+      required: true
+
+  - type: input
+    id: schema
+    attributes:
+      label: Schema ID and release version
+      placeholder: "e.g. dieziu_60, v0.1.0"
+
+  - type: textarea
+    id: description
+    attributes:
+      label: What happened vs. what you expected?
+      placeholder: "Describe the input you typed, the candidates/comments shown, and what you expected instead."
+    validations:
+      required: true

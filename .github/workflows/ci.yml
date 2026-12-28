@@ -1,0 +1,50 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  validate-and-build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Validate canonical TSV and JSON configs
+        run: python3 scripts/validate.py
+
+      - name: Run unit and integration tests
+        run: python3 -m unittest discover -s scripts/tests -v
+
+      - name: Build Rime schemas, dictionaries, and release ZIPs
+        run: python3 scripts/build.py --release --version ci-build
+
+      - name: Verify generated YAML syntax with PyYAML
+        run: |
+          python3 -m pip install --quiet pyyaml
+          python3 - << 'EOF'
+          import pathlib, yaml
+
+          rime_dir = pathlib.Path("dist/rime")
+          for path in sorted(rime_dir.glob("*.schema.yaml")):
+              data = yaml.safe_load(path.read_text(encoding="utf-8"))
+              assert isinstance(data, dict) and "schema" in data, f"Bad schema YAML: {path}"
+
+          custom = yaml.safe_load((rime_dir / "default.custom.yaml").read_text(encoding="utf-8"))
+          assert isinstance(custom, dict) and "patch" in custom, "Bad default.custom.yaml"
+
+          for path in sorted(rime_dir.glob("*.dict.yaml")):
+              text = path.read_text(encoding="utf-8")
+              header_part = text.split("\n...\n", 1)[0]
+              header = yaml.safe_load(header_part)
+              assert isinstance(header, dict) and "name" in header, f"Bad dict header: {path}"
+
+          print("All generated YAML files parsed cleanly with PyYAML.")
+          EOF

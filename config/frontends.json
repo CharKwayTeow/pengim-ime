@@ -1,0 +1,212 @@
+{
+  "frontends": [
+    {
+      "id": "pengim",
+      "suffix": "",
+      "zh_name": "潮語拼音",
+      "en_name": "Teochew Peng'im (dieghv)",
+      "description": "潮語拼音輸入方案（改編自 kahaani/dieghv）",
+      "coda_style": "pk",
+      "transform_algebra": [],
+      "extra_algebra": [
+        "# 兼容漢語拼音的拼寫習慣",
+        "derive/au/ao/",
+        "# 顎化聲母",
+        "derive/zi/ji/",
+        "derive/ci/qi/",
+        "derive/si/xi/",
+        "# 便捷鍵",
+        "derive/ng/f/",
+        "# 允許省略音節尾的鼻化符號",
+        "derive/^(.+)n$/$1/",
+        "# 允許省略音節尾的喉塞符號",
+        "derive/^(.+)h$/$1/",
+        "# 首字母簡拼",
+        "abbrev/^([a-z]).+$/$1/",
+        "# 聲母簡拼",
+        "abbrev/^(bh).+$/$1/",
+        "abbrev/^(gh).+$/$1/",
+        "abbrev/^(ng).+$/$1/"
+      ],
+      "preedit_format": [
+        "xform/f/ng/"
+      ],
+      "comment_format": [
+        "xform/n(\\d)/ⁿ$1/",
+        "xlit/12345678/¹²³⁴⁵⁶⁷⁸/",
+        "xlit/LCBSJHFT/文白本俗借訓合臺/",
+        "xlit/()/【】/"
+      ]
+    },
+    {
+      "id": "gd60",
+      "suffix": "_60",
+      "zh_name": "省教潮拼",
+      "en_name": "1960 Guangdong Peng'im",
+      "description": "採用1960年9月廣東省教育行政部門公佈的《潮州話拼音方案》，方案中的 ê 在打字時用 ee 或 v 替代",
+      "coda_style": "bg_ee",
+      "transform_algebra": [
+        "xform/p$/b/",
+        "xform/k$/g/",
+        "xform/au/ao/",
+        "xform/e/ee/",
+        "xform/v/e/",
+        "xform/(^|[^aeiou])ng(h?)$/$1en$2/"
+      ],
+      "extra_algebra": [
+        "# 顎化聲母",
+        "derive/zi/ji/",
+        "derive/ci/qi/",
+        "derive/si/xi/",
+        "# 便捷鍵",
+        "derive/ee/v/",
+        "derive/ng/f/",
+        "# 允許省略音節尾的喉塞符號",
+        "derive/^(.+)h$/$1/",
+        "# 允許省略音節尾的鼻化符號",
+        "derive/^(.+)n$/$1/",
+        "# 首字母簡拼",
+        "abbrev/^([a-z]).+$/$1/",
+        "# 首音素簡拼",
+        "abbrev/^(bh).+$/$1/",
+        "abbrev/^(gh).+$/$1/",
+        "abbrev/^(ng).+$/$1/",
+        "abbrev/^(ee).+$/$1/"
+      ],
+      "preedit_format": [
+        "xform/ee/ê/",
+        "xform/v/ê/",
+        "xform/f/ng/"
+      ],
+      "comment_format": [
+        "xform/p(\\d)/b$1/",
+        "xform/k(\\d)/g$1/",
+        "xform/au/ao/",
+        "xform/e/ê/",
+        "xform/v/e/",
+        "xform/(\\<|[bcdfghklmnprstz])ng(h?)(\\d)/$1en$2$3/",
+        "xlit/12345678/¹²³⁴⁵⁶⁷⁸/",
+        "xlit/LCBSJHFT/文白本俗借訓合臺/",
+        "xlit/()/【】/"
+      ]
+    },
+    {
+      "id": "mtr",
+      "suffix": "_mtr",
+      "zh_name": "潮語羅馬字",
+      "en_name": "Modern Teochew Romanization (MTR)",
+      "description": "採用海墘閩語論壇的「現代潮語羅馬字」（MTR）",
+      "coda_style": "pk",
+      "transform_algebra": [
+        "xform/^p/ph/",
+        "xform/^t/th/",
+        "xform/^k/kh/",
+        "xform/^b([^h])/p$1/",
+        "xform/^d/t/",
+        "xform/^g([^h])/k$1/",
+        "xform/^bh/b/",
+        "xform/^gh/g/",
+        "xform/^z/ts/",
+        "xform/^c/tsh/",
+        "xform/^r/j/",
+        "xform/v/ur/"
+      ],
+      "extra_algebra": [
+        "# 便捷鍵",
+        "derive/ur/v/",
+        "derive/ng/f/",
+        "derive/ts/c/",
+        "# 允許省略音節尾的鼻化符號",
+        "derive/^(.+)n$/$1/",
+        "# 允許省略音節尾的喉塞符號",
+        "derive/^(.+)h$/$1/",
+        "# 首字母簡拼",
+        "abbrev/^([a-z]).+$/$1/",
+        "# 首音素簡拼",
+        "abbrev/^(ph).+$/$1/",
+        "abbrev/^(th).+$/$1/",
+        "abbrev/^(kh).+$/$1/",
+        "abbrev/^(ng).+$/$1/",
+        "abbrev/^(ts).+$/$1/",
+        "abbrev/^(tsh).+$/$1/",
+        "abbrev/^(ch).+$/$1/",
+        "abbrev/^(ur).+$/$1/"
+      ],
+      "preedit_format": [
+        "xform/v/ur/",
+        "xform/f/ng/",
+        "xform/c/ts/"
+      ],
+      "comment_format": [
+        "xform/\\<p/ph/",
+        "xform/\\<t/th/",
+        "xform/\\<k/kh/",
+        "xform/\\<b([^h])/p$1/",
+        "xform/\\<d/t/",
+        "xform/\\<g([^h])/k$1/",
+        "xform/\\<bh/b/",
+        "xform/\\<gh/g/",
+        "xform/\\<z/ts/",
+        "xform/\\<c/tsh/",
+        "xform/\\<r/j/",
+        "xform/v/ur/",
+        "xform/n(\\d)/ⁿ$1/",
+        "xlit/12345678/¹²³⁴⁵⁶⁷⁸/",
+        "xlit/LCBSJHFT/文白本俗借訓合臺/",
+        "xlit/()/【】/"
+      ]
+    },
+    {
+      "id": "ggn",
+      "suffix": "_ggn",
+      "zh_name": "家己人潮拼",
+      "en_name": "Gaginang Peng'im",
+      "description": "採用家己人（Gaginang）潮拼方案，eu 可用 v 替代",
+      "coda_style": "pk",
+      "transform_algebra": [
+        "xform/^c/ch/",
+        "xform/^z/j/",
+        "xform/^r/y/",
+        "xform/au/ao/",
+        "xform/v/eu/",
+        "xform/(^|[^aeiou])ng(h?)$/$1en$2/"
+      ],
+      "extra_algebra": [
+        "# 顎化聲母",
+        "derive/ji/zi/",
+        "derive/chi/qi/",
+        "derive/si/xi/",
+        "# 便捷鍵",
+        "derive/eu/v/",
+        "derive/ng/f/",
+        "# 允許省略音節尾的喉塞符號",
+        "derive/^(.+)h$/$1/",
+        "# 允許省略音節尾的鼻化符號",
+        "derive/^(.+)n$/$1/",
+        "# 首字母簡拼",
+        "abbrev/^([a-z]).+$/$1/",
+        "# 首音素簡拼",
+        "abbrev/^(bh).+$/$1/",
+        "abbrev/^(gh).+$/$1/",
+        "abbrev/^(ng).+$/$1/",
+        "abbrev/^(ch).+$/$1/"
+      ],
+      "preedit_format": [
+        "xform/v/eu/",
+        "xform/f/ng/"
+      ],
+      "comment_format": [
+        "xform/\\<c/ch/",
+        "xform/\\<z/j/",
+        "xform/\\<r/y/",
+        "xform/au/ao/",
+        "xform/v/eu/",
+        "xform/n(\\d)/ⁿ$1/",
+        "xform/(\\<|[bcdfghjklmnpqrstwyz])ng(h?)(\\d)/$1en$2$3/",
+        "xlit/12345678/¹²³⁴⁵⁶⁷⁸/",
+        "xlit/LCBSJHFT/文白本俗借訓合臺/",
+        "xlit/()/【】/"
+      ]
+    }
+  ]
+}

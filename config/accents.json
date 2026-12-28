@@ -1,0 +1,52 @@
+{
+  "accents": [
+    {
+      "id": "dieziu",
+      "zh_name": "潮州",
+      "en_name": "Chaozhou",
+      "coda_mergers": [
+        ["am", "ang"],
+        ["ap", "ak"],
+        ["em", "eng"],
+        ["ep", "ek"],
+        ["im", "ing"],
+        ["ip", "ik"]
+      ]
+    },
+    {
+      "id": "suantau",
+      "zh_name": "汕頭",
+      "en_name": "Shantou",
+      "coda_mergers": [
+        ["am", "ang"],
+        ["ap", "ak"],
+        ["im", "ing"],
+        ["ip", "ik"]
+      ]
+    },
+    {
+      "id": "tenghai",
+      "zh_name": "澄海",
+      "en_name": "Chenghai",
+      "coda_mergers": []
+    },
+    {
+      "id": "riaupeng",
+      "zh_name": "饒平",
+      "en_name": "Raoping",
+      "coda_mergers": []
+    },
+    {
+      "id": "gekion",
+      "zh_name": "揭陽",
+      "en_name": "Jieyang",
+      "coda_mergers": []
+    },
+    {
+      "id": "dioion",
+      "zh_name": "潮陽",
+      "en_name": "Chaoyang",
+      "coda_mergers": []
+    }
+  ]
+}
