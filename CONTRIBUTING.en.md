@@ -60,9 +60,13 @@ Maintainers will verify the Peng'im spelling/tone and add it to `data/*.tsv`.
    python3 -m unittest discover -s scripts/tests -v
    ```
 
-6. **Build and test locally in Rime (recommended for schema/lexicon changes):**
+6. **Build and inspect locally (recommended for schema/lexicon changes):**
    ```bash
    python3 scripts/build.py
+   # Preview a reading across all 4 frontends and 6 accents
+   python3 scripts/lookup.py preview "ziah8 bung7" --layer C,B --all-accents
+   # Review a semantic diff of your changes against main
+   python3 scripts/lookup.py diff --git origin/main
    ```
    Copy the generated `dist/rime/*.yaml` files into your Rime user folder, click **Redeploy**, and test typing your new entries.
 

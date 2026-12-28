@@ -1,98 +1,109 @@
 {
   "totals": {
-    "unique_chars": 7496,
-    "canonical_char_rows": 11527,
-    "unique_phrases": 162,
-    "canonical_phrase_rows": 245,
-    "chars_in_all_accents": 7492,
-    "phrases_in_all_accents": 157,
+    "unique_chars": 13284,
+    "canonical_char_rows": 21579,
+    "unique_phrases": 2803,
+    "canonical_phrase_rows": 4039,
+    "chars_in_all_accents": 13281,
+    "phrases_in_all_accents": 2797,
     "accents": 6,
     "frontends": 4,
-    "rime_schemas": 24
+    "tone_modes": 2,
+    "rime_schemas": 48
   },
   "per_accent": [
     {
       "id": "dieziu",
       "zh_name": "潮州",
       "en_name": "Teochew",
-      "unique_chars": 7495,
-      "char_readings": 8608,
-      "unique_phrases": 162,
-      "phrase_readings": 166
+      "unique_chars": 13283,
+      "char_readings": 16644,
+      "unique_phrases": 2803,
+      "phrase_readings": 2849
     },
     {
       "id": "suantau",
       "zh_name": "汕頭",
       "en_name": "Swatow",
-      "unique_chars": 7495,
-      "char_readings": 8640,
-      "unique_phrases": 161,
-      "phrase_readings": 165
+      "unique_chars": 13283,
+      "char_readings": 16672,
+      "unique_phrases": 2802,
+      "phrase_readings": 2848
     },
     {
       "id": "tenghai",
       "zh_name": "澄海",
       "en_name": "Tenghai",
-      "unique_chars": 7492,
-      "char_readings": 8583,
-      "unique_phrases": 157,
-      "phrase_readings": 161
+      "unique_chars": 13281,
+      "char_readings": 16607,
+      "unique_phrases": 2797,
+      "phrase_readings": 2843
     },
     {
       "id": "riaupeng",
       "zh_name": "饒平",
       "en_name": "Jaopeng",
-      "unique_chars": 7492,
-      "char_readings": 8591,
-      "unique_phrases": 157,
-      "phrase_readings": 161
+      "unique_chars": 13281,
+      "char_readings": 16624,
+      "unique_phrases": 2797,
+      "phrase_readings": 2843
     },
     {
       "id": "gekion",
       "zh_name": "揭陽",
       "en_name": "Kityang",
-      "unique_chars": 7493,
-      "char_readings": 8592,
-      "unique_phrases": 157,
-      "phrase_readings": 161
+      "unique_chars": 13282,
+      "char_readings": 16617,
+      "unique_phrases": 2797,
+      "phrase_readings": 2843
     },
     {
       "id": "dioion",
       "zh_name": "潮陽",
       "en_name": "Teoyeo",
-      "unique_chars": 7493,
-      "char_readings": 8589,
-      "unique_phrases": 157,
-      "phrase_readings": 161
+      "unique_chars": 13282,
+      "char_readings": 16613,
+      "unique_phrases": 2797,
+      "phrase_readings": 2843
     }
   ],
   "by_source": {
     "characters": {
       "community": 28,
       "dieghv": 11311,
-      "dieghv-ext": 188
+      "dieghv-ext": 188,
+      "hokkien-writing": 333,
+      "lpc": 46,
+      "openteochew": 9673
     },
     "phrases": {
       "community": 109,
-      "dieghv-ext": 136
+      "dieghv-ext": 136,
+      "hokkien-writing": 260,
+      "lpc": 48,
+      "openteochew": 3486
     }
   },
   "by_layer": {
     "characters": {
-      "(unmarked)": 11492,
-      "C": 31,
-      "B": 9,
-      "S": 1,
-      "H": 2,
-      "J": 1,
-      "L": 2
+      "(unmarked)": 21511,
+      "C": 33,
+      "B": 12,
+      "T": 12,
+      "S": 10,
+      "J": 4,
+      "H": 7,
+      "L": 3,
+      "F": 2
     },
     "phrases": {
-      "C": 109,
-      "(unmarked)": 136,
-      "T": 2,
-      "J": 1,
-      "B": 2
+      "(unmarked)": 3658,
+      "C": 370,
+      "B": 4,
+      "T": 3,
+      "J": 4,
+      "F": 3,
+      "H": 3
     }
   }
 }

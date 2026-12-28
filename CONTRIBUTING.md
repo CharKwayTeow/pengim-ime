@@ -60,9 +60,13 @@
    python3 -m unittest discover -s scripts/tests -v
    ```
 
-6. **本地編譯並在 Rime 中實測（推薦）：**
+6. **本地編譯與輔助檢視（推薦）：**
    ```bash
    python3 scripts/build.py
+   # 預覽新讀音在四種前端與六種口音的呈現效果
+   python3 scripts/lookup.py preview "ziah8 bung7" --layer C,B --all-accents
+   # 檢視本次修改相對於 main 的語意 Diff
+   python3 scripts/lookup.py diff --git origin/main
    ```
    將生成的 `dist/rime/*.yaml` 複製至您的 Rime 用戶資料夾，點選「重新部署」後實際試打新增的字詞。
 

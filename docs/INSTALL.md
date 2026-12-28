@@ -8,10 +8,10 @@
 
 - **單口音壓縮包（推薦大多數用戶）：** 下載 `pengim-ime-<版本>-<口音>.zip`，例如：
   - `dieziu`（潮州）、`suantau`（汕頭）、`tenghai`（澄海）、`riaupeng`（饒平）、`gekion`（揭陽）、`dioion`（潮陽）
-  - 內含該口音詞典、全部 4 種拼寫方案（潮語拼音、省教潮拼、潮語羅馬字、家己人潮拼）以及一份預設的 `default.custom.yaml`。
+  - 內含該口音詞典、全部 4 種拼寫方案的**標準（免調）版**與 **`*_tone`（帶調）版**（共 8 個方案），以及一份預設的 `default.custom.yaml`。
 - **全部六口音合集：** 下載 `pengim-ime-<版本>-all.zip`，一次取得所有口音方案。
 
-> **若您原本已經在使用其他 Rime 方案**（例如「霧凇拼音 `rime-ice`」或「萬象拼音 `rime-wanxiang`」）：**切勿覆蓋**原有的 `default.custom.yaml`！只需複製壓縮包內的 `*.dict.yaml` 與 `*.schema.yaml`，再手動將欲啟用的方案代號（例如 `- schema: dieziu`）加入您原本的 `default.custom.yaml` 下的 `patch: schema_list:` 即可。
+> **若您原本已經在使用其他 Rime 方案**（例如「霧凇拼音 `rime-ice`」或「萬象拼音 `rime-wanxiang`」）：**切勿覆蓋**原有的 `default.custom.yaml`！只需複製壓縮包內的 `*.dict.yaml` 與 `*.schema.yaml`，再手動將欲啟用的方案代號（例如 `- schema: dieziu` 或 `- schema: dieziu_tone`）加入您原本的 `default.custom.yaml` 下的 `patch: schema_list:` 即可。
 
 ---
 
@@ -64,6 +64,7 @@
 
 ## 3. 日常打字小技巧
 
+- **選填數字聲調輸入（`*_tone` 帶調方案）：** 標準方案（如 `dieziu`、`dieziu_60`）預設免輸聲調，數字鍵 `1–9` 永遠用於選字；若想以聲調精準篩選同音字（如打 `die5`、`ziah8 bung7`），按 `Ctrl + `` ` `` 或 `F4` 切換至對應的 `*_tone`（帶調）方案即可。在帶調方案中聲調仍可省略；不輸聲調時可用空白鍵選第一項、方向鍵選字，或先按 `'` 再按數字鍵選字。
 - **普通話拼音反查潮州音：** 按 `` ` `` 鍵後輸入普通話拼音（如 `` `chao ``），候選詞旁會顯示對應的潮拼讀音與聲調。
 - **繁簡切換：** 按 `Ctrl + `` ` `` 或 `F4`，切換 `漢字／汉字`。
 - **常用簡拼與快捷輸入（以潮語拼音為例）：**

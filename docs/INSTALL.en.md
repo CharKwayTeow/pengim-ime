@@ -6,7 +6,7 @@
 
 ## 1. Choose Your Download Bundle
 
-- **Single accent (recommended for most users):** Download `pengim-ime-<version>-<accent>.zip` (`dieziu` 潮州, `suantau` 汕頭, `tenghai` 澄海, `riaupeng` 饒平, `gekion` 揭陽, or `dioion` 潮陽). Contains that accent's dictionary + all 4 spelling frontends (`潮語拼音`, `省教潮拼`, `潮語羅馬字`, `家己人潮拼`) + a ready `default.custom.yaml`.
+- **Single accent (recommended for most users):** Download `pengim-ime-<version>-<accent>.zip` (`dieziu` 潮州, `suantau` 汕頭, `tenghai` 澄海, `riaupeng` 饒平, `gekion` 揭陽, or `dioion` 潮陽). Contains that accent's dictionary + all 4 spelling frontends in both **standard (toneless)** and **`*_tone` (optional tone-number)** variants (8 schemas) + a ready `default.custom.yaml`.
 - **All accents:** Download `pengim-ime-<version>-all.zip` if you want all 6 accents installed together.
 
 > **Important if you already use other Rime schemas** (such as `rime-ice` / 霧凇拼音 or `rime-wanxiang` / 萬象拼音): do **not** overwrite your existing `default.custom.yaml`! Copy only the `*.dict.yaml` and `*.schema.yaml` files, then add the schema IDs you want (e.g., `- schema: dieziu`) into your existing `default.custom.yaml` under `patch: schema_list:`.
@@ -62,6 +62,7 @@
 
 ## 3. Tips for Daily Typing
 
+- **Optional tone-number input (`*_tone` schemas):** Standard schemas (e.g., `dieziu`, `dieziu_60`) are toneless so number keys `1–9` always pick candidates immediately. If you want to filter homophones by tone (`1–8`, e.g., `die5`, `ziah8 bung7`), press `Ctrl + `` ` `` or `F4` and switch to the matching `*_tone` schema (e.g., `dieziu_tone`). In `*_tone` schemas, tones are optional; to select a candidate without entering a tone digit, use `Space` (#1), arrow keys, or type `'` followed by a number key.
 - **Reverse lookup with Mandarin Pinyin:** Type `` ` `` followed by Mandarin Pinyin (e.g., `` `chao ``) to look up a character's Teochew Peng'im reading.
 - **Traditional / Simplified switch:** Press `Ctrl + `` ` `` or `F4` and toggle `漢字 / 汉字`.
 - **Shortcuts in `潮語拼音` (`<accent>`):**
