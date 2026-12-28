@@ -1,115 +1,246 @@
 phrase	pengim	accents	layer	weight	source	note
-交代	gau1 dai3	dieziu,suantau			dieghv-ext	
-什麼	sim6 moh4	dieziu,suantau			dieghv-ext	
-什麽	sim6 moh4	dieziu,suantau			dieghv-ext	
-傢俬	ge1 si1	dieziu,suantau			dieghv-ext	
-先生	sing1 sen1	dieziu,suantau			dieghv-ext	
-剎車	sap8 cia1	dieziu,suantau			dieghv-ext	
-卵仁	nvng6 ring5	dieziu,suantau			dieghv-ext	
-地豆	di7 dau7	dieziu,suantau			dieghv-ext	
-家己	ga1 gi7	dieziu,suantau			dieghv-ext	
-家己人	ga1 gi7 nang5	dieziu,suantau			dieghv-ext	
-尾翼	bhue2 iah8	dieziu,suantau			dieghv-ext	
-工夫茶	gang1 hu1 de5	dieziu,suantau			dieghv-ext	
-工課	kang1 kue3	dieziu,suantau			dieghv-ext	
-師父	sai1 be6	dieziu,suantau			dieghv-ext	
-弓蕉	geng1 zie1	dieziu			dieghv-ext	
-弓蕉	geng1 zio1	suantau			dieghv-ext	
-得罪	dik4 zo6	dieziu,suantau			dieghv-ext	
+下晝	e6 diu6	all	C	150	community	下午
+乜個	meh4 gai5	gekion	C	200	community	什麼
+乜個	mih4 gai5	all,-gekion	C	200	community	什麼
+交代	gau1 dai3	all			dieghv-ext	
+什麼	sim6 moh4	all,-tenghai			dieghv-ext	
+什麼	sing6 moh4	tenghai			dieghv-ext	
+什麽	sim6 moh4	all,-tenghai			dieghv-ext	
+什麽	sing6 moh4	tenghai			dieghv-ext	
+今旦	gim1 dang3	all,-tenghai	C	150	community	今天
+今旦	ging1 dang3	tenghai	C	150	community	今天
+你好	lu2 ho2	dioion	C	150	community	日常寫法
+你好	lv2 ho2	all,-dioion	C	150	community	日常寫法
+個物	gai5 mueh8	all	C	150	community	東西
+做呢	zo3 ni5	all	C	200	community	怎麼、為什麼
+傢俬	ge1 si1	all			dieghv-ext	
+先生	sing1 sen1	all			dieghv-ext	
+免客氣	miang2 keh4 ki3	all,-dieziu	C	150	community	不客氣
+免客氣	mieng2 keh4 ki3	dieziu	C	150	community	不客氣
+內底	lai6 doi2	all	C	150	community	裡面
+剎車	sak8 cia1	tenghai			dieghv-ext	
+剎車	sap8 cia1	all,-tenghai			dieghv-ext	
+勿愛	mai3 ain3	all	C	150	community	不要
+卵仁	nng6 reng5	gekion			dieghv-ext	
+卵仁	nng6 ring5	riaupeng,dioion			dieghv-ext	
+卵仁	nvng6 ring5	dieziu,suantau,tenghai			dieghv-ext	
+呾話	dan3 ue7	all	C	200	community	說話
+唔該	m6 gai1	all	C	150	community	勞駕、謝謝
+地豆	di7 dau7	all			dieghv-ext	
+外口	ghua7 kau2	all	C	150	community	外面
+多謝	do1 sia7	all	C	200	community	謝謝
+失禮	sek4 li2	gekion	C	150	community	不好意思、失禮
+失禮	sik4 li2	dioion	C	150	community	不好意思、失禮
+失禮	sik4 loi2	dieziu,suantau,tenghai,riaupeng	C	150	community	不好意思、失禮
+好睇	ho2 tain2	gekion,dioion	C	200	community	好看
+好睇	ho2 toin2	dieziu,suantau,tenghai,riaupeng	C	200	community	好看
+孬睇	mo2 tain2	gekion,dioion	C	150	community	難看
+孬睇	mo2 toin2	dieziu,suantau,tenghai,riaupeng	C	150	community	難看
+家己	ga1 gi7	all			dieghv-ext	
+家己人	ga1 gi7 nang5	all			dieghv-ext	
+尾翼	bhue2 iah8	all			dieghv-ext	
+工夫茶	gang1 hu1 de5	all			dieghv-ext	
+工課	kang1 kue3	all			dieghv-ext	
+師父	sai1 be6	all			dieghv-ext	
+底個	di7 gai5	all	C	150	community	哪個、誰
+底塊	di7 go3	all	C	200	community	哪裡
+弓蕉	geng1 zie1	dieziu,tenghai			dieghv-ext	
+弓蕉	geng1 zio1	suantau,riaupeng,gekion,dioion			dieghv-ext	
+得罪	dek4 zo6	gekion			dieghv-ext	
+得罪	dik4 zo6	all,-gekion			dieghv-ext	
 手䘼	ciu2 ng2	suantau			dieghv-ext	
 手䘼	ciu2 ung2	dieziu			dieghv-ext	
-新婦	sim1 bu6	dieziu,suantau			dieghv-ext	
-明年	me5 ni5	dieziu,suantau			dieghv-ext	
-曼谷	mang6 gok8	dieziu,suantau			dieghv-ext	
-杠杆	gong3 hang2	dieziu,suantau			dieghv-ext	
-橄欖	gan1 na2	dieziu,suantau			dieghv-ext	
-欖仁	lam2 ring5	dieziu			dieghv-ext	
-欖仁	nam2 ring5	suantau			dieghv-ext	
-歇乏	hiah4 hek8	dieziu,suantau			dieghv-ext	
-歇假	hiah4 gia2	dieziu,suantau			dieghv-ext	
-歇夜	hiah4 me5	dieziu,suantau			dieghv-ext	
-歌冊	gua1 ceh4	dieziu,suantau			dieghv-ext	
-沙茶	sa1 de5	dieziu,suantau			dieghv-ext	
-沙𧌊	sua1 me1	dieziu,suantau			dieghv-ext	
-流鼻	lau5 pin7	dieziu,suantau			dieghv-ext	
-漱齒	ciu3 ki2	dieziu,suantau			dieghv-ext	
+拍字	pah4 ri7	all	C	200	community	打字
+揭陽	gek4 ion5	gekion	C	200	community	
+揭陽	gik4 ien5	dieziu,tenghai	C	200	community	
+揭陽	gik4 ion5	suantau,riaupeng,dioion	C	200	community	
+新婦	sim1 bu6	all,-tenghai			dieghv-ext	
+新婦	sing1 bu6	tenghai			dieghv-ext	
+早起	za2 ki2	all	C	150	community	早上
+明年	me5 ni5	all			dieghv-ext	
+明旦	meng5 dang3	all	C	150	community	明天
+昨昏	za2 hung1	all	C	150	community	昨天
+暗冥	am3 meng5	all,-tenghai	C	150	community	晚上
+暗冥	ang3 meng5	tenghai	C	150	community	晚上
+曼谷	mang6 gok8	all			dieghv-ext	
+會曉	oi6 hiau2	suantau,riaupeng,gekion,dioion	C	200	community	懂得、會
+會曉	oi6 hiou2	dieziu,tenghai	C	200	community	懂得、會
+有閒	u6 ain5	gekion,dioion	C	150	community	有空
+有閒	u6 oin5	dieziu,suantau,tenghai,riaupeng	C	150	community	有空
+杠杆	gong3 hang2	all			dieghv-ext	
+查埔	da1 bou1	all	C,T	150	community	男人
+查某	da1 bhou2	all	C,T	150	community	女人
+橄欖	gan1 na2	all			dieghv-ext	
+欖仁	lam2 ring5	dieziu,riaupeng			dieghv-ext	
+欖仁	nam2 reng5	gekion			dieghv-ext	
+欖仁	nam2 ring5	suantau,dioion			dieghv-ext	
+欖仁	nang2 ring5	tenghai			dieghv-ext	
+歇乏	hiah4 hek8	all			dieghv-ext	
+歇假	hiah4 gia2	all			dieghv-ext	
+歇夜	hiah4 me5	all			dieghv-ext	
+歌冊	gua1 ceh4	all			dieghv-ext	
+水墘	zui2 gin5	all	C	150	community	水邊
+汕頭	suan3 tau5	all	C	200	community	
+汝好	lu2 ho2	dioion	C	200	community	你好
+汝好	lv2 ho2	all,-dioion	C	200	community	你好
+沙茶	sa1 de5	all			dieghv-ext	
+沙𧌊	sua1 me1	all			dieghv-ext	
+流鼻	lau5 pin7	all			dieghv-ext	
+滷鵝	lou2 gho5	all	C	150	community	
+漱齒	ciu3 ki2	all			dieghv-ext	
+潮州	die5 ziu1	dieziu,tenghai	C	200	community	
+潮州	dio5 ziu1	suantau,riaupeng,gekion,dioion	C	200	community	
+潮州話	die5 ziu1 ue7	dieziu,tenghai	C	200	community	
+潮州話	dio5 ziu1 ue7	suantau,riaupeng,gekion,dioion	C	200	community	
+潮汕	die5 suan3	dieziu,tenghai	C	200	community	
+潮汕	dio5 suan3	suantau,riaupeng,gekion,dioion	C	200	community	
 潮語	die5 ghv2	dieziu,tenghai			dieghv-ext	
 潮語	dio5 ghu2	dioion			dieghv-ext	
 潮語	dio5 ghv2	suantau,riaupeng,gekion			dieghv-ext	
-烏欖	ou1 lam2	dieziu			dieghv-ext	
-烏欖	ou1 nam2	suantau			dieghv-ext	
-煩惱	huang5 lo2	suantau			dieghv-ext	
-煩惱	huang5 nau2	suantau			dieghv-ext	
+潮陽	die5 ien5	dieziu,tenghai	C	200	community	
+潮陽	dio5 ion5	suantau,riaupeng,gekion,dioion	C	200	community	
+澄海	teng5 hai2	all	C	200	community	
+炒粿條	ca2 gue2 diau5	suantau,riaupeng,gekion,dioion	C	200	community	
+炒粿條	ca2 gue2 diou5	dieziu,tenghai	C	200	community	
+烏欖	ou1 lam2	dieziu,riaupeng			dieghv-ext	
+烏欖	ou1 nam2	suantau,gekion,dioion			dieghv-ext	
+烏欖	ou1 nang2	tenghai			dieghv-ext	
+無愛	bho5 ain3	all	C	200	community	不要
+無相干	bho5 sie1 gang1	dieziu,tenghai	C	150	community	沒關係
+無相干	bho5 sio1 gang1	suantau,riaupeng,gekion,dioion	C	150	community	沒關係
+無變	bho5 biang3	all,-dieziu	C	200	community	沒辦法
+無變	bho5 bieng3	dieziu	C	200	community	沒辦法
+無閒	bho5 ain5	gekion,dioion	C	150	community	沒空、忙
+無閒	bho5 oin5	dieziu,suantau,tenghai,riaupeng	C	150	community	沒空、忙
+煩惱	huang5 lo2	all,-dieziu			dieghv-ext	
+煩惱	huang5 nau2	all,-dieziu			dieghv-ext	
 煩惱	hueng5 lo2	dieziu			dieghv-ext	
 煩惱	hueng5 nau2	dieziu			dieghv-ext	
-牡丹	bhou2 duan1	dieziu,suantau			dieghv-ext	
-狀元	zo6 nguang5	suantau			dieghv-ext	
+牛肉丸	ghu5 nek8 in5	all	C	200	community	
+牡丹	bhou2 duan1	all			dieghv-ext	
+狀元	zo6 nguang5	all,-dieziu			dieghv-ext	
 狀元	zo6 ngueng5	dieziu			dieghv-ext	
-現在	hing7 zai6	dieziu,suantau			dieghv-ext	
-生菇	sen1 gou1	dieziu,suantau			dieghv-ext	
-番梨	huang1 lai5	suantau			dieghv-ext	
+現在	hing7 zai6	all			dieghv-ext	
+生菇	sen1 gou1	all			dieghv-ext	
+番梨	huang1 lai5	all,-dieziu			dieghv-ext	
 番梨	hueng1 lai5	dieziu			dieghv-ext	
-番葛	hung1 guah4	dieziu,suantau			dieghv-ext	
-盪嘴	dvng6 cui3	dieziu,suantau			dieghv-ext	
-目仁	mak8 ring5	dieziu,suantau			dieghv-ext	
-目屎	mak8 sai2	dieziu,suantau			dieghv-ext	
-相借問	sie1 zieh4 mung7	dieziu			dieghv-ext	
+番葛	hung1 guah4	all			dieghv-ext	
+白糜	beh8 mue5	all	C	150	community	白粥
+盪嘴	dng6 cui3	riaupeng,gekion,dioion			dieghv-ext	
+盪嘴	dvng6 cui3	dieziu,suantau,tenghai			dieghv-ext	
+目仁	mak8 reng5	gekion			dieghv-ext	
+目仁	mak8 ring5	all,-gekion			dieghv-ext	
+目屎	mak8 sai2	all			dieghv-ext	
+相借問	sie1 zieh4 mung7	dieziu,tenghai			dieghv-ext	
+相借問	sio1 zioh4 mng7	riaupeng,gekion,dioion			dieghv-ext	
 相借問	sio1 zioh4 mung7	suantau			dieghv-ext	
-相共	sie1 gang7	dieziu			dieghv-ext	
-相共	sio1 gang7	suantau			dieghv-ext	
-相罵	sie1 me7	dieziu			dieghv-ext	
-相罵	sio1 me7	suantau			dieghv-ext	
-相輔	sie1 hu6	dieziu			dieghv-ext	
-相輔	sio1 hu6	suantau			dieghv-ext	
-相輸	sie1 su1	dieziu			dieghv-ext	
-相輸	sio1 su1	suantau			dieghv-ext	
-石叻	sik8 lak8	dieziu,suantau			dieghv-ext	
-石榴	sieh8 liu5	dieziu			dieghv-ext	
-石榴	sioh8 liu5	suantau			dieghv-ext	
-私家	sai1 kia1	dieziu,suantau			dieghv-ext	
-私家	sv1 ge1	dieziu,suantau			dieghv-ext	
-穀雨	gok4 u2	dieziu,suantau			dieghv-ext	
-積惡	zek4 ak4	dieziu,suantau			dieghv-ext	
-節令	zoih4 leng6	dieziu,suantau			dieghv-ext	
-節氣	zoih4 ki3	dieziu,suantau			dieghv-ext	
-粉纖	hung2 ciam1	suantau			dieghv-ext	
+相共	sie1 gang7	dieziu,tenghai			dieghv-ext	
+相共	sio1 gang7	suantau,riaupeng,gekion,dioion			dieghv-ext	
+相罵	sie1 me7	dieziu,tenghai			dieghv-ext	
+相罵	sio1 me7	suantau,riaupeng,gekion,dioion			dieghv-ext	
+相輔	sie1 hu6	dieziu,tenghai			dieghv-ext	
+相輔	sio1 hu6	suantau,riaupeng,gekion,dioion			dieghv-ext	
+相輸	sie1 su1	dieziu,tenghai			dieghv-ext	
+相輸	sio1 su1	suantau,riaupeng,gekion,dioion			dieghv-ext	
+睇見	tain2 gin3	gekion,dioion	C	150	community	看見
+睇見	toin2 gin3	dieziu,suantau,tenghai,riaupeng	C	150	community	看見
+知影	zai1 ian2	all	C	150	community	知道
+石叻	sek8 lak8	gekion			dieghv-ext	
+石叻	sik8 lak8	all,-gekion			dieghv-ext	
+石榴	sieh8 liu5	dieziu,tenghai			dieghv-ext	
+石榴	sioh8 liu5	suantau,riaupeng,gekion,dioion			dieghv-ext	
+私家	sai1 kia1	all			dieghv-ext	
+私家	su1 ge1	dioion			dieghv-ext	
+私家	sv1 ge1	all,-dioion			dieghv-ext	
+穀雨	gok4 u2	all			dieghv-ext	
+積惡	zek4 ak4	all			dieghv-ext	
+節令	zoih4 leng6	all			dieghv-ext	
+節氣	zoih4 ki3	all			dieghv-ext	
+粉纖	hung2 ciam1	suantau,riaupeng,gekion,dioion			dieghv-ext	
+粉纖	hung2 ciang1	tenghai			dieghv-ext	
 粉纖	hung2 ciem1	dieziu			dieghv-ext	
-粘米	ziam1 bhi2	suantau			dieghv-ext	
+粘米	ziam1 bhi2	suantau,riaupeng,gekion,dioion			dieghv-ext	
+粘米	ziang1 bhi2	tenghai			dieghv-ext	
 粘米	ziem1 bhi2	dieziu			dieghv-ext	
-纖須	siam1 su1	suantau			dieghv-ext	
+粿條	gue2 diau5	suantau,riaupeng,gekion,dioion	C	200	community	
+粿條	gue2 diou5	dieziu,tenghai	C	200	community	
+纖須	siam1 su1	suantau,riaupeng,gekion,dioion			dieghv-ext	
+纖須	siang1 su1	tenghai			dieghv-ext	
 纖須	siem1 su1	dieziu			dieghv-ext	
-翁姐	ang1 zia2	dieziu,suantau			dieghv-ext	
-聖杯	seng3 bue1	dieziu,suantau			dieghv-ext	
-草猴	cau2 gau5	dieziu,suantau			dieghv-ext	
-草蜢	cau2 me2	dieziu,suantau			dieghv-ext	
-荔菓	noi7 guain2	dieziu,suantau			dieghv-ext	
+翁姐	ang1 zia2	all			dieghv-ext	
+聖杯	seng3 bue1	all			dieghv-ext	
+腸粉	dng5 hung2	riaupeng,gekion,dioion	C	150	community	
+腸粉	dvng5 hung2	dieziu,suantau,tenghai	C	150	community	
+膠己人	ga1 gi7 nang5	all	C,J	200	community	自己人（常見借字寫法，本字作「家己人」）
+草猴	cau2 gau5	all			dieghv-ext	
+草蜢	cau2 me2	all			dieghv-ext	
+荔菓	nai7 guain2	gekion,dioion			dieghv-ext	
+荔菓	noi7 guain2	dieziu,suantau,tenghai,riaupeng			dieghv-ext	
 蓮霧	liem1 bhu7	dieziu			dieghv-ext	
 蓮霧	niang1 bhu7	suantau			dieghv-ext	
 薄荷	bo7 ho3	dieziu			dieghv-ext	
 薄荷	boh8 ho3	suantau			dieghv-ext	
-蜈蚣	ghe5 gang1	dieziu,suantau			dieghv-ext	
-蜈蚣	ghou5 gong1	dieziu,suantau			dieghv-ext	
-豆仁	dau7 ring5	dieziu,suantau			dieghv-ext	
-豉油	si7 iu5	dieziu,suantau			dieghv-ext	
-鉸刀	ga1 do1	dieziu,suantau			dieghv-ext	
-鉸毛	ga1 mo5	dieziu,suantau			dieghv-ext	
+蜈蚣	ghe5 gang1	all			dieghv-ext	
+蜈蚣	ghou5 gong1	all			dieghv-ext	
+蠔烙	o5 lok8	all	C	150	community	
+袂曉	mi6 hiau2	suantau,riaupeng,gekion,dioion	C	150	community	不懂、不會
+袂曉	mi6 hiou2	dieziu,tenghai	C	150	community	不懂、不會
+許個	hu2 gai5	dioion	C	150	community	那個
+許個	hv2 gai5	all,-dioion	C	150	community	那個
+豆仁	dau7 reng5	gekion			dieghv-ext	
+豆仁	dau7 ring5	all,-gekion			dieghv-ext	
+豉油	si7 iu5	all			dieghv-ext	
+過年暝	gue3 ni5 me5	all	C	150	community	除夕夜
+鉸刀	ga1 do1	all			dieghv-ext	
+鉸毛	ga1 mo5	all			dieghv-ext	
 開元	kai1 ngang5	dieziu			dieghv-ext	
-閘車	sap8 cia1	dieziu,suantau			dieghv-ext	
-雞翁	goi1 ang1	dieziu,suantau			dieghv-ext	
-雨水	hou6 zui2	dieziu,suantau			dieghv-ext	
-雨水	u2 zui2	dieziu,suantau			dieghv-ext	
-雨遮	hou6 zia1	dieziu,suantau			dieghv-ext	
-頭毛	tau5 mo5	dieziu,suantau			dieghv-ext	
-風爐	huang1 lou5	dieziu,suantau			dieghv-ext	
-風禽	huang1 kim5	dieziu,suantau			dieghv-ext	
-風颱	huang1 tai1	dieziu,suantau			dieghv-ext	
-香口膠	hiang1 kau2 ga1	dieziu,suantau			dieghv-ext	
-驚蟄	geng1 dek8	dieziu,suantau			dieghv-ext	
-髧眉	dam3 bhai7	dieziu,suantau			dieghv-ext	
-鬧熱	lau7 riak8	suantau			dieghv-ext	
+閘車	sak8 cia1	tenghai			dieghv-ext	
+閘車	sap8 cia1	all,-tenghai			dieghv-ext	
+阿伯	a1 beh4	all	C	150	community	伯父
+阿兄	a1 hian1	all	C	150	community	哥哥
+阿公	a1 gong1	all	C	150	community	祖父
+阿叔	a1 zek4	all	C	150	community	叔父
+阿妹	a1 mue7	all	C	150	community	妹妹
+阿姆	a1 m2	dieziu,riaupeng,gekion,dioion	C	150	community	伯母
+阿姆	a1 ng2	suantau,tenghai	C	150	community	伯母
+阿姐	a1 ze2	all	C	150	community	姐姐
+阿姑	a1 gou1	all	C	150	community	姑母
+阿姨	a1 i5	all	C	150	community	姨母
+阿嬤	a1 ma2	all	C	150	community	祖母
+阿弟	a1 di6	all	C	150	community	弟弟
+阿母	a1 bho2	all	C	150	community	母親
+阿父	a1 be6	all	C	150	community	父親
+阿舅	a1 gu6	all	C	150	community	舅父
+雜鹹	zak8 giang5	tenghai	C	150	community	配粥小菜
+雜鹹	zap8 giam5	suantau,riaupeng,gekion,dioion	C	150	community	配粥小菜
+雜鹹	zap8 giem5	dieziu	C	150	community	配粥小菜
+雞翁	goi1 ang1	all			dieghv-ext	
+雨水	hou6 zui2	all			dieghv-ext	
+雨水	u2 zui2	all			dieghv-ext	
+雨遮	hou6 zia1	all			dieghv-ext	
+頭毛	tau5 mo5	all			dieghv-ext	
+風爐	huang1 lou5	all			dieghv-ext	
+風禽	huang1 kim5	all			dieghv-ext	
+風颱	huang1 tai1	all			dieghv-ext	
+食晝	ziah8 diu6	all	C	150	community	吃午飯
+食暗	ziah8 am3	all,-tenghai	C	150	community	吃晚飯
+食暗	ziah8 ang3	tenghai	C	150	community	吃晚飯
+食茶	ziah8 de5	all	C	200	community	喝茶
+食飯	ziah8 bung7	all	C	200	community	吃飯
+饒平	riau5 peng5	suantau,riaupeng,gekion,dioion	C	200	community	
+饒平	riou5 peng5	dieziu,tenghai	C	200	community	
+香口膠	hiang1 kau2 ga1	all			dieghv-ext	
+驚蟄	geng1 dek8	all			dieghv-ext	
+髧眉	dam3 bhai7	all,-tenghai			dieghv-ext	
+髧眉	dang3 bhai7	tenghai			dieghv-ext	
+鬧熱	lau7 riak8	all,-dieziu			dieghv-ext	
 鬧熱	lau7 riek8	dieziu			dieghv-ext	
+魚丸	hu5 in5	dioion	C	150	community	
+魚丸	hv5 in5	all,-dioion	C	150	community	
 鴨母𥺴	ah4 bho2 liem3	dieziu			dieghv-ext	
 鴨母𥺴	ah4 bho2 nim3	suantau			dieghv-ext	
-麻秧	mua5 ng2	dieziu,suantau			dieghv-ext	
-齒漱	ki2 ciu3	dieziu,suantau			dieghv-ext	
-𨻧隍	liu5 ng5	dieziu,suantau			dieghv-ext	
+麻秧	mua5 ng2	all			dieghv-ext	
+齒漱	ki2 ciu3	all			dieghv-ext	
+𨑨迌	tek4 to5	gekion	C,B	200	community	玩耍
+𨑨迌	tik4 to5	all,-gekion	C,B	200	community	玩耍
+𨻧隍	liu5 ng5	all			dieghv-ext	
