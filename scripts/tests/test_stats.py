@@ -72,7 +72,8 @@ class ComputeMetricsTests(unittest.TestCase):
             self.assertEqual(t["phrases_in_all_accents"], 1)  # 食飯
             self.assertEqual(t["accents"], 6)
             self.assertEqual(t["frontends"], 4)
-            self.assertEqual(t["rime_schemas"], 24)
+            self.assertEqual(t["tone_modes"], 2)
+            self.assertEqual(t["rime_schemas"], 48)
 
             by_acc = {r["id"]: r for r in m["per_accent"]}
             self.assertEqual(by_acc["dieziu"]["unique_chars"], 4)
@@ -94,11 +95,12 @@ class ComputeMetricsTests(unittest.TestCase):
     def test_real_dataset_metrics_invariants(self) -> None:
         m = compute_metrics(DATA_DIR, CONFIG_DIR)
         t = m["totals"]
-        self.assertGreater(t["unique_chars"], 7400)
-        self.assertGreater(t["unique_phrases"], 150)
+        self.assertGreater(t["unique_chars"], 13000)
+        self.assertGreater(t["unique_phrases"], 2500)
         self.assertEqual(t["accents"], 6)
         self.assertEqual(t["frontends"], 4)
-        self.assertEqual(t["rime_schemas"], 24)
+        self.assertEqual(t["tone_modes"], 2)
+        self.assertEqual(t["rime_schemas"], 48)
         self.assertEqual(
             sum(m["by_source"]["characters"].values()),
             t["canonical_char_rows"],

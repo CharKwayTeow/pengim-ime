@@ -20,6 +20,7 @@ if str(SCRIPTS_DIR) not in sys.path:
 import build
 from build import (
     adapt_coda_merger,
+    adapt_rule_for_tones,
     build_all,
     format_dict_code,
     render_default_custom_yaml,
@@ -45,14 +46,47 @@ def _apply_rime_rules(text: str, rules: list[str]) -> str:
     result = text
     for rule in rules:
         if rule.startswith("xform/"):
-            _, pattern, repl, _ = rule.split("/")
+            _, pattern, repl, _ = rule.split("/", 3)
             py_pattern = pattern.replace(r"\<", r"\b")
             py_repl = re.sub(r"\$(\d)", r"\\\1", repl)
             result = re.sub(py_pattern, py_repl, result)
         elif rule.startswith("xlit/"):
-            _, src, dst, _ = rule.split("/")
+            _, src, dst, _ = rule.split("/", 3)
             result = result.translate(str.maketrans(src, dst))
     return result
+
+
+def _simulate_speller_algebra(code: str, schema_yaml: str) -> set[str]:
+    """Simulate Rime speller/algebra (xform, derive, abbrev) lines from a rendered schema."""
+    in_algebra = False
+    rules: list[str] = []
+    for line in schema_yaml.splitlines():
+        if line.strip() == "algebra:":
+            in_algebra = True
+            continue
+        if in_algebra:
+            if line and not line.startswith("    "):
+                break
+            stripped = line.strip()
+            if stripped.startswith("- "):
+                rules.append(stripped[2:])
+
+    forms: set[str] = {code}
+    for rule in rules:
+        if rule.startswith(("xform/", "derive/", "abbrev/")):
+            op, pattern, repl, _ = rule.split("/", 3)
+            py_repl = re.sub(r"\$(\d)", r"\\\1", repl)
+            next_forms: set[str] = set()
+            for f in forms:
+                subbed = re.sub(pattern, py_repl, f)
+                if op == "xform":
+                    next_forms.add(subbed)
+                else:
+                    next_forms.add(f)
+                    if subbed != f:
+                        next_forms.add(subbed)
+            forms = next_forms
+    return forms
 
 
 class BuildUnitTests(unittest.TestCase):
@@ -79,6 +113,21 @@ class BuildUnitTests(unittest.TestCase):
         self.assertEqual(adapt_coda_merger(["em", "eng"], "bg_ee"), ("eem", "eeng"))
         self.assertEqual(adapt_coda_merger(["ep", "ek"], "bg_ee"), ("eeb", "eeg"))
         self.assertEqual(adapt_coda_merger(["ip", "ik"], "bg_ee"), ("ib", "ig"))
+
+    def test_adapt_rule_for_tones(self) -> None:
+        self.assertEqual(adapt_rule_for_tones("xform/p$/b/"), "xform/p([1-8]?)$/b$1/")
+        self.assertEqual(adapt_rule_for_tones("xform/k$/g/"), "xform/k([1-8]?)$/g$1/")
+        self.assertEqual(
+            adapt_rule_for_tones("xform/(^|[^aeiou])ng(h?)$/$1en$2/"),
+            "xform/(^|[^aeiou])ng(h?)([1-8]?)$/$1en$2$3/",
+        )
+        self.assertEqual(
+            adapt_rule_for_tones("derive/^(.+)h$/$1/"),
+            "derive/^(.+)h([1-8]?)$/$1$2/",
+        )
+        # Non-end-anchored and abbrev rules remain untouched
+        self.assertEqual(adapt_rule_for_tones("xform/au/ao/"), "xform/au/ao/")
+        self.assertEqual(adapt_rule_for_tones("abbrev/^([a-z]).+$/$1/"), "abbrev/^([a-z]).+$/$1/")
 
     def test_render_dict_yaml_headers_weights_and_sections(self) -> None:
         rendered = render_dict_yaml(
@@ -111,17 +160,31 @@ class BuildUnitTests(unittest.TestCase):
         self.assertIn("潮語拼音·汕頭 (Swatow)", no_phrases)
         self.assertNotIn("# Teochew phrases", no_phrases)
 
-    def test_render_schema_yaml_prism_coda_mergers_and_alphabet(self) -> None:
-        # Primary pengim schema omits prism and includes coda mergers for dieziu
+    def test_render_schema_yaml_standard_and_tone_variants(self) -> None:
+        # Primary toneless schema omits prism and initials, strips tones with xform
         primary = render_schema_yaml(self.accents["dieziu"], self.frontends["pengim"], "v0.1.0")
         self.assertIn("schema_id: dieziu\n", primary)
         self.assertIn("dictionary: dieziu\n", primary)
         self.assertNotIn("  prism:", primary)
+        self.assertNotIn("  initials:", primary)
         self.assertIn("alphabet: zyxwvutsrqponmlkjihgfedcba\n", primary)
+        self.assertIn("- xform/[1-8]//", primary)
         self.assertIn("- derive/em/eng/", primary)
         self.assertIn("- derive/ep/ek/", primary)
         self.assertIn("comment_format: &comment_rules", primary)
         self.assertIn("comment_format: *comment_rules", primary)
+
+        # Tone-enabled variant includes digits 1-8, initials a-z, prism, and derive/[1-8]//
+        primary_tone = render_schema_yaml(
+            self.accents["dieziu"], self.frontends["pengim"], "v0.1.0", with_tones=True
+        )
+        self.assertIn("schema_id: dieziu_tone\n", primary_tone)
+        self.assertIn("name: 潮語拼音·潮州（帶調）\n", primary_tone)
+        self.assertIn("  prism: dieziu_tone\n", primary_tone)
+        self.assertIn("alphabet: zyxwvutsrqponmlkjihgfedcba12345678\n", primary_tone)
+        self.assertIn("initials: zyxwvutsrqponmlkjihgfedcba\n", primary_tone)
+        self.assertIn("- derive/[1-8]//", primary_tone)
+        self.assertNotIn("- xform/[1-8]//", primary_tone)
 
         # Secondary frontend (_60) sets prism and adapts coda mergers to bg_ee
         gd60 = render_schema_yaml(self.accents["dieziu"], self.frontends["gd60"], "v0.1.0")
@@ -135,15 +198,16 @@ class BuildUnitTests(unittest.TestCase):
         self.assertNotIn("針對新派的模糊音", tenghai)
 
     def test_render_default_custom_and_install_txt(self) -> None:
-        custom = render_default_custom_yaml(["dieziu", "dieziu_60"], "潮州 / Teochew")
+        custom = render_default_custom_yaml(["dieziu", "dieziu_tone"], "潮州 / Teochew")
         self.assertIn("潮州 / Teochew", custom)
         self.assertIn("    - schema: dieziu\n", custom)
-        self.assertIn("    - schema: dieziu_60\n", custom)
+        self.assertIn("    - schema: dieziu_tone\n", custom)
 
-        install = render_install_txt("潮州 (Teochew)", "v0.1.0", ["dieziu", "dieziu_60"])
+        install = render_install_txt("潮州 (Teochew)", "v0.1.0", ["dieziu", "dieziu_tone"])
         self.assertIn("潮州 (Teochew)", install)
         self.assertIn("v0.1.0", install)
-        self.assertIn("dieziu, dieziu_60", install)
+        self.assertIn("dieziu, dieziu_tone", install)
+        self.assertIn("聲調輸入選項", install)
         self.assertIn("快速安裝（中文）", install)
         self.assertIn("Quick Install (English)", install)
 
@@ -152,6 +216,7 @@ class FrontendOrthographyTests(unittest.TestCase):
     """Execute actual Rime rules from config/frontends.json to guard against regex regressions."""
 
     def setUp(self) -> None:
+        self.accents = {a["id"]: a for a in load_accents(CONFIG_DIR)}
         self.frontends = {f["id"]: f for f in load_frontends(CONFIG_DIR)}
 
     def _run_comment(self, fe_id: str, code: str) -> str:
@@ -224,6 +289,26 @@ class FrontendOrthographyTests(unittest.TestCase):
         self.assertEqual(self._run_speller_transform("ggn", "ziah8"), "jiah")
         self.assertEqual(self._run_speller_transform("ggn", "ghv2"), "gheu")
 
+    def test_tone_enabled_speller_algebra_all_4_frontends(self) -> None:
+        """Verify *_tone schemas accept BOTH with-tone and toneless spellings + fuzzy rules."""
+        pengim_tone = render_schema_yaml(self.accents["dieziu"], self.frontends["pengim"], "v1", with_tones=True)
+        ziah_forms = _simulate_speller_algebra("ziah8(C)", pengim_tone)
+        self.assertTrue({"ziah8", "zia8", "jiah8", "ziah", "zia", "z"}.issubset(ziah_forms))
+
+        gd60_tone = render_schema_yaml(self.accents["dieziu"], self.frontends["gd60"], "v1", with_tones=True)
+        tiep_forms = _simulate_speller_algebra("tiep4(L)", gd60_tone)
+        self.assertTrue({"tieeb4", "tieeg4", "tivb4", "tieeb", "tieeg", "tivb", "t"}.issubset(tiep_forms))
+        hng_forms = _simulate_speller_algebra("hng5", gd60_tone)
+        self.assertTrue({"hen5", "hen", "he5", "he"}.issubset(hng_forms))
+
+        mtr_tone = render_schema_yaml(self.accents["dieziu"], self.frontends["mtr"], "v1", with_tones=True)
+        ghv_forms = _simulate_speller_algebra("ghv2", mtr_tone)
+        self.assertTrue({"gur2", "gv2", "gur", "gv", "g"}.issubset(ghv_forms))
+
+        ggn_tone = render_schema_yaml(self.accents["dieziu"], self.frontends["ggn"], "v1", with_tones=True)
+        ggn_hng_forms = _simulate_speller_algebra("hng5", ggn_tone)
+        self.assertTrue({"hen5", "hen", "he5", "he"}.issubset(ggn_hng_forms))
+
 
 class BuildIntegrationTests(unittest.TestCase):
     def test_build_refuses_invalid_dataset(self) -> None:
@@ -262,7 +347,7 @@ class BuildIntegrationTests(unittest.TestCase):
                 release_dir=rel_dir,
                 version="v0.1.0-test",
             )
-            self.assertEqual(stats, {"dicts": 6, "schemas": 24, "zips": 7})
+            self.assertEqual(stats, {"dicts": 6, "schemas": 48, "zips": 7})
             self.assertFalse((out_dir / "stale.yaml").exists())
             self.assertFalse((rel_dir / "stale.zip").exists())
 
@@ -279,17 +364,22 @@ class BuildIntegrationTests(unittest.TestCase):
                 text = (out_dir / f"{aid}.dict.yaml").read_text(encoding="utf-8")
                 self.assertIn(f"({en_name})", text)
 
-            # Regional phonological spot-checks in compiled dictionaries
+            # Regional phonological spot-checks in compiled dictionaries (incl. newly imported entries)
             dieziu_dict = (out_dir / "dieziu.dict.yaml").read_text(encoding="utf-8")
             self.assertIn("潮\tdie5\n", dieziu_dict)
             self.assertIn("語\tghv2\n", dieziu_dict)
             self.assertIn("囥\tkng3(CB)\n", dieziu_dict)
             self.assertIn("貼\tdah4(C)\n", dieziu_dict)
+            self.assertIn("骹\tka1(B)\n", dieziu_dict)
             self.assertIn("潮州\tdie5 ziu1(C)\t200\n", dieziu_dict)
+            self.assertIn("㩼心事\tzoi7 sim1 sv7\t100\n", dieziu_dict)
 
             suantau_dict = (out_dir / "suantau.dict.yaml").read_text(encoding="utf-8")
             self.assertIn("潮\tdio5\n", suantau_dict)
             self.assertNotIn("潮\tdie5\n", suantau_dict)
+
+            tenghai_dict = (out_dir / "tenghai.dict.yaml").read_text(encoding="utf-8")
+            self.assertIn("㩼心事\tzoi7 sing1 sv7\t100\n", tenghai_dict)
 
             gekion_dict = (out_dir / "gekion.dict.yaml").read_text(encoding="utf-8")
             self.assertIn("𨑨迌\ttek4 to5(CB)\t200\n", gekion_dict)
@@ -299,6 +389,7 @@ class BuildIntegrationTests(unittest.TestCase):
             dioion_dict = (out_dir / "dioion.dict.yaml").read_text(encoding="utf-8")
             self.assertIn("語\tghu2\n", dioion_dict)
             self.assertNotIn("語\tghv2\n", dioion_dict)
+            self.assertIn("㩼心事\tzoi7 sim1 su7\t100\n", dioion_dict)
             body = dioion_dict.split("\n...\n", 1)[1]
             for line in body.splitlines():
                 if not line or line.startswith("#"):
@@ -325,7 +416,7 @@ class BuildIntegrationTests(unittest.TestCase):
                     self.assertIn("INSTALL.txt", names)
                     self.assertIn("LICENSE", names)
 
-            # Spot-check per-accent ZIP contents & traditional name inside INSTALL.txt
+            # Spot-check per-accent ZIP contents (4 standard + 4 tone schemas) & traditional name
             dz_zip = rel_dir / "pengim-ime-v0.1.0-test-dieziu.zip"
             with zipfile.ZipFile(dz_zip) as zf:
                 names = set(zf.namelist())
@@ -337,6 +428,10 @@ class BuildIntegrationTests(unittest.TestCase):
                         "dieziu_60.schema.yaml",
                         "dieziu_mtr.schema.yaml",
                         "dieziu_ggn.schema.yaml",
+                        "dieziu_tone.schema.yaml",
+                        "dieziu_60_tone.schema.yaml",
+                        "dieziu_mtr_tone.schema.yaml",
+                        "dieziu_ggn_tone.schema.yaml",
                         "default.custom.yaml",
                         "INSTALL.txt",
                         "LICENSE",
@@ -344,6 +439,7 @@ class BuildIntegrationTests(unittest.TestCase):
                 )
                 install_txt = zf.read("INSTALL.txt").decode("utf-8")
                 self.assertIn("潮州 (Teochew)", install_txt)
+                self.assertIn("dieziu_tone", install_txt)
 
     def test_cli_main_builds_without_release_zips_and_default_version(self) -> None:
         with tempfile.TemporaryDirectory() as tmp:
@@ -359,9 +455,9 @@ class BuildIntegrationTests(unittest.TestCase):
             ):
                 rc = build.main()
             self.assertEqual(rc, 0)
-            self.assertIn("6 dicts, 24 schemas", stdout.getvalue())
+            self.assertIn("6 dicts, 48 schemas", stdout.getvalue())
             self.assertEqual(len(list(out_dir.glob("*.dict.yaml"))), 6)
-            self.assertEqual(len(list(out_dir.glob("*.schema.yaml"))), 24)
+            self.assertEqual(len(list(out_dir.glob("*.schema.yaml"))), 48)
             header = (out_dir / "dieziu.dict.yaml").read_text(encoding="utf-8")
             self.assertRegex(header, r'version: "\d{4}\.\d{2}\.\d{2}"')
 

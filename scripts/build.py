@@ -5,6 +5,7 @@ from __future__ import annotations
 
 import argparse
 import hashlib
+import re
 import shutil
 import sys
 import zipfile
@@ -100,23 +101,47 @@ def adapt_coda_merger(pair: list[str], coda_style: str) -> tuple[str, str]:
     return src, dst
 
 
-def render_schema_yaml(accent: dict, frontend: dict, version: str) -> str:
+def adapt_rule_for_tones(rule: str) -> str:
+    """Adapt an end-anchored Rime xform/derive rule so an optional trailing tone digit (1-8) is preserved."""
+    if not rule.startswith(("xform/", "derive/")):
+        return rule
+    op, pattern, repl, rest = rule.split("/", 3)
+    if not pattern.endswith("$"):
+        return rule
+    group_count = re.compile(pattern).groups
+    new_pattern = pattern[:-1] + r"([1-8]?)$"
+    new_repl = f"{repl}${group_count + 1}"
+    return f"{op}/{new_pattern}/{new_repl}/{rest}"
+
+
+def render_schema_yaml(
+    accent: dict, frontend: dict, version: str, with_tones: bool = False
+) -> str:
     accent_id = accent["id"]
-    schema_id = f"{accent_id}{frontend['suffix']}"
-    display_name = f"{frontend['zh_name']}·{accent['zh_name']}"
+    tone_suffix = "_tone" if with_tones else ""
+    schema_id = f"{accent_id}{frontend['suffix']}{tone_suffix}"
+    display_name = (
+        f"{frontend['zh_name']}·{accent['zh_name']}（帶調）"
+        if with_tones
+        else f"{frontend['zh_name']}·{accent['zh_name']}"
+    )
 
     algebra_lines: list[str] = [
         "    # 忽略注釋用的文白/來源標記",
         "    - xform/\\([A-Z]+\\)//",
-        "    # 去掉聲調",
-        "    - xform/[1-8]//",
     ]
+    if not with_tones:
+        algebra_lines.extend([
+            "    # 去掉聲調",
+            "    - xform/[1-8]//",
+        ])
 
     if frontend["transform_algebra"]:
         algebra_lines.append("")
         algebra_lines.append(f"    # 轉換為「{frontend['zh_name']}」拼寫")
         for rule in frontend["transform_algebra"]:
-            algebra_lines.append(f"    - {rule}")
+            adapted = adapt_rule_for_tones(rule) if with_tones else rule
+            algebra_lines.append(f"    - {adapted}")
 
     if accent["coda_mergers"]:
         algebra_lines.append("")
@@ -127,17 +152,45 @@ def render_schema_yaml(accent: dict, frontend: dict, version: str) -> str:
 
     if frontend["extra_algebra"]:
         algebra_lines.append("")
+        inserted_tone_derive = not with_tones
         for item in frontend["extra_algebra"]:
+            if not inserted_tone_derive and (
+                item.startswith("abbrev/") or item.startswith("# 首字母") or item.startswith("# 聲母")
+            ):
+                algebra_lines.append("    # 聲調可選（允許省略數字聲調 1–8）")
+                algebra_lines.append("    - derive/[1-8]//")
+                inserted_tone_derive = True
             if item.startswith("#"):
                 algebra_lines.append(f"    {item}")
             else:
-                algebra_lines.append(f"    - {item}")
+                adapted = adapt_rule_for_tones(item) if with_tones else item
+                algebra_lines.append(f"    - {adapted}")
+        if not inserted_tone_derive:
+            algebra_lines.append("    # 聲調可選（允許省略數字聲調 1–8）")
+            algebra_lines.append("    - derive/[1-8]//")
+    elif with_tones:
+        algebra_lines.append("")
+        algebra_lines.append("    # 聲調可選（允許省略數字聲調 1–8）")
+        algebra_lines.append("    - derive/[1-8]//")
 
     preedit_lines = [f"    - {rule}" for rule in frontend["preedit_format"]]
     comment_lines = [f"    - {rule}" for rule in frontend["comment_format"]]
 
     prism_line = (
         f"  prism: {schema_id}\n" if schema_id != accent_id else ""
+    )
+    alphabet = (
+        "zyxwvutsrqponmlkjihgfedcba12345678"
+        if with_tones
+        else "zyxwvutsrqponmlkjihgfedcba"
+    )
+    initials_line = (
+        "  initials: zyxwvutsrqponmlkjihgfedcba\n" if with_tones else ""
+    )
+    tone_desc_line = (
+        "    支援選填數字聲調 1–8（如 die5、ziah8）；未輸聲調時可用空白鍵、方向鍵，或先按 ' 再按數字選字。\n"
+        if with_tones
+        else ""
     )
 
     return (
@@ -154,6 +207,7 @@ def render_schema_yaml(accent: dict, frontend: dict, version: str) -> str:
         f"    - pengim-ime contributors\n"
         f"  description: |\n"
         f"    {frontend['description']}\n"
+        f"{tone_desc_line}"
         f"    項目主頁：{PROJECT_URL}\n"
         f"    改編自：{UPSTREAM_URL} (GPL-3.0)\n"
         f"  dependencies:\n"
@@ -195,7 +249,8 @@ def render_schema_yaml(accent: dict, frontend: dict, version: str) -> str:
         f"    - uniquifier\n"
         f"\n"
         f"speller:\n"
-        f"  alphabet: zyxwvutsrqponmlkjihgfedcba\n"
+        f"  alphabet: {alphabet}\n"
+        f"{initials_line}"
         f'  delimiter: " \'"\n'
         f"  algebra:\n"
         + "\n".join(algebra_lines)
@@ -259,6 +314,10 @@ def render_install_txt(bundle_name: str, version: str, schema_ids: list[str]) ->
         f"\n"
         f"內含 Rime 方案 / Included schema(s): {schemas_str}\n"
         f"\n"
+        f"聲調輸入選項（Tone-number input）：\n"
+        f"- 標準方案（如 dieziu、dieziu_60）預設免輸聲調，數字鍵 1–9 固定用於選字。\n"
+        f"- 帶調方案（如 dieziu_tone、dieziu_60_tone）支援選填數字聲調 1–8（如 die5、ziah8），可按 F4 / Ctrl+` 隨時切換。\n"
+        f"\n"
         f"快速安裝（中文）：\n"
         f"- Windows（小狼毫 Weasel）：將所有 *.yaml 解壓到 %APPDATA%\\Rime，右鍵托盤圖標 →「重新部署」。\n"
         f"- macOS（鼠鬚管 Squirrel）：將所有 *.yaml 解壓到 ~/Library/Rime，點選菜單欄圖標 →「部署」。\n"
@@ -270,6 +329,8 @@ def render_install_txt(bundle_name: str, version: str, schema_ids: list[str]) ->
         f"完整安裝指南：{PROJECT_URL}/blob/main/docs/INSTALL.md\n"
         f"\n"
         f"Quick Install (English):\n"
+        f"- Standard schemas (e.g. dieziu) are toneless so keys 1–9 always select candidates.\n"
+        f"- Tone-enabled schemas (*_tone, e.g. dieziu_tone) support optional tone numbers 1–8; switch via F4 / Ctrl+`.\n"
         f"- Extract *.yaml into your Rime user folder (or import ZIP directly in iOS Hamster/Yuanshu) and Redeploy.\n"
         f"- Do not overwrite an existing customized default.custom.yaml; merge the schema_list entries instead.\n"
         f"- Full guide: {PROJECT_URL}/blob/main/docs/INSTALL.en.md\n"
@@ -329,24 +390,26 @@ def build_all(
         )
         (out_dir / f"{aid}.dict.yaml").write_text(dict_content, encoding="utf-8", newline="\n")
 
-    # 2. Generate 6 x 4 = 24 *.schema.yaml files (flat layout)
+    # 2. Generate 6 x 4 x 2 = 48 *.schema.yaml files (standard toneless + *_tone variants)
     all_schema_ids: list[str] = []
     schemas_by_accent: dict[str, list[str]] = {a["id"]: [] for a in accents}
     for accent in accents:
         aid = accent["id"]
-        for fe in frontends:
-            sid = f"{aid}{fe['suffix']}"
-            all_schema_ids.append(sid)
-            schemas_by_accent[aid].append(sid)
-            schema_content = render_schema_yaml(accent, fe, version)
-            (out_dir / f"{sid}.schema.yaml").write_text(
-                schema_content, encoding="utf-8", newline="\n"
-            )
+        for with_tones in (False, True):
+            tone_suffix = "_tone" if with_tones else ""
+            for fe in frontends:
+                sid = f"{aid}{fe['suffix']}{tone_suffix}"
+                all_schema_ids.append(sid)
+                schemas_by_accent[aid].append(sid)
+                schema_content = render_schema_yaml(accent, fe, version, with_tones=with_tones)
+                (out_dir / f"{sid}.schema.yaml").write_text(
+                    schema_content, encoding="utf-8", newline="\n"
+                )
 
-    # 3. Generate default.custom.yaml for all-in-one usage (primary Peng'im schemas)
-    primary_ids = [a["id"] for a in accents]
+    # 3. Generate default.custom.yaml for all-in-one usage (primary Peng'im + tone variants)
+    primary_ids = [a["id"] for a in accents] + [f"{a['id']}_tone" for a in accents]
     (out_dir / "default.custom.yaml").write_text(
-        render_default_custom_yaml(primary_ids, "all accents — Peng'im"),
+        render_default_custom_yaml(primary_ids, "all accents — Peng'im & tone variants"),
         encoding="utf-8",
         newline="\n",
     )

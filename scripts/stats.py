@@ -109,7 +109,8 @@ def compute_metrics(
             "phrases_in_all_accents": len(phrases_in_all_accents),
             "accents": len(accents),
             "frontends": len(frontends),
-            "rime_schemas": len(accents) * len(frontends),
+            "tone_modes": 2,
+            "rime_schemas": len(accents) * len(frontends) * 2,
         },
         "per_accent": per_accent,
         "by_source": {
@@ -128,7 +129,7 @@ def render_summary_zh(m: dict) -> str:
     lines = [
         f"- **收錄不重複單字**：**{t['unique_chars']:,}** 字（統一字表 {t['canonical_char_rows']:,} 條讀音，其中 {t['chars_in_all_accents']:,} 字覆蓋全部 {t['accents']} 種口音）",
         f"- **收錄不重複潮語詞彙**：**{t['unique_phrases']:,}** 詞（統一詞表 {t['canonical_phrase_rows']:,} 條讀音，其中 {t['phrases_in_all_accents']:,} 詞覆蓋全部 {t['accents']} 種口音）",
-        f"- **支援方案**：**{t['accents']}** 種口音 × **{t['frontends']}** 種拼寫方案 ＝ **{t['rime_schemas']}** 個 Rime 輸入方案",
+        f"- **支援方案**：**{t['accents']}** 種口音 × **{t['frontends']}** 種拼寫方案 × **{t['tone_modes']}** 種聲調模式（免調／帶調）＝ **{t['rime_schemas']}** 個 Rime 輸入方案",
         "",
         "| 口音 | 代號 | 支援單字數 | 單字讀音數 | 支援潮語詞彙數 | 詞彙讀音數 |",
         "| :--- | :--- | ---: | ---: | ---: | ---: |",
@@ -147,7 +148,7 @@ def render_summary_en(m: dict) -> str:
     lines = [
         f"- **Total unique characters:** **{t['unique_chars']:,}** ({t['canonical_char_rows']:,} canonical rows; {t['chars_in_all_accents']:,} covered across all {t['accents']} accents)",
         f"- **Total unique Teochew phrases:** **{t['unique_phrases']:,}** ({t['canonical_phrase_rows']:,} canonical rows; {t['phrases_in_all_accents']:,} covered across all {t['accents']} accents)",
-        f"- **Rime schemas generated:** **{t['accents']}** accents × **{t['frontends']}** frontends = **{t['rime_schemas']}** schemas",
+        f"- **Rime schemas generated:** **{t['accents']}** accents × **{t['frontends']}** frontends × **{t['tone_modes']}** tone modes (toneless / with tones) = **{t['rime_schemas']}** schemas",
         "",
         "| Accent | ID | Unique Chars | Char Readings | Unique Phrases | Phrase Readings |",
         "| :--- | :--- | ---: | ---: | ---: | ---: |",
