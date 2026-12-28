@@ -1,93 +1,2214 @@
 phrase	pengim	accents	layer	weight	source	note
+㔏開	leh8 kui1	all		100	openteochew	
+㧕空	liu2 kang1	all		100	openteochew	
+㨨旗	liu7 gi5	all		100	openteochew	
+㩼㩼	zoi7 zoi7	all		100	openteochew	
+㩼心事	zoi7 sim1 su7	dioion		100	openteochew	
+㩼心事	zoi7 sim1 sv7	dieziu,suantau,riaupeng,gekion		100	openteochew	
+㩼心事	zoi7 sing1 sv7	tenghai		100	openteochew	
+㩼話	zoi7 ue7	all		100	openteochew	
+㩼謝	zoi7 sia7	all		100	openteochew	
+㪗氣	tau2 kui3	all		150	openteochew	
+㪗開	tau2 kui1	all		100	openteochew	
+㽱痛	ga2 tian3	all	C	200	hokkien-writing	絞痛
+㾪地	sang2 di7	all		100	openteochew	
+㾪瘦	sang2 sou3	all		100	openteochew	
+㾪骨落肉	sang2 guk4 lak8 nek8	all	C	200	hokkien-writing	瘦骨嶙峋
+㾪骨落肉	sang2 guk4 loh8 nek8	all		100	openteochew	
+㾫枯	piang1 gou1	all	C	200	hokkien-writing	半身不遂
+䶕牙	bha3 ghe5	all	C	200	hokkien-writing	齙牙
+一世人	zek8 si3 nang5	all		100	openteochew	
+一人一人	zek8 nang5 zek8 nang5	all		100	openteochew	
+一件事	zek8 gian6 su7	dioion		100	openteochew	
+一件事	zek8 gian6 sv7	all,-dioion		100	openteochew	
+一句話	zek8 gu3 ue7	all		100	openteochew	
+一大半	zek8 dua7 ue5	all		100	openteochew	
+一好	ek4 ho2	gekion		100	openteochew	
+一好	ik4 ho2	all,-gekion		100	openteochew	
+一定不易	zek8 dian7 buk4 ek8	all		100	openteochew	
+一對	zek8 dui3	all		100	openteochew	
+一層一層	zek8 zang5 zek8 zang5	all		100	openteochew	
+一把花	zek8 be2 hue1	all		100	openteochew	
+一擔	zek8 dan3	all		100	openteochew	
+一概	zek8 kai3	all		100	openteochew	
+一樣	zek8 ien7	dieziu,tenghai		100	openteochew	
+一樣	zek8 ion7	suantau,riaupeng,gekion,dioion		100	openteochew	
+一生	zek8 sen1	all		100	openteochew	
+一粒珠	zek8 liak8 zu1	tenghai		100	openteochew	
+一粒珠	zek8 liap8 zu1	suantau,riaupeng,gekion,dioion		100	openteochew	
+一粒珠	zek8 liep8 zu1	dieziu		100	openteochew	
+一群人	zek8 kung5 nang5	all		100	openteochew	
+一陣風	zek8 zung7 huang1	all		100	openteochew	
+一雙	zek8 sang1	all		100	openteochew	
+一頂帽	zek8 deng2 bho7	all		100	openteochew	
+一骹箱	zek8 ka1 sien1	dieziu,tenghai		100	openteochew	
+一骹箱	zek8 ka1 sion1	suantau,riaupeng,gekion,dioion		100	openteochew	
+一點	zek8 diam2	suantau,riaupeng,gekion,dioion		100	openteochew	
+一點	zek8 diang2	tenghai		100	openteochew	
+一點	zek8 diem2	dieziu		100	openteochew	
+丈人	dien6 nang5	dieziu,tenghai	C	200	hokkien-writing	岳父
+丈人	dion6 nang5	suantau,riaupeng,gekion,dioion	C	200	hokkien-writing	岳父
+丈夫	da1 bou1	all	B	200	lpc	李新魁、林伦伦 1992《潮汕方言詞考释》
+丈夫囝	da1 bou1 gian2	all	C	200	hokkien-writing	男孩
+丈母	dien6 m2	dieziu,tenghai	C	200	hokkien-writing	岳母
+丈母	dion6 m2	suantau,riaupeng,gekion,dioion	C	200	hokkien-writing	岳母
+丈母婆	dien6 m2 pua5	dieziu,tenghai	C	200	hokkien-writing	丈母娘
+丈母婆	dion6 m2 pua5	suantau,riaupeng,gekion,dioion	C	200	hokkien-writing	丈母娘
+上任	zien6 rim7	dieziu		100	openteochew	
+上任	zien6 ring7	tenghai		100	openteochew	
+上任	zion6 rim7	suantau,riaupeng,gekion,dioion		100	openteochew	
+上好	siang6 ho2	all		150	openteochew	
+上山	zien6 suan1	dieziu,tenghai		100	openteochew	
+上山	zion6 suan1	suantau,riaupeng,gekion,dioion		100	openteochew	
+上帝	siang6 di3	all		100	openteochew	
+上數	zien6 siau3	dieziu,tenghai		100	openteochew	
+上數	zion6 siau3	suantau,riaupeng,gekion,dioion		100	openteochew	
+上朝	zien6 ciau5	dieziu,tenghai		100	openteochew	
+上朝	zion6 ciau5	suantau,riaupeng,gekion,dioion		100	openteochew	
+上樓	zien6 lau5	dieziu,tenghai		100	openteochew	
+上樓	zion6 lau5	suantau,riaupeng,gekion,dioion		100	openteochew	
+上諭	siang6 ru6	all		100	openteochew	
+上頂	siang6 deng2	all		100	openteochew	
+下下	e7 e7	all		150	openteochew	
+下品	ge6 beng2	gekion		100	openteochew	
+下品	ge6 bing2	all,-gekion		100	openteochew	
+下品	hia6 beng2	gekion		100	openteochew	
+下品	hia6 bing2	all,-gekion		100	openteochew	
+下底	e6 doi2	all		100	openteochew	
+下日	e6 rek8	gekion		150	openteochew	
+下日	e6 rik8	all,-gekion		150	openteochew	
 下晝	e6 diu6	all	C	150	community	下午
+下流	hia6 liu5	all		150	openteochew	
+下貨	he6 hue3	all		100	openteochew	
+下賤	hia6 zuan7	all		150	openteochew	
+下面	e6 meng7	gekion		100	openteochew	
+下面	e6 ming7	all,-gekion		100	openteochew	
+下頦	e6 hai5	all	C	200	hokkien-writing	下巴
+不仁	buk4 reng5	gekion		100	openteochew	
+不仁	buk4 ring5	all,-gekion		100	openteochew	
+不堪	buk4 kam1	all,-tenghai		100	openteochew	
+不堪	buk4 kang1	tenghai		100	openteochew	
+不孝	buk4 hau3	all		100	openteochew	
+不得已	buk4 dek4 in2	gekion		150	openteochew	
+不得已	buk4 dik4 in2	all,-gekion		150	openteochew	
+不易	buk4 ek8	all		100	openteochew	
+不止	buk4 zi2	all		100	openteochew	
+不知不覺	buk4 zai1 buk4 gak4	all		100	openteochew	
+不義	buk4 ngi6	all		100	openteochew	
+不肖	buk4 siau3	all		100	openteochew	
+不能	buk4 leng5	all		100	openteochew	
+不覺	buk4 gak4	all		100	openteochew	
+不論	buk4 lung6	all		100	openteochew	
+不過	buk4 gue3	all		100	openteochew	
+不錯	buk4 co3	all		100	openteochew	
+世情	si3 ceng5	all	C	200	hokkien-writing	通情達理
+世間	si3 gang1	all		100	openteochew	
+中人	dong1 nang5	all		100	openteochew	
+中保	dong1 bo2	all		100	openteochew	
+中午	dong1 ngou2	all		100	openteochew	
+中央	dong1 iang1	all		100	openteochew	
+中心	dong1 sim1	all,-tenghai		150	openteochew	
+中心	dong1 sing1	tenghai		150	openteochew	
+中意	deng3 i3	all		100	openteochew	
+中舉人	deng3 gu2 ring5	dioion		100	openteochew	
+中舉人	deng3 gv2 reng5	gekion		100	openteochew	
+中舉人	deng3 gv2 ring5	dieziu,suantau,tenghai,riaupeng		100	openteochew	
+中進士	deng3 zeng3 sv6	gekion		100	openteochew	
+中進士	deng3 zing3 su6	dioion		100	openteochew	
+中進士	deng3 zing3 sv6	dieziu,suantau,tenghai,riaupeng		100	openteochew	
+中間	dong1 gang1	all		100	openteochew	
+主意	zu2 i3	all		150	openteochew	
+久久	gu2 gu2	all		100	openteochew	
+久長	gu2 dng5	all		100	openteochew	
+乖巧	guai1 ka2	all		100	openteochew	
+乖巧	guai1 kiau2	all		100	openteochew	
+乘勢	seng5 si3	all		100	openteochew	
+乘機會	seng5 gi1 hue6	all		100	openteochew	
+乜个	mih4 gai5	all	C	200	hokkien-writing	什麼
 乜個	meh4 gai5	gekion	C	200	community	什麼
 乜個	mih4 gai5	all,-gekion	C	200	community	什麼
+乜儂	mih4 nang5	all	C	200	hokkien-writing	誰
+乞食	kuk4 ziah8	dioion	C	200	hokkien-writing	乞丐
+乞食	kvk4 ziah8	all,-dioion	C	200	hokkien-writing	乞丐
+乾淨	gang1 zeng6	all		100	openteochew	
+乾糧	gang1 nien5	dieziu,tenghai		100	openteochew	
+乾糧	gang1 nion5	suantau,riaupeng,gekion,dioion		100	openteochew	
+事務	su7 bhu6	dioion		100	openteochew	
+事務	sv7 bhu6	all,-dioion		100	openteochew	
+事情	su7 ceng5	dioion		100	openteochew	
+事情	sv7 ceng5	all,-dioion		100	openteochew	
+事業	su7 ngiap8	dioion		100	openteochew	
+事業	sv7 ngiak8	tenghai		100	openteochew	
+事業	sv7 ngiap8	suantau,riaupeng,gekion		100	openteochew	
+事業	sv7 ngiep8	dieziu		100	openteochew	
+二家	ri7 ge1	all		100	openteochew	
+五色	ngou2 sek4	all		100	openteochew	
+些須囝	se1 su1 gian2	all		100	openteochew	
 交代	gau1 dai3	all			dieghv-ext	
+交友	gau1 iu2	all		100	openteochew	
+交戰	gau1 ziang3	all,-dieziu		150	openteochew	
+交戰	gau1 zieng3	dieziu		150	openteochew	
+交插	gau1 cak4	tenghai		100	openteochew	
+交插	gau1 cap4	all,-tenghai		100	openteochew	
+交易	gau1 ek8	all		100	openteochew	
+交椅	gau1 in2	all	C	200	hokkien-writing	靠背椅
+交纏	gau1 din5	all		100	openteochew	
+交落	ga1 lauh8	all	T	200	lpc	“to drop”
+交還	gau1 hoin5	all		150	openteochew	
+交關	gau1 guang1	all		100	openteochew	
+京城	gian1 sian5	all		100	openteochew	
+亭表	deng5 biau2	all		100	openteochew	
+人事	nang5 su7	dioion	C	200	hokkien-writing	人情世故
+人事	nang5 sv7	all,-dioion	C	200	hokkien-writing	人情世故
+人客	nang5 keh4	all	C	200	hokkien-writing	客人
+人情	nang5 ceng5	all	C	200	hokkien-writing	面子
+人情	nang5 cian5	all	C	200	hokkien-writing	恩情
+人歹	nang5 dai2	all		100	openteochew	
+人毋好	nang5 m7 ho2	all		100	openteochew	
+人類	nang5 lui7	all		100	openteochew	
 什麼	sim6 moh4	all,-tenghai			dieghv-ext	
 什麼	sing6 moh4	tenghai			dieghv-ext	
 什麽	sim6 moh4	all,-tenghai			dieghv-ext	
 什麽	sing6 moh4	tenghai			dieghv-ext	
+仁德	reng5 dek4	gekion		100	openteochew	
+仁德	ring5 dek4	all,-gekion		100	openteochew	
+仁愛	reng5 ai3	gekion		100	openteochew	
+仁愛	ring5 ai3	all,-gekion		100	openteochew	
+仁慈	reng5 cv5	gekion		100	openteochew	
+仁慈	ring5 cu5	dioion		100	openteochew	
+仁慈	ring5 cv5	dieziu,suantau,tenghai,riaupeng		100	openteochew	
+仇敵	ciu5 dek8	all		100	openteochew	
+今日	gim1 rek8	gekion		100	openteochew	
+今日	gim1 rik8	dieziu,suantau,riaupeng,dioion		100	openteochew	
+今日	ging1 rik8	tenghai		100	openteochew	
 今旦	gim1 dang3	all,-tenghai	C	150	community	今天
 今旦	ging1 dang3	tenghai	C	150	community	今天
+仍舊	reng5 gu7	all		100	openteochew	
+仔細	zu2 soi3	dioion		150	openteochew	
+仔細	zv2 soi3	all,-dioion		150	openteochew	
+付托	hu3 toh4	all		150	openteochew	
+仙境	siang1 geng2	all,-dieziu		100	openteochew	
+仙境	sieng1 geng2	dieziu		100	openteochew	
+以及	in2 gik8	tenghai		100	openteochew	
+以及	in2 gip8	all,-tenghai		100	openteochew	
+仿似	huang2 su6	dioion		150	openteochew	
+仿似	huang2 sv6	all,-dioion		150	openteochew	
+伊儂	i1 nang5	all	C	200	hokkien-writing	他們／她們
+伊大我	i1 dua7 ua2	all		100	openteochew	
+伙頭	hue2 tau5	all	C	200	hokkien-writing	廚師
+伙食房	hue2 sek8 bang5	gekion		100	openteochew	
+伙食房	hue2 sik8 bang5	all,-gekion		100	openteochew	
+估價	gou2 ge3	all		100	openteochew	
+伶俐	leng5 lai7	all		150	openteochew	
+伺理	su6 li2	dioion		100	openteochew	
+伺理	sv6 li2	all,-dioion		100	openteochew	
+佈賂	bu3 lu6	all		100	openteochew	
+佚佗	tek4 to5	gekion		150	openteochew	
+佚佗	tik4 to5	all,-gekion		150	openteochew	
+佚佗物	tek4 to5 mueh8	gekion		150	openteochew	
+佚佗物	tik4 to5 mueh8	all,-gekion		150	openteochew	
+佛祖	huk8 zou2	all		100	openteochew	
+作亂	zak4 luang6	all		100	openteochew	
+作樂	zak4 ghauh8	all		100	openteochew	
+作田	zoh4 cang5	all		100	openteochew	
+作田人	zoh4 cang5 nang5	all		100	openteochew	
+佝腰	gu1 ie1	dieziu,tenghai	C	200	hokkien-writing	佝僂
+佝腰	gu1 io1	suantau,riaupeng,gekion,dioion	C	200	hokkien-writing	佝僂
 你好	lu2 ho2	dioion	C	150	community	日常寫法
 你好	lv2 ho2	all,-dioion	C	150	community	日常寫法
+佬囝	lau2 gian2	all		150	openteochew	
+佮用	gah4 eng7	all		100	openteochew	
+佮範	gah4 bang7	all		100	openteochew	
+佮藥	gak4 ieh8	tenghai		100	openteochew	
+佮藥	gap4 ieh8	dieziu		100	openteochew	
+佮藥	gap4 ioh8	suantau,riaupeng,gekion,dioion		100	openteochew	
+使用	sai2 eng7	all		100	openteochew	
+使者	sai3 zia2	all		100	openteochew	
+使錢	sai2 zin5	all	C	200	hokkien-writing	花錢
+來往	lai5 uang2	all		100	openteochew	
+來歷	lai5 leh8	all		100	openteochew	
+來生	lai5 sen1	all		100	openteochew	
+侍崽	si6 zai2	all		100	openteochew	
+供給	geng1 gik4	tenghai		100	openteochew	
+供給	geng1 gip4	all,-tenghai		100	openteochew	
+依原	i1 nguang5	all		100	openteochew	
+侮慢	bhu2 bhuang6	all		100	openteochew	
+俏架	ciau3 ge3	all		100	openteochew	
+俗話	sok8 ue7	all		100	openteochew	
+俗語	sok8 ghu2	dioion		150	openteochew	
+俗語	sok8 ghv2	all,-dioion		150	openteochew	
+保佑	bo2 iu6	all		100	openteochew	
+保家	bo2 ge1	all		100	openteochew	
+保領	bo2 nian2	all		100	openteochew	
+信皮	seng3 pue5	gekion		100	openteochew	
+信皮	sing3 pue5	all,-gekion		100	openteochew	
+信靠	seng3 gou6	gekion		100	openteochew	
+信靠	sing3 gou6	all,-gekion		100	openteochew	
+修心	siu1 sim1	all,-tenghai		100	openteochew	
+修心	siu1 sing1	tenghai		100	openteochew	
+修整	siu1 zian2	all		100	openteochew	
+修飾	siu1 sek4	all		100	openteochew	
+俸祿	hong2 lok8	all		100	openteochew	
 個物	gai5 mueh8	all	C	150	community	東西
+倒手	do3 ciu2	all		100	openteochew	
+倒誻	do3 dah8	all	C	200	hokkien-writing	囉嗦
+倒賬	do2 dien3	dieziu,tenghai		100	openteochew	
+倒賬	do2 dion3	suantau,riaupeng,gekion,dioion		100	openteochew	
+倒退	do3 to3	all		100	openteochew	
+倚賴	in2 nain6	all		100	openteochew	
+倚靠	in2 gou6	all		100	openteochew	
+倚靠	ua2 gou6	all		100	openteochew	
+借問	zieh4 mng7	dieziu,tenghai		100	openteochew	
+借問	zioh4 mng7	suantau,riaupeng,gekion,dioion		100	openteochew	
+值錢	dak8 zin5	all		150	openteochew	
+假做	ge2 zo3	all		100	openteochew	
+偏枯	piang1 gou1	all	C	200	hokkien-writing	半身不遂
+做一下	zo3 zek8 e7	all		150	openteochew	
+做七	zo3 cek4	gekion	C	200	hokkien-writing	燒七
+做七	zo3 cik4	all,-gekion	C	200	hokkien-writing	燒七
+做公親	zo3 gong1 ceng1	gekion		100	openteochew	
+做公親	zo3 gong1 cing1	all,-gekion		100	openteochew	
+做匏	zo3 bu5	all		100	openteochew	
+做匏行	zo3 bu5 gian5	all		100	openteochew	
+做匏讀書	zo3 bu5 tak8 zu1	dioion		100	openteochew	
+做匏讀書	zo3 bu5 tak8 zv1	all,-dioion		100	openteochew	
 做呢	zo3 ni5	all	C	200	community	怎麼、為什麼
+做夥記	zo3 hue2 gi3	all		100	openteochew	
+做巫術	zo3 bhu5 suk8	all		100	openteochew	
+做得	zo3 dek4	gekion		100	openteochew	
+做得	zo3 dik4	all,-gekion		100	openteochew	
+做得來	zo3 dek4 lai5	gekion		100	openteochew	
+做得來	zo3 dik4 lai5	all,-gekion		100	openteochew	
+做成	zo3 zian5	all		150	openteochew	
+做把戲	zo3 ba1 hi3	all		100	openteochew	
+做文	zo3 bhung5	all		100	openteochew	
+做文章	zo3 bhung5 zien1	dieziu,tenghai		100	openteochew	
+做文章	zo3 bhung5 zion1	suantau,riaupeng,gekion,dioion		100	openteochew	
+做桌	zo3 doh4	all		100	openteochew	
+做毋來	zo3 m7 lai5	all		100	openteochew	
+做瓠	zo3 bu5	all	J	200	lpc	“together” 蔡俊明 1991《潮州方言詞匯》#3809
+做生日	zo3 sen1 rek8	gekion	C	200	hokkien-writing	過生日
+做生日	zo3 sen1 rik8	all,-gekion	C	200	hokkien-writing	過生日
+做生理	zo3 seng1 li2	all		100	openteochew	
+做節	zo3 zoih4	all	C	200	hokkien-writing	過節
+做線	zo3 suan3	all		100	openteochew	
+做證據	zo3 zeng3 gu6	dioion		100	openteochew	
+做證據	zo3 zeng3 gv6	all,-dioion		100	openteochew	
+做骹手	zo3 ka1 ciu2	all	C	200	hokkien-writing	動手腳
+停息	teng5 sek4	all		100	openteochew	
+停歇	teng5 hiah4	all		100	openteochew	
+偪側	bek4 cek4	all	C	200	hokkien-writing	易怒
+偶像	ngou2 sien3	dieziu,tenghai		100	openteochew	
+偶像	ngou2 sion3	suantau,riaupeng,gekion,dioion		100	openteochew	
+偶然	ngou2 riang5	all,-dieziu		150	openteochew	
+偶然	ngou2 rieng5	dieziu		150	openteochew	
+偷挈	tau1 kieh8	dieziu,tenghai		150	openteochew	
+偷挈	tau1 kioh8	suantau,riaupeng,gekion,dioion		150	openteochew	
+偷睒	tau1 iam2	suantau,riaupeng,gekion,dioion		100	openteochew	
+偷睒	tau1 iang2	tenghai		100	openteochew	
+偷睒	tau1 iem2	dieziu		100	openteochew	
+偷聽	tau1 tian1	all		100	openteochew	
+偷走	tau1 zau2	all		150	openteochew	
+備便	bi6 beng7	gekion		100	openteochew	
+備便	bi6 bing7	all,-gekion		100	openteochew	
+備辦	bi6 poin7	all		100	openteochew	
 傢俬	ge1 si1	all			dieghv-ext	
+催緊	cui1 geng2	gekion		100	openteochew	
+催緊	cui1 ging2	all,-gekion		100	openteochew	
+催逼	cui1 bek4	all		100	openteochew	
+債主	ze3 zu2	all		100	openteochew	
+傷害	sien1 hai7	dieziu,tenghai		100	openteochew	
+傷害	sion1 hai7	suantau,riaupeng,gekion,dioion		100	openteochew	
+傷心	sien1 sim1	dieziu		100	openteochew	
+傷心	sien1 sing1	tenghai		100	openteochew	
+傷心	sion1 sim1	suantau,riaupeng,gekion,dioion		100	openteochew	
+傷痕	sien1 hung5	dieziu,tenghai		100	openteochew	
+傷痕	sion1 hung5	suantau,riaupeng,gekion,dioion		100	openteochew	
+傷着	sien1 dieh8	dieziu,tenghai		100	openteochew	
+傷着	sion1 dioh8	suantau,riaupeng,gekion,dioion		100	openteochew	
+傷風	sien1 huang1	dieziu,tenghai		150	openteochew	
+傷風	sion1 huang1	suantau,riaupeng,gekion,dioion		150	openteochew	
+僅僅	gng2 gng2	dioion		100	openteochew	
+僅僅	gvng2 gvng2	all,-dioion		100	openteochew	
+價錢	ge3 zin5	all		100	openteochew	
+儂事	nang5 su7	dioion	C	200	hokkien-writing	人情世故
+儂事	nang5 sv7	all,-dioion	C	200	hokkien-writing	人情世故
+儂客	nang5 keh4	all	C	200	hokkien-writing	客人
+儂情	nang5 ceng5	all	C	200	hokkien-writing	面子
+儂情	nang5 cian5	all	C	200	hokkien-writing	恩情
+允納	rung2 nak8	tenghai		150	openteochew	
+允納	rung2 nap8	all,-tenghai		150	openteochew	
+元帥	nguang5 sue3	all		100	openteochew	
+兄弟	hian1 di6	all		100	openteochew	
+充公	cong1 gong1	all		100	openteochew	
+兇惡	hiong1 ak4	all		150	openteochew	
+兇手	hiong1 ciu2	all		100	openteochew	
+兇暴	hiong1 bau6	all		100	openteochew	
 先生	sing1 sen1	all			dieghv-ext	
+先祖	soin1 zou2	all		100	openteochew	
+先鋒	siang1 hong1	all,-dieziu		100	openteochew	
+先鋒	sieng1 hong1	dieziu		100	openteochew	
+光彩	guang1 cai2	all		100	openteochew	
+光明	guang1 meng5	all		100	openteochew	
+光景	guang1 geng2	all		150	openteochew	
+光棍	guang1 gung3	all		100	openteochew	
 免客氣	miang2 keh4 ki3	all,-dieziu	C	150	community	不客氣
 免客氣	mieng2 keh4 ki3	dieziu	C	150	community	不客氣
+免用	meng2 eng7	gekion		150	openteochew	
+免用	miang2 eng7	all,-dieziu		100	openteochew	
+免用	mieng2 eng7	dieziu		100	openteochew	
+免用	ming2 eng7	all,-gekion		150	openteochew	
+兜孫	dau1 sung1	all		100	openteochew	
+入呈	rik8 dian5	tenghai		100	openteochew	
+入呈	rip8 dian5	all,-tenghai		100	openteochew	
+入學	rik8 oh8	tenghai		100	openteochew	
+入學	rip8 oh8	all,-tenghai		100	openteochew	
+入會	rik8 hue6	tenghai		100	openteochew	
+入會	rip8 hue6	all,-tenghai		100	openteochew	
+入秀才	rik8 siu3 zai5	tenghai		100	openteochew	
+入秀才	rip8 siu3 zai5	all,-tenghai		100	openteochew	
+入稟	rik8 bing2	tenghai		100	openteochew	
+入稟	rip8 beng2	gekion		100	openteochew	
+入稟	rip8 bing2	dieziu,suantau,riaupeng,dioion		100	openteochew	
+內地	lai6 di7	all		100	openteochew	
 內底	lai6 doi2	all	C	150	community	裡面
+內面	lai6 meng7	gekion		100	openteochew	
+內面	lai6 ming7	all,-gekion		100	openteochew	
+全個	zng5 gai5	all		100	openteochew	
+兩畔	liang2 boin5	all		100	openteochew	
+公事	gong1 su7	dioion		100	openteochew	
+公事	gong1 sv7	all,-dioion		100	openteochew	
+公司	gong1 si1	all		100	openteochew	
+公堂	gong1 dng5	all		100	openteochew	
+公義	gong1 ngi6	all		100	openteochew	
+公親	gong1 ceng1	gekion		100	openteochew	
+公親	gong1 cing1	all,-gekion		100	openteochew	
+公道	gong1 dau6	all		100	openteochew	
+共計	gang7 goi3	all		100	openteochew	
+兵船	bian1 zung5	all		100	openteochew	
+其餘	ki5 u5	dioion		100	openteochew	
+其餘	ki5 v5	all,-dioion		100	openteochew	
+冊皮	ceh4 pue5	all		100	openteochew	
+冊魚	ceh4 hu5	dioion		100	openteochew	
+冊魚	ceh4 hv5	all,-dioion		100	openteochew	
+冒工	maun6 gang1	all		100	openteochew	
+冒死	maun6 si2	all		100	openteochew	
+冤家	uang1 ge1	all	C	200	hokkien-writing	吵鬧
+冤屈	uang1 kuk4	all	C	200	hokkien-writing	冤枉
+冬至	dang1 zi3	all		100	openteochew	
+凊彩	ceng3 cai2	gekion		150	openteochew	
+凊彩	cing3 cai2	all,-gekion		150	openteochew	
+凊彩做	ceng3 cai2 zo3	gekion		100	openteochew	
+凊彩做	cing3 cai2 zo3	all,-gekion		100	openteochew	
+凌辱	leng5 rok8	all		150	openteochew	
+凜凜	lim2 lim2	all,-tenghai		100	openteochew	
+凜凜	ling2 ling2	tenghai		100	openteochew	
+出世	cuk4 si3	all		100	openteochew	
+出力	cuk4 lak8	all		150	openteochew	
+出去	cuk4 ku3	dioion		100	openteochew	
+出去	cuk4 kv3	all,-dioion		100	openteochew	
+出名	cuk4 mian5	all		150	openteochew	
+出告示	cuk4 go3 si7	all		100	openteochew	
+出在有意	cuk4 do6 u6 i3	all		100	openteochew	
+出外	cuk4 ghua7	all		100	openteochew	
+出奇	cuk4 ki5	all		100	openteochew	
+出恭	cuk4 giong1	all		100	openteochew	
+出所費	cuk4 so2 hui3	all		100	openteochew	
+出珠	cuk4 zu1	all		100	openteochew	
+出眾	cuk4 zeng3	all		100	openteochew	
+出票	cuk4 pie3	dieziu,tenghai		100	openteochew	
+出票	cuk4 pio3	suantau,riaupeng,gekion,dioion		100	openteochew	
+出脫	cuk4 toh4	all		100	openteochew	
+出貨	cuk4 hue3	all		100	openteochew	
+出門	cuk4 mng5	all		100	openteochew	
+刀囝	do1 gian2	all		100	openteochew	
+刁厥	diau1 kiak4	all	C	200	hokkien-writing	刁潑
+刁蹬	diau1 dung3	all	C	200	hokkien-writing	刁難
+分別	hung1 biak8	all,-dieziu		150	openteochew	
+分別	hung1 biek8	dieziu		150	openteochew	
+分明	hung1 meng5	all		100	openteochew	
+分派	hung1 pai3	all		100	openteochew	
+分開	bung1 kui1	all		100	openteochew	
+切切	ciak4 ciak4	all,-dieziu		100	openteochew	
+切切	ciek4 ciek4	dieziu		100	openteochew	
+切要	ciak4 iau3	all,-dieziu		150	openteochew	
+切要	ciek4 iau3	dieziu		150	openteochew	
+划槳	go3 zien2	dieziu,tenghai		100	openteochew	
+划槳	go3 zion2	suantau,riaupeng,gekion,dioion		100	openteochew	
+初一	ciu1 ek4	gekion		100	openteochew	
+初一	ciu1 ik4	all,-gekion		100	openteochew	
+初頭下	co1 tau5 e7	all		100	openteochew	
+刣人	tai5 nang5	all		100	openteochew	
+刣贏	tai5 ian5	all		150	openteochew	
+刣輸	tai5 su1	all		100	openteochew	
+利益	li6 iah4	all		100	openteochew	
+到尾	gau3 bhue2	all		100	openteochew	
+到底	dau3 di2	all		100	openteochew	
+到極	gau3 gek8	all		100	openteochew	
+刻剝	kek4 bak4	all		100	openteochew	
+刻耐	kak4 nain6	all		100	openteochew	
+刻苦	kak4 kou2	all		150	openteochew	
+刻苦忍	kak4 kou2 lung2	all		100	openteochew	
+刻薄	kek4 boh8	all		100	openteochew	
+剁脞	dok4 co7	all	C	200	hokkien-writing	剁碎
+剃頭	ti3 tau5	all		100	openteochew	
+前後	zoin5 au6	all		150	openteochew	
 剎車	sak8 cia1	tenghai			dieghv-ext	
 剎車	sap8 cia1	all,-tenghai			dieghv-ext	
+剝掉	bak4 diau7	all		100	openteochew	
+剝皮	bak4 pue5	all		100	openteochew	
+剝糕粿	bak4 go1 gue2	all		100	openteochew	
+割掉	guah4 diau7	all		100	openteochew	
+割斷	guah4 dng6	all		100	openteochew	
+割稻	guah4 diu6	all		100	openteochew	
+創營	cang3 ian5	all		100	openteochew	
+加倍	gia1 bue6	all		100	openteochew	
+加加	ge1 ge1	all		100	openteochew	
+加樣	ge1 ien7	dieziu,tenghai		100	openteochew	
+加樣	ge1 ion7	suantau,riaupeng,gekion,dioion		100	openteochew	
+勇敢	iong2 gan2	all		150	openteochew	
+勉強	miang2 giang2	all,-dieziu		150	openteochew	
+勉強	mieng2 giang2	dieziu		150	openteochew	
+勒索	lek8 sok4	all		100	openteochew	
+動心	dong6 sim1	all,-tenghai		100	openteochew	
+動心	dong6 sing1	tenghai		100	openteochew	
+動角	dong6 gak4	all	C	200	hokkien-writing	手杖
+勞力	lau5 lak8	all		100	openteochew	
+勞汝	lau5 lu2	dioion		100	openteochew	
+勞汝	lau5 lv2	all,-dioion		100	openteochew	
+勞苦	lau5 kou2	all		100	openteochew	
+勢頭	si3 tau5	all		100	openteochew	
+勤力	kng5 lak8	dioion		100	openteochew	
+勤力	kvng5 lak8	all,-dioion		100	openteochew	
+勤工	kng5 gang1	dioion		150	openteochew	
+勤工	kvng5 gang1	all,-dioion		150	openteochew	
+勸世文	kng3 si3 bhung5	all		100	openteochew	
+勸和	kng3 hua5	all		100	openteochew	
+勸息	kng3 sek4	all		100	openteochew	
+勸戒	kng3 goi3	all		150	openteochew	
+勻勻	ung5 ung5	all		100	openteochew	
+勼摩	giu1 bhua5	all		100	openteochew	
 勿愛	mai3 ain3	all	C	150	community	不要
+包括	bau1 guak4	all		100	openteochew	
+包裹	bau1 go2	all		100	openteochew	
+包領	bau1 nian2	all		150	openteochew	
+匏桸	bu5 hia1	all	C	200	hokkien-writing	水瓢
+匟床	kang3 cng5	all	C	200	hokkien-writing	炕
+匪徒	huin2 tu5	all		100	openteochew	
+匹配	pek4 pue3	gekion		100	openteochew	
+匹配	pik4 pue3	all,-gekion		100	openteochew	
+十一	zak8 ik4	tenghai		100	openteochew	
+十一	zap8 ek4	gekion		100	openteochew	
+十一	zap8 ik4	dieziu,suantau,riaupeng,dioion		100	openteochew	
+十分	zak8 hung1	tenghai		150	openteochew	
+十分	zap8 hung1	all,-tenghai		150	openteochew	
+千里馬	coin1 li2 bhe2	all		100	openteochew	
+半路	buan3 lou7	all		100	openteochew	
+印板	eng3 boin2	gekion		100	openteochew	
+印板	ing3 boin2	all,-gekion		100	openteochew	
+危皮	ngui5 pue5	all		100	openteochew	
+即刻	ziak4 kek4	all,-dieziu		100	openteochew	
+即刻	ziek4 kek4	dieziu		100	openteochew	
 卵仁	nng6 reng5	gekion			dieghv-ext	
 卵仁	nng6 ring5	riaupeng,dioion			dieghv-ext	
 卵仁	nvng6 ring5	dieziu,suantau,tenghai			dieghv-ext	
+卵清	nng6 ceng1	all		100	openteochew	
+卵脬	lang7 pa1	all	C	200	hokkien-writing	陰囊
+厚劃	gau6 ueh8	all		100	openteochew	
+厚待	gau6 tai6	all		150	openteochew	
+厝主	cu3 zu2	all		100	openteochew	
+厝稅	cu3 sue3	all		100	openteochew	
+原告	nguang5 go3	all		100	openteochew	
+原因	nguang5 eng1	gekion		100	openteochew	
+原因	nguang5 ing1	all,-gekion		100	openteochew	
+原由	nguang5 iu5	all		100	openteochew	
+厲害	li6 hai7	all		150	openteochew	
+去佚佗	ku3 tik4 to5	dioion		100	openteochew	
+去佚佗	kv3 tek4 to5	gekion		100	openteochew	
+去佚佗	kv3 tik4 to5	dieziu,suantau,tenghai,riaupeng		100	openteochew	
+參名	cam1 mian5	all,-tenghai		100	openteochew	
+參名	cang1 mian5	tenghai		100	openteochew	
+參詳	cam1 siang5	all,-tenghai		100	openteochew	
+參詳	cang1 siang5	tenghai		100	openteochew	
+反亂	huang2 luang6	all		100	openteochew	
+反反復復	huang2 huang2 hok8 hok8	all		100	openteochew	
+反輾轉	boin2 leng3 dng2	gekion		100	openteochew	
+反輾轉	boin2 ling3 dng2	all,-gekion		100	openteochew	
+反轉	boin2 dng2	all		100	openteochew	
+反轉	huang2 dng2	all		150	openteochew	
+受氣	siu6 ki3	all		100	openteochew	
+受虧	siu6 kui1	all		100	openteochew	
+叛逆	buang6 ngek8	all		100	openteochew	
+口㼦	kou2 gong2	all	C	200	hokkien-writing	漱口杯
+口供	kau2 geng1	all		100	openteochew	
+古傳	gou2 dng7	all		100	openteochew	
+古怪	gu2 guai3	all		100	openteochew	
+古早	gou2 za2	all		100	openteochew	
+另外	leng5 ghua7	all		150	openteochew	
+叩頭	kau3 tau5	all		100	openteochew	
+只回	zi2 hue5	all		100	openteochew	
+只陣	zi2 zung5	all		200	lpc	
+叫轎	gie3 gie7	dieziu,tenghai		100	openteochew	
+叫轎	gio3 gio7	suantau,riaupeng,gekion,dioion		100	openteochew	
+叫醒	gie3 cen2	dieziu,tenghai		100	openteochew	
+叫醒	gio3 cen2	suantau,riaupeng,gekion,dioion		100	openteochew	
+可以	ko2 in2	all		100	openteochew	
+可信	ko2 seng3	gekion		100	openteochew	
+可信	ko2 sing3	all,-gekion		100	openteochew	
+可惜	ko2 sieh4	dieziu,tenghai		150	openteochew	
+可惜	ko2 sioh4	suantau,riaupeng,gekion,dioion		150	openteochew	
+可惡	ko2 u3	all		150	openteochew	
+可愛	ko2 ai3	all		100	openteochew	
+可憐	ko2 liang5	all,-dieziu		150	openteochew	
+可憐	ko2 lieng5	dieziu		150	openteochew	
+可比	ko2 bi2	all		150	openteochew	
+可畏	ko2 ui3	all		150	openteochew	
+可笑	ko2 cie3	dieziu,tenghai		100	openteochew	
+可笑	ko2 cio3	suantau,riaupeng,gekion,dioion		100	openteochew	
+史記	su2 gi3	dioion		100	openteochew	
+史記	sv2 gi3	all,-dioion		100	openteochew	
+司阜	sai1 be6	all		100	openteochew	
+各人	gak4 nang5	all		100	openteochew	
+各樣	gak4 ien7	dieziu,tenghai		100	openteochew	
+各樣	gak4 ion7	suantau,riaupeng,gekion,dioion		100	openteochew	
+各樣	goh4 ien7	dieziu,tenghai		150	openteochew	
+各樣	goh4 ion7	suantau,riaupeng,gekion,dioion		150	openteochew	
+各色	gak4 sek4	all		100	openteochew	
+合共	hah8 gang7	all		100	openteochew	
+合同	hak8 dang5	tenghai		150	openteochew	
+合同	hap8 dang5	all,-tenghai		150	openteochew	
+合家	hak8 ge1	tenghai		100	openteochew	
+合家	hap8 ge1	all,-tenghai		100	openteochew	
+合想	hah8 sien6	dieziu,tenghai		100	openteochew	
+合想	hah8 sion6	suantau,riaupeng,gekion,dioion		100	openteochew	
+合意	hah8 i3	all		150	openteochew	
+合摩	hah8 bhua5	all		100	openteochew	
+合時	hah8 si5	all		100	openteochew	
+合法	hah8 huak4	tenghai		100	openteochew	
+合法	hah8 huap4	all,-tenghai		100	openteochew	
+合用	hah8 eng7	all		100	openteochew	
+合約	hak8 ieh4	tenghai		100	openteochew	
+合約	hap8 ieh4	dieziu		100	openteochew	
+合約	hap8 ioh4	suantau,riaupeng,gekion,dioion		100	openteochew	
+合適	hah8 sek4	all		100	openteochew	
+吉兆	gek4 diau6	gekion		100	openteochew	
+吉兆	gik4 diau6	all,-gekion		100	openteochew	
+吊燈	diau3 deng1	all		100	openteochew	
+同伴	dang5 puan6	all		100	openteochew	
+同僚	dang5 liau5	all		150	openteochew	
+同心	dang5 sim1	all,-tenghai		150	openteochew	
+同心	dang5 sing1	tenghai		150	openteochew	
+同心協力	dang5 sim1 hiap8 lak8	suantau,riaupeng,gekion,dioion		100	openteochew	
+同心協力	dang5 sim1 hiep8 lak8	dieziu		100	openteochew	
+同心協力	dang5 sing1 hiak8 lak8	tenghai		100	openteochew	
+同窗朋友	dang5 teng1 peng5 iu2	all		100	openteochew	
+同門	dang5 mng5	all	C	200	hokkien-writing	連襟
+同類	dang5 lui7	all		100	openteochew	
+名家	mian5 ge1	all		100	openteochew	
+名聲	mian5 sian1	all		100	openteochew	
+名色	mian1 sek4	all	C	200	hokkien-writing	名譽
+名頭	mian1 tau5	all	C	200	hokkien-writing	名聲
+吐瀉	tou3 sia3	all		100	openteochew	
+向頭	hien3 tau5	dieziu,tenghai		100	openteochew	
+向頭	hion3 tau5	suantau,riaupeng,gekion,dioion		100	openteochew	
+君子	gung1 zu2	dioion		100	openteochew	
+君子	gung1 zv2	all,-dioion		100	openteochew	
+吝嗇	liang6 siak4	tenghai		100	openteochew	
+吝嗇	liang6 siap4	suantau,riaupeng,gekion,dioion		100	openteochew	
+吝嗇	lieng6 siep4	dieziu		100	openteochew	
+吞落去	tung1 loh8 ku3	dioion		100	openteochew	
+吞落去	tung1 loh8 kv3	all,-dioion		100	openteochew	
+吟詩	ngim5 si1	all,-tenghai		100	openteochew	
+吟詩	nging5 si1	tenghai		100	openteochew	
+吩咐	hung1 hu3	all		150	openteochew	
+含膿	gam5 lang5	all,-tenghai		100	openteochew	
+含膿	gang5 lang5	tenghai		100	openteochew	
+吵鬧	cau3 naun6	all		150	openteochew	
+吹簫	cue1 siau1	all		100	openteochew	
+告狀	go3 zng7	all		100	openteochew	
+告知	gau3 zai1	all		100	openteochew	
+告示	go3 si7	all		150	openteochew	
+告量	gau3 nien5	dieziu,tenghai		100	openteochew	
+告量	gau3 nion5	suantau,riaupeng,gekion,dioion		100	openteochew	
+周圍	ziu1 ui5	all		100	openteochew	
+周密	ziu1 bhak8	all		100	openteochew	
+周流	ziu1 liu5	all		150	openteochew	
+味素	bhi7 sou3	all		100	openteochew	
+呵咾	o1 lo2	all		150	openteochew	
+呸涎	pui3 nuan6	all		100	openteochew	
+命令	meng6 leng6	all		150	openteochew	
+命運	mian7 ung7	all		100	openteochew	
+呾到	dan3 gau3	all		100	openteochew	
+呾大話	dan3 dua7 ue7	all		100	openteochew	
+呾耍	dan3 sng2	all		100	openteochew	
 呾話	dan3 ue7	all	C	200	community	說話
+呾話含糊	dan3 ue7 gam5 gou5	all,-tenghai		100	openteochew	
+呾話含糊	dan3 ue7 gang5 gou5	tenghai		100	openteochew	
+呾賺	dan3 dan7	all		100	openteochew	
+呾閒話	dan3 oin5 ue7	all		100	openteochew	
+和合	hua5 hah8	all		100	openteochew	
+和尚	hue1 sien5	dieziu,tenghai		200	lpc	
+和尚	hue1 sion5	suantau,riaupeng,gekion,dioion		200	lpc	
+和尚	hue5 sien7	dieziu,tenghai		100	openteochew	
+和尚	hue5 sion7	suantau,riaupeng,gekion,dioion		100	openteochew	
+和尚婆	hue5 sien7 pua5	dieziu,tenghai		100	openteochew	
+和尚婆	hue5 sion7 pua5	suantau,riaupeng,gekion,dioion		100	openteochew	
+和睦	hua5 mok8	all		150	openteochew	
+和美	hua5 min2	all		100	openteochew	
+咒罵	ziu3 men7	all		100	openteochew	
+咒誓	ziu3 zua7	all		150	openteochew	
+咖喱	ga1 li5	all	C	200	hokkien-writing	咖喱
+哀哭	ai1 kau3	all		100	openteochew	
+品行	beng2 heng6	gekion		100	openteochew	
+品行	bing2 heng6	all,-gekion		100	openteochew	
+哈味	ha1 bhi7	all		100	openteochew	
+哋𫢗	di7 diang1	all	J	200	lpc	“who”, 李永明 1959《潮州方言》
+唐人	deng7 nang5	all		200	lpc	
 唔該	m6 gai1	all	C	150	community	勞駕、謝謝
+唱曲	cie3 kek4	dieziu,tenghai		150	openteochew	
+唱曲	cio3 kek4	suantau,riaupeng,gekion,dioion		150	openteochew	
+唱歌	cie3 gua1	dieziu,tenghai		100	openteochew	
+唱歌	cio3 gua1	suantau,riaupeng,gekion,dioion		100	openteochew	
+唸書	liam7 zu1	dioion		100	openteochew	
+唸書	liam7 zv1	suantau,riaupeng,gekion		100	openteochew	
+唸書	liang7 zv1	tenghai		100	openteochew	
+唸書	liem7 zv1	dieziu		100	openteochew	
+唸經	liam7 geng1	suantau,riaupeng,gekion,dioion		100	openteochew	
+唸經	liang7 geng1	tenghai		100	openteochew	
+唸經	liem7 geng1	dieziu		100	openteochew	
+問候	mng7 hau7	all		150	openteochew	
+啱啱	ngam1 ngam1	all,-tenghai		200	lpc	
+啱啱	ngang1 ngang1	tenghai		200	lpc	
+善惡	siang6 ak4	all,-dieziu		100	openteochew	
+善惡	sieng6 ak4	dieziu		100	openteochew	
+喇架	la1 ge3	all		100	openteochew	
+喉嚨	au5 leng5	all		100	openteochew	
+喊轎	ham3 gie7	dieziu		100	openteochew	
+喊轎	ham3 gio7	suantau,riaupeng,gekion,dioion		100	openteochew	
+喊轎	hang3 gie7	tenghai		100	openteochew	
+喊醒	ham3 cen2	all,-tenghai		100	openteochew	
+喊醒	hang3 cen2	tenghai		100	openteochew	
+喙涎	cui3 nuan6	all		100	openteochew	
+喜事	hi2 su7	dioion		100	openteochew	
+喜事	hi2 sv7	all,-dioion		100	openteochew	
+喜樂	hi2 lak8	all		100	openteochew	
+喜神	hi2 seng5	gekion		100	openteochew	
+喜神	hi2 sing5	all,-gekion		100	openteochew	
+喝勢	huah4 si3	all		100	openteochew	
+喪事	sng1 su7	dioion		100	openteochew	
+喪事	sng1 sv7	all,-dioion		100	openteochew	
+喪心	sang3 sim1	all,-tenghai		100	openteochew	
+喪心	sang3 sing1	tenghai		100	openteochew	
+喪膽	sang3 dan2	all		100	openteochew	
+單丁	duan1 deng1	all	C	200	hokkien-writing	獨生子
+單人	duan1 nang5	all		100	openteochew	
+嘀嗒	di1 da5	all		100	openteochew	
+嘁水	cek4 zui2	all		100	openteochew	
+嘔噦	au2 ueh4	all	C	200	hokkien-writing	嘔吐
+器具	ki3 gu6	all		150	openteochew	
+噴水	pung3 zui2	all		100	openteochew	
+嚇人驚	heh4 nang5 gian1	all		100	openteochew	
+嚴肅	ngiam5 sok4	suantau,riaupeng,gekion,dioion		100	openteochew	
+嚴肅	ngiang5 sok4	tenghai		100	openteochew	
+嚴肅	ngiem5 sok4	dieziu		100	openteochew	
+囉嗦	lo1 so1	all		100	openteochew	
+囉囉嗦嗦	lo1 lo1 so1 so1	all		100	openteochew	
+四散	si3 suan3	all		100	openteochew	
+四方	si3 bang1	all		100	openteochew	
+四肢	si3 zin1	all		100	openteochew	
+囝婿	gian2 sai3	all		100	openteochew	
+囝孫	gian2 sung1	all		100	openteochew	
+囝日	gian2 rek8	gekion	F	200	lpc	“today”
+囝日	gian2 rik8	all,-gekion	F	200	lpc	“today”
+回來	hue5 lai5	all		100	openteochew	
+回信	hue5 seng3	gekion		100	openteochew	
+回信	hue5 sing3	all,-gekion		100	openteochew	
+回字	hue5 ri7	all		100	openteochew	
+回家	hue5 ge1	all		100	openteochew	
+回話	hue5 ue7	all		150	openteochew	
+回頭	hue5 tau5	all		100	openteochew	
+因此	eng1 cv2	gekion		100	openteochew	
+因此	ing1 cu2	dioion		100	openteochew	
+因此	ing1 cv2	dieziu,suantau,tenghai,riaupeng		100	openteochew	
+因爲	eng1 ui6	gekion		100	openteochew	
+因爲	ing1 ui6	all,-gekion		100	openteochew	
+因端	eng1 duang1	gekion		100	openteochew	
+因端	ing1 duang1	all,-gekion		100	openteochew	
+囤積	dung1 zek4	all		100	openteochew	
+囤金積玉	dung1 gim1 zek4 ghek8	all,-tenghai		100	openteochew	
+囤金積玉	dung1 ging1 zek4 ghek8	tenghai		100	openteochew	
+囥摩	kng3 bhua5	all		150	openteochew	
+困囝	kung3 gian2	all		100	openteochew	
+困惰	kung3 duan6	all		150	openteochew	
+困𤺪	kung3 siang5	all,-dieziu		100	openteochew	
+困𤺪	kung3 sieng5	dieziu		100	openteochew	
+固執	gu3 zik4	tenghai		100	openteochew	
+固執	gu3 zip4	all,-tenghai		100	openteochew	
+國史	gok4 su2	dioion		100	openteochew	
+國史	gok4 sv2	all,-dioion		100	openteochew	
+園籬	hng5 li5	all		100	openteochew	
+土話	tou2 ue7	all		100	openteochew	
+土談	tou2 tam5	all,-tenghai		150	openteochew	
+土談	tou2 tang5	tenghai		150	openteochew	
+在上	do6 zien7	dieziu,tenghai		100	openteochew	
+在上	do6 zion7	suantau,riaupeng,gekion,dioion		100	openteochew	
+在內	do6 lai6	all		100	openteochew	
+在外	do6 ghua7	all		100	openteochew	
+在頂	do6 deng2	all		100	openteochew	
+地位	di7 ui7	all		100	openteochew	
+地圖	di7 dou5	all		100	openteochew	
+地方	di7 hng1	all		150	openteochew	
+地界	di7 gai3	all		100	openteochew	
 地豆	di7 dau7	all			dieghv-ext	
+地骹	di7 ka1	all		100	openteochew	
+坐位	zo6 ui7	all		100	openteochew	
+坐轎	zo6 gie7	dieziu,tenghai		100	openteochew	
+坐轎	zo6 gio7	suantau,riaupeng,gekion,dioion		100	openteochew	
+坔塗	lam3 tou5	all,-tenghai		100	openteochew	
+坔塗	lang3 tou5	tenghai		100	openteochew	
+坫摩	diam3 bhua5	suantau,riaupeng,gekion,dioion		100	openteochew	
+坫摩	diang3 bhua5	tenghai		100	openteochew	
+坫摩	diem3 bhua5	dieziu		100	openteochew	
+垃圾	nah4 sak4	tenghai		150	openteochew	
+垃圾	nah4 sap4	all,-tenghai		150	openteochew	
+垃圾相	nah4 sak4 sien3	tenghai	C	200	hokkien-writing	不乾不淨
+垃圾相	nah4 sap4 sien3	dieziu	C	200	hokkien-writing	不乾不淨
+垃圾相	nah4 sap4 sion3	suantau,riaupeng,gekion,dioion	C	200	hokkien-writing	不乾不淨
+垢圿	gau2 goih4	all	C	200	hokkien-writing	污垢
+城樓	sian5 lau5	all		100	openteochew	
+城牆	sian5 cien5	dieziu,tenghai		100	openteochew	
+城牆	sian5 cion5	suantau,riaupeng,gekion,dioion		100	openteochew	
+埠頭	bou1 tau5	all		100	openteochew	
+執一	zik4 ik4	tenghai		100	openteochew	
+執一	zip4 ek4	gekion		100	openteochew	
+執一	zip4 ik4	dieziu,suantau,riaupeng,dioion		100	openteochew	
+執意	zik4 i3	tenghai		150	openteochew	
+執意	zip4 i3	all,-tenghai		150	openteochew	
+執拗	zik4 au2	tenghai		100	openteochew	
+執拗	zip4 au2	all,-tenghai		100	openteochew	
+執滯	zik4 ti3	tenghai		100	openteochew	
+執滯	zip4 ti3	all,-tenghai		100	openteochew	
+執癖	zik4 piah4	tenghai		150	openteochew	
+執癖	zip4 piah4	all,-tenghai		150	openteochew	
+堅固	giang1 gu3	all,-dieziu		150	openteochew	
+堅固	gieng1 gu3	dieziu		150	openteochew	
+堅橂	giang1 doin7	all,-dieziu		100	openteochew	
+堅橂	gieng1 doin7	dieziu		100	openteochew	
+堅硬	giang1 nge6	all,-dieziu		100	openteochew	
+堅硬	gieng1 nge6	dieziu		100	openteochew	
+堪該	kam1 gai1	all,-tenghai		100	openteochew	
+堪該	kang1 gai1	tenghai		100	openteochew	
+報仇	bo3 ciu5	all		150	openteochew	
+報信	bo3 seng3	gekion		100	openteochew	
+報信	bo3 sing3	all,-gekion		100	openteochew	
+報消息	bo3 sie1 sik4	dieziu,tenghai		100	openteochew	
+報消息	bo3 sio1 sek4	gekion		100	openteochew	
+報消息	bo3 sio1 sik4	suantau,riaupeng,dioion		100	openteochew	
+報知	bo3 zai1	all		150	openteochew	
+報答	bo3 dak4	tenghai		100	openteochew	
+報答	bo3 dap4	all,-tenghai		100	openteochew	
+報賞	bo3 sien2	dieziu,tenghai		100	openteochew	
+報賞	bo3 sion2	suantau,riaupeng,gekion,dioion		100	openteochew	
+塊囝	go3 gian2	all		100	openteochew	
+塗泥	tou5 nin5	all		100	openteochew	
+境界	geng2 gai3	all		100	openteochew	
+境遇	geng2 ngo6	all		100	openteochew	
+墨水罐	bhak8 zui2 guang3	all		100	openteochew	
+墳墓	pung5 mon6	all		100	openteochew	
+墳山	pung5 suan1	all		100	openteochew	
+壅肥	eng3 bui5	all		100	openteochew	
+壯健	zang3 giang6	all,-dieziu		150	openteochew	
+壯健	zang3 gieng6	dieziu		150	openteochew	
+夏至	he7 zi3	all		100	openteochew	
 外口	ghua7 kau2	all	C	150	community	外面
+外孫	ghua7 sung1	all		100	openteochew	
+外家	ghua7 ge1	all	C	200	hokkien-writing	娘家
+外貌	ghua7 maun6	all		100	openteochew	
+外面	ghua7 meng7	gekion		100	openteochew	
+外面	ghua7 ming7	all,-gekion		100	openteochew	
+外頭	ghua7 tau5	all		100	openteochew	
+夗房	uk8 bang5	dieziu,suantau		100	openteochew	
 多謝	do1 sia7	all	C	200	community	謝謝
+夜旰	men5 gua3	all		100	openteochew	
+夜昏	men5 hng1	all		100	openteochew	
+夠水	gau3 zui2	all		100	openteochew	
+夢見	mang7 gin3	all		100	openteochew	
+夥記	hue2 gi3	all		100	openteochew	
+大事	dua7 su7	dioion		100	openteochew	
+大事	dua7 sv7	all,-dioion		100	openteochew	
+大人	dua7 nang5	all		100	openteochew	
+大兜囝	dua7 dau1 gian2	all		100	openteochew	
+大勢	dai6 si3	all		150	openteochew	
+大半	dua7 buan3	all		100	openteochew	
+大厝	dua7 cu3	all		100	openteochew	
+大官	da1 guan1	all	C	200	hokkien-writing	公公
+大家	da1 ge1	all	C	200	hokkien-writing	婆婆
+大家	dua7 ge1	all	C	200	hokkien-writing	婆婆
+大家官	da1 ge1 guan1	all	C	200	hokkien-writing	公婆
+大家官	dua7 ge1 guan1	all	C	200	hokkien-writing	公婆
+大意	dai6 i3	all		100	openteochew	
+大桶	dua7 tang2	all		100	openteochew	
+大概	dai6 kai3	all		150	openteochew	
+大母物	dua7 bho2 mueh8	all		100	openteochew	
+大水	dua7 zui2	all		100	openteochew	
+大炮	dua7 pau3	all		100	openteochew	
+大略	dai6 liak8	all		150	openteochew	
+大聲	dua7 sian1	all		100	openteochew	
+大膽	dua7 dan2	all		100	openteochew	
+大臣	dai6 ceng5	gekion		100	openteochew	
+大臣	dai6 cing5	all,-gekion		100	openteochew	
+大舌	dua7 zih8	all		100	openteochew	
+大袍	dua7 pau5	all		100	openteochew	
+大要	dai6 iau3	all		100	openteochew	
+大銃	dua7 ceng3	all		100	openteochew	
+大門	dua7 mng5	all		100	openteochew	
+大頭腦	dua7 tau5 lo2	all	C	200	hokkien-writing	大官員
+大風	dua7 huang1	all		100	openteochew	
+天下	tin1 e6	all		150	openteochew	
+天平	tiang1 peng5	all,-dieziu		100	openteochew	
+天平	tieng1 peng5	dieziu		100	openteochew	
+天時	tin1 si5	all		100	openteochew	
+天時晴	tin1 si5 zen5	all		100	openteochew	
+天晴	tin1 zen5	all		100	openteochew	
+天氣	tin1 ki3	all		100	openteochew	
+天然	tiang1 riang5	all,-dieziu		100	openteochew	
+天然	tieng1 rieng5	dieziu		100	openteochew	
+太子	tai3 zu2	dioion		100	openteochew	
+太子	tai3 zv2	all,-dioion		100	openteochew	
+太平	tai3 peng5	all		100	openteochew	
+夫人	hu1 reng5	gekion		100	openteochew	
+夫人	hu1 ring5	all,-gekion		100	openteochew	
+夭絀	iau2 zuah8	all		100	openteochew	
+失信	sek4 seng3	gekion		150	openteochew	
+失信	sik4 sing3	all,-gekion		150	openteochew	
+失明	sek4 meng5	gekion		100	openteochew	
+失明	sik4 meng5	all,-gekion		100	openteochew	
+失望	sek4 mon7	gekion		100	openteochew	
+失望	sik4 mon7	all,-gekion		100	openteochew	
 失禮	sek4 li2	gekion	C	150	community	不好意思、失禮
 失禮	sik4 li2	dioion	C	150	community	不好意思、失禮
 失禮	sik4 loi2	dieziu,suantau,tenghai,riaupeng	C	150	community	不好意思、失禮
+失約	sek4 ioh4	gekion		150	openteochew	
+失約	sik4 ieh4	dieziu,tenghai		150	openteochew	
+失約	sik4 ioh4	suantau,riaupeng,dioion		150	openteochew	
+失臉	sek4 liang2	gekion		100	openteochew	
+失臉	sik4 liang2	suantau,tenghai,riaupeng,dioion		100	openteochew	
+失臉	sik4 lieng2	dieziu		100	openteochew	
+失落	sek4 loh8	gekion		100	openteochew	
+失落	sik4 loh8	all,-gekion		100	openteochew	
+失誤	sek4 ghou7	gekion		100	openteochew	
+失誤	sik4 ghou7	all,-gekion		100	openteochew	
+失辱	sek4 rok8	gekion		100	openteochew	
+失辱	sik4 rok8	all,-gekion		100	openteochew	
+失錯	sek4 co3	gekion		100	openteochew	
+失錯	sik4 co3	all,-gekion		100	openteochew	
+奇巧	ki5 ka2	all		150	openteochew	
+奇怪	ki5 guai3	all		150	openteochew	
+奇異	ki5 i6	all		150	openteochew	
+奧妙	au3 bhiau7	all		100	openteochew	
+女婢	nng2 bi6	all		100	openteochew	
+奴僕	noun5 bok8	all		100	openteochew	
+奶母	nin1 bho2	all		100	openteochew	
+奸狡	gang1 gau2	all		100	openteochew	
+奸詐	gang1 za3	all		150	openteochew	
+好名聲	ho2 mian5 sian1	all		100	openteochew	
+好心	ho2 sim1	all,-tenghai		100	openteochew	
+好心	ho2 sing1	tenghai		100	openteochew	
+好款待	ho2 kuang2 tai6	all		100	openteochew	
+好漢	ho2 hang3	all		100	openteochew	
+好生事	haun3 sen1 su7	dioion		100	openteochew	
+好生事	haun3 sen1 sv7	all,-dioion		100	openteochew	
 好睇	ho2 tain2	gekion,dioion	C	200	community	好看
 好睇	ho2 toin2	dieziu,suantau,tenghai,riaupeng	C	200	community	好看
+好笑	ho2 cie3	dieziu,tenghai		150	openteochew	
+好笑	ho2 cio3	suantau,riaupeng,gekion,dioion		150	openteochew	
+好色	haun3 sek4	all		100	openteochew	
+好過	ho2 gue3	all		100	openteochew	
+好酒色	haun3 ziu2 sek4	all		100	openteochew	
+好食	haun3 ziah8	all		100	openteochew	
+好食	ho2 ziah8	all		100	openteochew	
+如意	ru5 i3	all		150	openteochew	
+如約	ru5 ieh4	dieziu,tenghai		100	openteochew	
+如約	ru5 ioh4	suantau,riaupeng,gekion,dioion		100	openteochew	
+如若	ru5 riak8	all		100	openteochew	
+如願	ru5 nguang6	all		100	openteochew	
+妒忌	gou3 gi6	all		100	openteochew	
+妖精	iau1 zian1	all		100	openteochew	
+妝奩	zng1 liam5	suantau,riaupeng,gekion,dioion		100	openteochew	
+妝奩	zng1 liang5	tenghai		100	openteochew	
+妝奩	zng1 liem5	dieziu		100	openteochew	
+妥當	to2 dang3	all		150	openteochew	
+妨礙	huang5 ghai7	all		150	openteochew	
+妻舅	ci1 gu6	all		100	openteochew	
+委員	ui2 uang5	all		100	openteochew	
+姦夫	gang1 hu1	all		100	openteochew	
+姦淫	gang1 im5	all,-tenghai		100	openteochew	
+姦淫	gang1 ing5	tenghai		100	openteochew	
+威嚴	ui1 ngiam5	suantau,riaupeng,gekion,dioion		100	openteochew	
+威嚴	ui1 ngiang5	tenghai		100	openteochew	
+威嚴	ui1 ngiem5	dieziu		100	openteochew	
+威風	ui1 hong1	all		100	openteochew	
+威風凜凜	ui1 hong1 lim2 lim2	all,-tenghai		100	openteochew	
+威風凜凜	ui1 hong1 ling2 ling2	tenghai		100	openteochew	
+娶婦	cua7 bhou2	all		100	openteochew	
+娶親	cua7 ceng1	gekion		100	openteochew	
+娶親	cua7 cing1	all,-gekion		100	openteochew	
+娼妓	ciang1 gi6	all		100	openteochew	
+嫁妝	ge3 zng1	all		100	openteochew	
+嫩嫩	lung3 lung3	all		100	openteochew	
+嬭母	ni1 bho2	all	C	200	hokkien-writing	奶媽
+字典	ri7 diang2	all,-dieziu		100	openteochew	
+字典	ri7 dieng2	dieziu		100	openteochew	
+字母	ri7 bho2	all		100	openteochew	
+字號	ri7 ho7	all		150	openteochew	
+孤僻	gou1 piah4	all		100	openteochew	
+孤獨	gou1 dok8	all		100	openteochew	
+孤獨相	gou1 dak8 sien3	dieziu,tenghai		100	openteochew	
+孤獨相	gou1 dak8 sion3	suantau,riaupeng,gekion,dioion		100	openteochew	
+孤老	gou2 lau2	all	C	200	hokkien-writing	孤寡老人
+孤老	gu1 lau2	all	C	200	hokkien-writing	孤寡老人
+孥囝	nou1 gian2	all		200	lpc	
+孥囝	noun5 gian2	all	C	200	hokkien-writing	孩子
 孬睇	mo2 tain2	gekion,dioion	C	150	community	難看
 孬睇	mo2 toin2	dieziu,suantau,tenghai,riaupeng	C	150	community	難看
+學古	oh8 gou2	all		100	openteochew	
+學問	hak8 mng7	all		100	openteochew	
+學樣	oh8 ien7	dieziu,tenghai		100	openteochew	
+學樣	oh8 ion7	suantau,riaupeng,gekion,dioion		100	openteochew	
+學生	hak8 seng1	all		100	openteochew	
+學習	hak8 sik8	tenghai		100	openteochew	
+學習	hak8 sip8	all,-tenghai		100	openteochew	
+守寡	siu2 gua2	all		100	openteochew	
+守法	siu2 huak4	tenghai		100	openteochew	
+守法	siu2 huap4	all,-tenghai		100	openteochew	
+安慰	uan1 ue3	all		150	openteochew	
+安排	ang1 bai5	all		150	openteochew	
+安排	uan1 bai5	all		100	openteochew	
+安然	uan1 riang5	all,-dieziu		100	openteochew	
+安然	uan1 rieng5	dieziu		100	openteochew	
+安穩	uan1 ung2	all		100	openteochew	
+安靜	uan1 zen6	all		150	openteochew	
+完糧	uang5 nien5	dieziu,tenghai		100	openteochew	
+完糧	uang5 nion5	suantau,riaupeng,gekion,dioion		100	openteochew	
+官府	guan1 hu2	all		100	openteochew	
+官正	guan1 zian3	all		150	openteochew	
+定期	dian7 ki5	all		100	openteochew	
+定着	dian7 dieh8	dieziu,tenghai		150	openteochew	
+定着	dian7 dioh8	suantau,riaupeng,gekion,dioion		150	openteochew	
+定着愛	dian7 dieh8 ain3	dieziu,tenghai		100	openteochew	
+定着愛	dian7 dioh8 ain3	suantau,riaupeng,gekion,dioion		100	openteochew	
+定約	dian7 ieh4	dieziu,tenghai		100	openteochew	
+定約	dian7 ioh4	suantau,riaupeng,gekion,dioion		100	openteochew	
+定罪	dian7 zue6	all		150	openteochew	
+客店	keh4 diam3	suantau,riaupeng,gekion,dioion		100	openteochew	
+客店	keh4 diang3	tenghai		100	openteochew	
+客店	keh4 diem3	dieziu		100	openteochew	
+客廳	kah4 tian1	all		100	openteochew	
+客廳	keh4 tian1	all		100	openteochew	
+宰相	zai2 siang3	all		100	openteochew	
+家事	ge1 su7	dioion		150	openteochew	
+家事	ge1 sv7	all,-dioion		150	openteochew	
+家人	ge1 reng5	gekion		100	openteochew	
+家人	ge1 ring5	all,-gekion		100	openteochew	
+家伙	ge1 hue2	all		150	openteochew	
+家伙相接	ge1 hue2 sie1 zih4	dieziu,tenghai		100	openteochew	
+家伙相接	ge1 hue2 sio1 zih4	suantau,riaupeng,gekion,dioion		100	openteochew	
+家內	ge1 lai6	all		100	openteochew	
+家屬	ge1 sok8	all		100	openteochew	
 家己	ga1 gi7	all			dieghv-ext	
 家己人	ga1 gi7 nang5	all			dieghv-ext	
+家己儂	ga1 gi7 nang5	all	C	200	hokkien-writing	自己人
+家業	ge1 ngiak8	tenghai		150	openteochew	
+家業	ge1 ngiap8	suantau,riaupeng,gekion,dioion		150	openteochew	
+家業	ge1 ngiep8	dieziu		150	openteochew	
+家眷	ge1 guang3	all		100	openteochew	
+家神	ge1 seng5	gekion		100	openteochew	
+家神	ge1 sing5	all,-gekion		100	openteochew	
+家私	ge1 si1	all	C	200	hokkien-writing	家具
+家私物件	ge1 si1 mueh8 gian6	all		100	openteochew	
+家財	ge1 cai5	all		100	openteochew	
+家資	ge1 zu1	dioion		150	openteochew	
+家資	ge1 zv1	all,-dioion		150	openteochew	
+家長	ge1 dien2	dieziu,tenghai	C	200	hokkien-writing	經理
+家長	ge1 dion2	suantau,riaupeng,gekion,dioion	C	200	hokkien-writing	經理
+容貌	iong5 maun6	all		100	openteochew	
+宿歇	suah4 hiah4	all		100	openteochew	
+寂寞	sok4 mok8	all		100	openteochew	
+寃家	uang1 ge1	all	C	200	hokkien-writing	吵鬧
+寄信	gia3 seng3	gekion		100	openteochew	
+寄信	gia3 sing3	all,-gekion		100	openteochew	
+寄託	gia3 toh4	all		150	openteochew	
+密密	bhak8 bhak8	all		100	openteochew	
+富厚	bu3 gau6	all		100	openteochew	
+富足	bu3 zok4	all		100	openteochew	
+寒死	guan5 si2	all		100	openteochew	
+實在	sek8 zai6	gekion		150	openteochew	
+實在	sik8 zai6	all,-gekion		150	openteochew	
+審問	sim2 mng7	all,-tenghai		100	openteochew	
+審問	sing2 mng7	tenghai		100	openteochew	
+寬容	kuang1 iong5	all		150	openteochew	
+寬寬	kuan1 kuan1	all		150	openteochew	
+寬闊	kuang1 kuah4	all		100	openteochew	
+寶貝	bo2 bue3	all		100	openteochew	
+寸進	cung3 zeng3	gekion	C	200	hokkien-writing	進步
+寸進	cung3 zing3	all,-gekion	C	200	hokkien-writing	進步
+封皮	huang1 pue5	all		100	openteochew	
+射箭	sia7 zin3	all		100	openteochew	
+將來	ziang1 lai5	all		100	openteochew	
+專心	zuang1 sim1	all,-tenghai		150	openteochew	
+專心	zuang1 sing1	tenghai		150	openteochew	
+專愛	zuang1 ain3	all		100	openteochew	
+尊敬	zung1 geng3	all		100	openteochew	
+尊貴	zung1 gui3	all		100	openteochew	
+尊重	zung1 dong6	all		100	openteochew	
+尊駕	zung1 ge3	all		100	openteochew	
+尋着	cim5 dieh8	dieziu		100	openteochew	
+尋着	cim5 dioh8	suantau,riaupeng,gekion,dioion		100	openteochew	
+尋着	cing5 dieh8	tenghai		100	openteochew	
+尋覓	cim5 cue7	all,-tenghai		100	openteochew	
+尋覓	cing5 cue7	tenghai		100	openteochew	
+對對	dui3 dui3	all		100	openteochew	
+對敵	dui3 dek8	all		150	openteochew	
+對面	dui3 meng7	gekion		100	openteochew	
+對面	dui3 ming7	all,-gekion		100	openteochew	
+對頭	dui3 tau5	all		150	openteochew	
+小人	siau2 reng5	gekion		100	openteochew	
+小人	siau2 ring5	all,-gekion		100	openteochew	
+小寫	sie2 sia2	dieziu,tenghai		100	openteochew	
+小寫	sio2 sia2	suantau,riaupeng,gekion,dioion		100	openteochew	
+小心	sie2 sim1	dieziu		150	openteochew	
+小心	sie2 sing1	tenghai		150	openteochew	
+小心	sio2 sim1	suantau,riaupeng,gekion,dioion		150	openteochew	
+小路	sie2 lou7	dieziu,tenghai		100	openteochew	
+小路	sio2 lou7	suantau,riaupeng,gekion,dioion		100	openteochew	
+小郎	sie2 nng5	dieziu,tenghai	C	200	hokkien-writing	小叔子
+小郎	sio2 nng5	suantau,riaupeng,gekion,dioion	C	200	hokkien-writing	小叔子
+小雅	siau2 ngia2	all		100	openteochew	
+少少	sie3 sie3	dieziu,tenghai		150	openteochew	
+少少	sio3 sio3	suantau,riaupeng,gekion,dioion		150	openteochew	
+少年	siau3 nin5	all		100	openteochew	
+少有	zie2 u6	dieziu,tenghai		100	openteochew	
+少有	zio2 u6	suantau,riaupeng,gekion,dioion		100	openteochew	
+少禮	siau2 li2	all		100	openteochew	
+少禮事	siau2 li2 su7	dioion		100	openteochew	
+少禮事	siau2 li2 sv7	all,-dioion		100	openteochew	
+尙且	siang6 cian2	all		150	openteochew	
+尪囝	ang1 gian2	all		100	openteochew	
+就是	ziu6 si6	all		100	openteochew	
+尻脊	ga1 ziah4	all	C	200	hokkien-writing	脊背
 尾翼	bhue2 iah8	all			dieghv-ext	
+尿壺	rie7 hu5	dieziu,tenghai		100	openteochew	
+尿壺	rio7 hu5	suantau,riaupeng,gekion,dioion		100	openteochew	
+尿脬	rie7 pa1	dieziu,tenghai	C	200	hokkien-writing	膀胱
+尿脬	rio7 pa1	suantau,riaupeng,gekion,dioion	C	200	hokkien-writing	膀胱
+居住	gu1 zu6	dioion		100	openteochew	
+居住	gv1 zu6	all,-dioion		100	openteochew	
+屎溝	sai2 gau1	all		100	openteochew	
+屑囝	suk4 gian2	all		100	openteochew	
+展開	diang2 kui1	all,-dieziu		100	openteochew	
+展開	dieng2 kui1	dieziu		100	openteochew	
+屢屢	lu2 lu2	all		150	openteochew	
+屢次	lu2 cu3	dioion		100	openteochew	
+屢次	lu2 cv3	all,-dioion		100	openteochew	
+山坑	suan1 ken1	all		100	openteochew	
+山洞	suan1 dang7	all		100	openteochew	
+山空	suan1 kang1	all		100	openteochew	
+山頂	suan1 deng2	all		100	openteochew	
+崎嶇	ki1 ku1	all		150	openteochew	
+嵁硈	kam5 kiak8	all,-tenghai	C	200	hokkien-writing	坎坷
+嵁硈	kang5 kiak8	tenghai	C	200	hokkien-writing	坎坷
+工夫	gang1 hu1	all		100	openteochew	
 工夫茶	gang1 hu1 de5	all			dieghv-ext	
 工課	kang1 kue3	all			dieghv-ext	
+工資	gang1 zu1	dioion		100	openteochew	
+工資	gang1 zv1	all,-dioion		100	openteochew	
+工錢	gang1 zin5	all		150	openteochew	
+巫術	bhu5 suk8	all		100	openteochew	
+差不多	ca1 buk4 do1	all		100	openteochew	
+差役	ce1 hiah8	all		100	openteochew	
+差毋多	ca1 m7 do1	all		150	openteochew	
+差錯	ca1 co3	all		100	openteochew	
+布田	bou3 cang5	all		100	openteochew	
+布碎	bou3 cui3	all		100	openteochew	
+布篷	bou3 pang5	all		100	openteochew	
+布袋	bou3 do7	all		100	openteochew	
 師父	sai1 be6	all			dieghv-ext	
+常常	sien5 sien5	dieziu,tenghai		150	openteochew	
+常常	sion5 sion5	suantau,riaupeng,gekion,dioion		150	openteochew	
+常時	sien5 si5	dieziu,tenghai		100	openteochew	
+常時	sion5 si5	suantau,riaupeng,gekion,dioion		100	openteochew	
+幫助	bang1 zo6	all		150	openteochew	
+干證	gang1 zeng3	all		100	openteochew	
+平和	peng5 hua5	all		100	openteochew	
+平安	peng5 ang1	all		150	openteochew	
+平常	peng5 sien5	dieziu,tenghai		100	openteochew	
+平常	peng5 sion5	suantau,riaupeng,gekion,dioion		100	openteochew	
+平樣	ben5 ien7	dieziu,tenghai		150	openteochew	
+平樣	ben5 ion7	suantau,riaupeng,gekion,dioion		150	openteochew	
+幸得	heng6 dek4	gekion		100	openteochew	
+幸得	heng6 dik4	all,-gekion		100	openteochew	
+幼細	iun3 soi3	all		100	openteochew	
+幾個	gui2 gai5	all		100	openteochew	
+庇蔭	bi3 im3	all,-tenghai		100	openteochew	
+庇蔭	bi3 ing3	tenghai		100	openteochew	
+床櫃	cng5 guin7	all		100	openteochew	
 底個	di7 gai5	all	C	150	community	哪個、誰
 底塊	di7 go3	all	C	200	community	哪裡
+底子	doi2 zu2	dioion		100	openteochew	
+底子	doi2 zv2	all,-dioion		100	openteochew	
+底時	di5 si5	all		100	openteochew	
+底面	doi2 meng7	gekion		100	openteochew	
+底面	doi2 ming7	all,-gekion		100	openteochew	
+底𫢗	di7 diang1	all		200	lpc	
+店主	diam3 zu2	suantau,riaupeng,gekion,dioion		100	openteochew	
+店主	diang3 zu2	tenghai		100	openteochew	
+店主	diem3 zu2	dieziu		100	openteochew	
+店家	diam3 ge1	suantau,riaupeng,gekion,dioion		100	openteochew	
+店家	diang3 ge1	tenghai		100	openteochew	
+店家	diem3 ge1	dieziu		100	openteochew	
+店舖	diam3 pou3	suantau,riaupeng,gekion,dioion		100	openteochew	
+店舖	diang3 pou3	tenghai		100	openteochew	
+店舖	diem3 pou3	dieziu		100	openteochew	
+庫房	kou3 bang5	all		100	openteochew	
+庶民	su3 meng5	gekion		100	openteochew	
+庶民	su3 ming5	all,-gekion		100	openteochew	
+廢壞	hui3 huai6	all		100	openteochew	
+廢害	hui3 hai7	all		100	openteochew	
+延纏	eng5 din5	gekion		100	openteochew	
+延纏	ing5 din5	all,-gekion		100	openteochew	
 弓蕉	geng1 zie1	dieziu,tenghai			dieghv-ext	
 弓蕉	geng1 zio1	suantau,riaupeng,gekion,dioion			dieghv-ext	
+引書	eng2 zv1	gekion		100	openteochew	
+引書	ing2 zu1	dioion		100	openteochew	
+引書	ing2 zv1	dieziu,suantau,tenghai,riaupeng		100	openteochew	
+引誘	eng2 iu2	gekion		150	openteochew	
+引誘	ing2 iu2	all,-gekion		150	openteochew	
+引𤆬	eng2 cua7	gekion		100	openteochew	
+引𤆬	ing2 cua7	all,-gekion		100	openteochew	
+弟子	di6 zu2	dioion		100	openteochew	
+弟子	di6 zv2	all,-dioion		100	openteochew	
+弦線	hin5 suan3	all		100	openteochew	
+強奪	kiang5 doh8	all		100	openteochew	
+強姦	kiang5 gang1	all		150	openteochew	
+強搶	kiang5 cien2	dieziu,tenghai		100	openteochew	
+強搶	kiang5 cion2	suantau,riaupeng,gekion,dioion		100	openteochew	
+強迫	kiang5 bek4	all		100	openteochew	
+強過	gien5 gue3	dieziu,tenghai		100	openteochew	
+強過	gion5 gue3	suantau,riaupeng,gekion,dioion		100	openteochew	
+彎曲	uang1 kek4	all		100	openteochew	
+形容	heng5 iong5	all		100	openteochew	
+形狀	heng5 zuang6	all		100	openteochew	
+形象	heng5 siang6	all		100	openteochew	
+往來	uang2 lai5	all		100	openteochew	
+後代	au6 do7	all		100	openteochew	
+後來	au6 lai5	all		100	openteochew	
+後嗣	au6 su5	dioion		100	openteochew	
+後嗣	au6 sv5	all,-dioion		100	openteochew	
+後斗	au6 dau2	all		100	openteochew	
+後日	au6 rek8	gekion		100	openteochew	
+後日	au6 rik8	all,-gekion		100	openteochew	
+後生	hau6 sen1	all	C	200	hokkien-writing	年輕
+後裔	au6 i6	all		100	openteochew	
+後面	au6 meng7	gekion		100	openteochew	
+後面	au6 ming7	all,-gekion		100	openteochew	
+得人惜	dek4 nang5 sioh4	gekion		100	openteochew	
+得人惜	dik4 nang5 sieh4	dieziu,tenghai		100	openteochew	
+得人惜	dik4 nang5 sioh4	suantau,riaupeng,dioion		100	openteochew	
+得傍	dek4 bng7	gekion		100	openteochew	
+得傍	dik4 bng7	all,-gekion		100	openteochew	
+得利	dek4 li6	gekion		100	openteochew	
+得利	dik4 li6	all,-gekion		100	openteochew	
+得意	dek4 i3	gekion		150	openteochew	
+得意	dik4 i3	all,-gekion		150	openteochew	
+得着	dek4 dioh8	gekion		100	openteochew	
+得着	dik4 dieh8	dieziu,tenghai		100	openteochew	
+得着	dik4 dioh8	suantau,riaupeng,dioion		100	openteochew	
 得罪	dek4 zo6	gekion			dieghv-ext	
 得罪	dik4 zo6	all,-gekion			dieghv-ext	
+徙位	sua2 ui7	all		100	openteochew	
+徛起	kia6 ki2	all		200	lpc	
+徛起來	kia6 ki2 lai5	all		100	openteochew	
+從今以後	cong5 gim1 in2 au6	all,-tenghai		100	openteochew	
+從今以後	cong5 ging1 in2 au6	tenghai		100	openteochew	
+從前	cong5 zoin5	all		100	openteochew	
+從容	cong5 iong5	all		100	openteochew	
+心事	sim1 su7	dioion		100	openteochew	
+心事	sim1 sv7	dieziu,suantau,riaupeng,gekion		100	openteochew	
+心事	sing1 sv7	tenghai		100	openteochew	
+心事㩼	sim1 su7 zoi7	dioion		100	openteochew	
+心事㩼	sim1 sv7 zoi7	dieziu,suantau,riaupeng,gekion		100	openteochew	
+心事㩼	sing1 sv7 zoi7	tenghai		100	openteochew	
+心志	sim1 zi3	all,-tenghai		100	openteochew	
+心志	sing1 zi3	tenghai		100	openteochew	
+心性	sim1 sen3	all,-tenghai	C	200	hokkien-writing	脾氣
+心性	sing1 sen3	tenghai	C	200	hokkien-writing	脾氣
+心憧憧	sim1 dong5 dong5	all,-tenghai	C	200	hokkien-writing	心神不定
+心憧憧	sing1 dong5 dong5	tenghai	C	200	hokkien-writing	心神不定
+心毋定	sim1 m7 dian7	all,-tenghai		100	openteochew	
+心毋定	sing1 m7 dian7	tenghai		100	openteochew	
+心混	sim1 hung6	all,-tenghai		100	openteochew	
+心混	sing1 hung6	tenghai		100	openteochew	
+心神毋定	sim1 seng5 m7 dian7	gekion		100	openteochew	
+心神毋定	sim1 sing5 m7 dian7	dieziu,suantau,riaupeng,dioion		100	openteochew	
+心神毋定	sing1 sing5 m7 dian7	tenghai		100	openteochew	
+心肝	sim1 guan1	all,-tenghai		100	openteochew	
+心肝	sing1 guan1	tenghai		100	openteochew	
+心肝頭	sim1 guan1 tau5	all,-tenghai		150	openteochew	
+心肝頭	sing1 guan1 tau5	tenghai		150	openteochew	
+心腸	sim1 dng5	all,-tenghai		100	openteochew	
+心腸	sing1 dng5	tenghai		100	openteochew	
+心酸	sim1 sng1	all,-tenghai		100	openteochew	
+心酸	sing1 sng1	tenghai		100	openteochew	
+忍氣	lung2 ki3	all		100	openteochew	
+忍耐	rim2 nain6	all,-tenghai		100	openteochew	
+忍耐	ring2 nain6	tenghai		100	openteochew	
+忘恩	bhuang5 ng1	dioion		100	openteochew	
+忘恩	bhuang5 vng1	all,-dioion		100	openteochew	
+忘恩負義	bhuang5 ng1 hu6 ngi6	dioion		100	openteochew	
+忘恩負義	bhuang5 vng1 hu6 ngi6	all,-dioion		100	openteochew	
+忠直	dong1 dek8	gekion		100	openteochew	
+忠直	dong1 dik8	all,-gekion		100	openteochew	
+忤逆	ngou2 ngek8	all		100	openteochew	
+快快	kue3 kue3	all		100	openteochew	
+快樂	kuai3 lak8	all		100	openteochew	
+快活	kuan3 uah8	all		100	openteochew	
+念路	liam7 lou7	suantau,riaupeng,gekion,dioion		100	openteochew	
+念路	liang7 lou7	tenghai		100	openteochew	
+念路	liem7 lou7	dieziu		100	openteochew	
+念頭	liam6 tau5	suantau,riaupeng,gekion,dioion		100	openteochew	
+念頭	liang6 tau5	tenghai		100	openteochew	
+念頭	liem6 tau5	dieziu		100	openteochew	
+忽然	huk4 riang5	all,-dieziu		100	openteochew	
+忽然	huk4 rieng5	dieziu		100	openteochew	
+忽略	huk4 liak8	all		100	openteochew	
+怎呢	zo3 nin5	all		100	openteochew	
+思念	su1 liam6	dioion		100	openteochew	
+思念	sv1 liam6	suantau,riaupeng,gekion		100	openteochew	
+思念	sv1 liang6	tenghai		100	openteochew	
+思念	sv1 liem6	dieziu		100	openteochew	
+思想	su1 sion6	dioion		150	openteochew	
+思想	sv1 sien6	dieziu,tenghai		150	openteochew	
+思想	sv1 sion6	suantau,riaupeng,gekion		150	openteochew	
+急性	gik4 sen3	tenghai		100	openteochew	
+急性	gip4 sen3	all,-tenghai		100	openteochew	
+急水	gik4 zui2	tenghai		100	openteochew	
+急水	gip4 zui2	all,-tenghai		100	openteochew	
+性情	sen3 ceng5	all		150	openteochew	
+性情毋好	sen3 ceng5 m7 ho2	all		100	openteochew	
+怨恨	uang3 hng6	dioion		150	openteochew	
+怨恨	uang3 hvng6	all,-dioion		150	openteochew	
+怪異	guai3 i6	all		100	openteochew	
+恐怕	kiong2 pan3	all		100	openteochew	
+恐畏	kiong2 ui3	all		100	openteochew	
+恩惠	ng1 hui6	dioion		150	openteochew	
+恩惠	vng1 hui6	all,-dioion		150	openteochew	
+恩賜	ng1 su3	dioion		100	openteochew	
+恩賜	vng1 sv3	all,-dioion		100	openteochew	
+恬恬	diam7 diam7	suantau,riaupeng,gekion,dioion		150	openteochew	
+恬恬	diang7 diang7	tenghai		150	openteochew	
+恬恬	diem7 diem7	dieziu		150	openteochew	
+恬靜	diam7 zen6	suantau,riaupeng,gekion,dioion		100	openteochew	
+恬靜	diang7 zen6	tenghai		100	openteochew	
+恬靜	diem7 zen6	dieziu		100	openteochew	
+恭敬	giong1 geng3	all		100	openteochew	
+悔改	hue3 goi2	all		100	openteochew	
+悖逆	bue6 ngek8	all		100	openteochew	
+患難	huam6 lang7	all,-tenghai		100	openteochew	
+患難	huang6 lang7	tenghai		100	openteochew	
+悲哀	bui1 ai1	all		100	openteochew	
+情形	ceng5 heng5	all		100	openteochew	
+情由	ceng5 iu5	all		100	openteochew	
+情願	ceng5 nguang6	all		100	openteochew	
+惡毒	ak4 dak8	all		100	openteochew	
+惱恨	lou2 hng6	dioion		100	openteochew	
+惱恨	lou2 hvng6	all,-dioion		100	openteochew	
+惱氣	naun2 ki3	all		100	openteochew	
+想守悔	sien6 siu2 hue3	dieziu,tenghai		100	openteochew	
+想守悔	sion6 siu2 hue3	suantau,riaupeng,gekion,dioion		100	openteochew	
+想悔	sien6 hue3	dieziu,tenghai		100	openteochew	
+想悔	sion6 hue3	suantau,riaupeng,gekion,dioion		100	openteochew	
+想毋到	sien6 m7 gau3	dieziu,tenghai		100	openteochew	
+想毋到	sion6 m7 gau3	suantau,riaupeng,gekion,dioion		100	openteochew	
+想轉	sien6 dng2	dieziu,tenghai		100	openteochew	
+想轉	sion6 dng2	suantau,riaupeng,gekion,dioion		100	openteochew	
+想頭	sien6 tau5	dieziu,tenghai		150	openteochew	
+想頭	sion6 tau5	suantau,riaupeng,gekion,dioion		150	openteochew	
+惹戰	ria2 ziang3	all,-dieziu		100	openteochew	
+惹戰	ria2 zieng3	dieziu		100	openteochew	
+愁悶	cou5 bhung7	all		100	openteochew	
+意思	i3 su3	dioion		150	openteochew	
+意思	i3 sv3	all,-dioion		150	openteochew	
+意見	i3 giang3	all,-dieziu		100	openteochew	
+意見	i3 gieng3	dieziu		100	openteochew	
+愛吐	ain3 tou3	all		100	openteochew	
+感動	gam2 dong6	all,-tenghai		150	openteochew	
+感動	gang2 dong6	tenghai		150	openteochew	
+感恩	gam2 ng1	dioion		100	openteochew	
+感恩	gam2 vng1	dieziu,suantau,riaupeng,gekion		100	openteochew	
+感恩	gang2 vng1	tenghai		100	openteochew	
+感恩戴德	gam2 ng1 dai3 dek4	dioion		100	openteochew	
+感恩戴德	gam2 vng1 dai3 dek4	dieziu,suantau,riaupeng,gekion		100	openteochew	
+感恩戴德	gang2 vng1 dai3 dek4	tenghai		100	openteochew	
+感謝	gam2 sia7	all,-tenghai		100	openteochew	
+感謝	gang2 sia7	tenghai		100	openteochew	
+感謝㩼㩼	gam1 sia7 zoi7 zoi7	all,-tenghai		200	lpc	
+感謝㩼㩼	gang1 sia7 zoi7 zoi7	tenghai		200	lpc	
+慈心	cu5 sim1	dioion		150	openteochew	
+慈心	cv5 sim1	dieziu,suantau,riaupeng,gekion		150	openteochew	
+慈心	cv5 sing1	tenghai		150	openteochew	
+慈悲	cu5 bui1	dioion		100	openteochew	
+慈悲	cv5 bui1	all,-dioion		100	openteochew	
+慌忙	huang1 mang5	all		100	openteochew	
+慢慢	mang7 mang7	all		100	openteochew	
+慣勢	guin3 sin3	all		150	openteochew	
+慣熟	guang3 sek8	all		100	openteochew	
+慳吝	giang1 liang6	all,-dieziu		150	openteochew	
+慳吝	gieng1 lieng6	dieziu		150	openteochew	
+憂悶	iu1 bhung7	all		150	openteochew	
+憂愁	iu1 cou5	all		100	openteochew	
+憂鬱	iu1 uk4	all		150	openteochew	
+憐憫	liang5 miang2	all,-dieziu		100	openteochew	
+憐憫	lieng5 mieng2	dieziu		100	openteochew	
+憑單	peng5 duan1	all		100	openteochew	
+憑據	beng5 gu6	dioion		100	openteochew	
+憑據	beng5 gv6	all,-dioion		100	openteochew	
+憑據	peng5 gu6	dioion		100	openteochew	
+憑據	peng5 gv6	all,-dioion		100	openteochew	
+憶得	ek4 dek4	gekion		100	openteochew	
+憶得	ik4 dik4	all,-gekion		100	openteochew	
+懇求	kng2 kiu5	dioion		150	openteochew	
+懇求	kvng2 kiu5	all,-dioion		150	openteochew	
+應承	eng3 seng5	gekion		100	openteochew	
+應承	ing3 seng5	all,-gekion		100	openteochew	
+應答	eng3 dap4	gekion		100	openteochew	
+應答	ing3 dak4	tenghai		100	openteochew	
+應答	ing3 dap4	dieziu,suantau,riaupeng,dioion		100	openteochew	
+應該	eng1 gai1	all		150	openteochew	
+應驗	eng3 ngiam7	suantau,riaupeng,gekion,dioion		100	openteochew	
+應驗	eng3 ngiang7	tenghai		100	openteochew	
+應驗	eng3 ngiem7	dieziu		100	openteochew	
+懶惰	lang2 duan6	all		100	openteochew	
+懸大	guin5 dua7	all		100	openteochew	
+戇戇	gong5 gong5	all		150	openteochew	
+成丁	seng5 deng1	all		100	openteochew	
+成功	seng5 gong1	all		150	openteochew	
+成就	seng5 ziu6	all		100	openteochew	
+成改	cian5 goi2	all		100	openteochew	
+成群	zian5 kung5	all		100	openteochew	
+或者	ba1 lak4	all		100	openteochew	
+戰勝	ziang3 seng3	all,-dieziu		100	openteochew	
+戰勝	zieng3 seng3	dieziu		100	openteochew	
+戰船	ziang3 zung5	all,-dieziu		100	openteochew	
+戰船	zieng3 zung5	dieziu		100	openteochew	
+戰贏	ziang3 ian5	all,-dieziu		100	openteochew	
+戰贏	zieng3 ian5	dieziu		100	openteochew	
+戰輸	ziang3 su1	all,-dieziu		100	openteochew	
+戰輸	zieng3 su1	dieziu		100	openteochew	
+戲棚	hi3 ben5	all		100	openteochew	
+戲腳	hi3 gieh4	dieziu,tenghai		100	openteochew	
+戲腳	hi3 gioh4	suantau,riaupeng,gekion,dioion		100	openteochew	
+戲臺	hi3 tai5	all		100	openteochew	
+戴帽	di3 bho7	all		100	openteochew	
+房間	bang5 goin1	all		100	openteochew	
+所以	so2 in2	all		100	openteochew	
+所費	so2 hui3	all		150	openteochew	
 手䘼	ciu2 ng2	suantau			dieghv-ext	
 手䘼	ciu2 ung2	dieziu			dieghv-ext	
+手下	ciu2 e6	all		100	openteochew	
+手巾	ciu2 gng1	dioion		100	openteochew	
+手巾	ciu2 gvng1	all,-dioion		100	openteochew	
+手布	ciu2 bou3	all		100	openteochew	
+手底	ciu2 doi2	all		100	openteochew	
+手指	ciu2 zi2	all		100	openteochew	
+手指	ciu2 zoin2	all		100	openteochew	
+手環	ciu2 huang5	all		100	openteochew	
+手肘	ciu2 tng6	all		100	openteochew	
+手藝	ciu2 ghoi7	all		100	openteochew	
+才子	cai5 zu2	dioion		100	openteochew	
+才子	cai5 zv2	all,-dioion		100	openteochew	
+才情	cai5 ceng5	all		150	openteochew	
+才能	cai5 leng5	all		100	openteochew	
+打扮	da2 bang3	all		150	openteochew	
+打揲	da2 diak8	tenghai	C	200	hokkien-writing	折磨
+打揲	da2 diap8	suantau,riaupeng,gekion,dioion	C	200	hokkien-writing	折磨
+打揲	da2 diep8	dieziu	C	200	hokkien-writing	折磨
+打疊	da2 diak8	tenghai	C	200	hokkien-writing	折磨
+打疊	da2 diap8	suantau,riaupeng,gekion,dioion	C	200	hokkien-writing	折磨
+打疊	da2 diep8	dieziu	C	200	hokkien-writing	折磨
+打算	da2 sng3	all		100	openteochew	
+扛轎	gng1 gie7	dieziu,tenghai		100	openteochew	
+扛轎	gng1 gio7	suantau,riaupeng,gekion,dioion		100	openteochew	
+扡種	ia7 zeng2	all		100	openteochew	
+扣減	ka3 giam2	suantau,riaupeng,gekion,dioion		100	openteochew	
+扣減	ka3 giang2	tenghai		100	openteochew	
+扣減	ka3 giem2	dieziu		100	openteochew	
+扶浮	hu5 pu5	all		100	openteochew	
+扶起	hu5 ki2	all		100	openteochew	
+批擔	poi1 dan1	all		100	openteochew	
+批皮	poi1 pue5	all		100	openteochew	
+抄滅	cau1 mek8	gekion		100	openteochew	
+抄滅	cau1 mik8	all,-gekion		100	openteochew	
+抗拒	kang3 gu6	dioion		100	openteochew	
+抗拒	kang3 gv6	all,-dioion		100	openteochew	
+抱告	po6 go3	all		100	openteochew	
+抹掉	bhuah4 diau7	all		100	openteochew	
+押數	ak4 siau3	tenghai		100	openteochew	
+押數	ap4 siau3	all,-tenghai		100	openteochew	
+抽出	tiu1 cuk4	all		100	openteochew	
+抽痛	tiu1 tian3	all		100	openteochew	
+抽籤	tiu1 ciam1	suantau,riaupeng,gekion,dioion		100	openteochew	
+抽籤	tiu1 ciang1	tenghai		100	openteochew	
+抽籤	tiu1 ciem1	dieziu		100	openteochew	
+抾䰗	kieh4 kau1	dieziu,tenghai		100	openteochew	
+抾䰗	kioh4 kau1	suantau,riaupeng,gekion,dioion		100	openteochew	
+抾恨	kieh4 hvng6	dieziu,tenghai		100	openteochew	
+抾恨	kioh4 hng6	dioion		100	openteochew	
+抾恨	kioh4 hvng6	suantau,riaupeng,gekion		100	openteochew	
+抾拾	kieh4 sik8	tenghai		100	openteochew	
+抾拾	kieh4 sip8	dieziu		100	openteochew	
+抾拾	kioh4 sip8	suantau,riaupeng,gekion,dioion		100	openteochew	
+抾襇	kieh4 goin2	dieziu,tenghai		100	openteochew	
+抾襇	kioh4 goin2	suantau,riaupeng,gekion,dioion		100	openteochew	
+拆開	tiah4 kui1	all		100	openteochew	
+拋椗	pa1 deng3	all		100	openteochew	
+拋網	pa1 mang6	all		100	openteochew	
+拋荒	pau1 hng1	all		100	openteochew	
+拍倒	pah4 do2	all		100	openteochew	
+拍劫	pah4 giak4	tenghai		100	openteochew	
+拍劫	pah4 giap4	suantau,riaupeng,gekion,dioion		100	openteochew	
+拍劫	pah4 giep4	dieziu		100	openteochew	
+拍呃	bah4 oh4	all	C	200	hokkien-writing	打嗝
+拍呃	pah4 oh4	all		100	openteochew	
 拍字	pah4 ri7	all	C	200	community	打字
+拍官司	pah4 guan1 si1	all		150	openteochew	
+拍拳頭	pah4 kung5 tau5	all		100	openteochew	
+拍敗	pah4 bai7	all		100	openteochew	
+拍散	pah4 suan3	all		100	openteochew	
+拍暗號	pah4 am3 ho7	all,-tenghai		100	openteochew	
+拍暗號	pah4 ang3 ho7	tenghai		100	openteochew	
+拍獵	pah4 lah8	all		100	openteochew	
+拍着	pah4 dieh8	dieziu,tenghai		100	openteochew	
+拍着	pah4 dioh8	suantau,riaupeng,gekion,dioion		100	openteochew	
+拍稿	pah4 go2	all		100	openteochew	
+拍空	pah4 kang1	all		100	openteochew	
+拍算	pah4 sng3	all		150	openteochew	
+拍紙牌	pah4 zua2 bai5	all		100	openteochew	
+拍索	pah4 soh4	all		100	openteochew	
+拍銃	pah4 ceng3	all		100	openteochew	
+拍銅司阜	pah4 dang5 sai1 be6	all		100	openteochew	
+拍鼓	pah4 gou2	all		100	openteochew	
+拐杖	guai2 ziang6	all		100	openteochew	
+拐骹	guai2 ka1	all		100	openteochew	
+拔出	boih8 cuk4	all		100	openteochew	
+拔帆	boih8 pang5	all		100	openteochew	
+拔根	boih8 gng1	dioion		100	openteochew	
+拔根	boih8 gvng1	all,-dioion		100	openteochew	
+拔起	boih8 ki2	all		100	openteochew	
+拖墜	tua1 tui7	all		100	openteochew	
+拖累	tua1 lui7	all		100	openteochew	
+拘束	ku1 sok4	all		100	openteochew	
+拘禁	ku1 gim3	all,-tenghai		100	openteochew	
+拘禁	ku1 ging3	tenghai		100	openteochew	
+拚命	bian3 mian7	all		100	openteochew	
+拜候	bai3 hau7	all		100	openteochew	
+拜會	bai3 hue6	all		150	openteochew	
+拜託	bai3 toh4	all		100	openteochew	
+拯救	zeng2 giu3	gekion		100	openteochew	
+拯救	zing2 giu3	all,-gekion		100	openteochew	
+拼拍	pen1 pah4	all		150	openteochew	
+指甲	zng2 gah4	all		100	openteochew	
+指示	zi2 si7	all		100	openteochew	
+指頭公	zng2 tau5 gong1	all		100	openteochew	
+挈來	kieh8 lai5	dieziu,tenghai		100	openteochew	
+挈來	kioh8 lai5	suantau,riaupeng,gekion,dioion		100	openteochew	
+挈椗	kieh8 deng3	dieziu,tenghai		100	openteochew	
+挈椗	kioh8 deng3	suantau,riaupeng,gekion,dioion		100	openteochew	
+按呢	an1 ne1	all		200	lpc	
+按障生	ang3 zien3 sen1	dieziu,tenghai		100	openteochew	
+按障生	ang3 zion3 sen1	suantau,riaupeng,gekion,dioion		100	openteochew	
+挑唆	tie1 so1	dieziu,tenghai		100	openteochew	
+挑唆	tio1 so1	suantau,riaupeng,gekion,dioion		100	openteochew	
+挑戰	tie1 ziang3	tenghai		100	openteochew	
+挑戰	tie1 zieng3	dieziu		100	openteochew	
+挑戰	tio1 ziang3	suantau,riaupeng,gekion,dioion		100	openteochew	
+振動	deng2 dang6	gekion		100	openteochew	
+振動	ding2 dang6	all,-gekion		100	openteochew	
+捆縛	kung2 bak8	all		100	openteochew	
+捊掉	hu2 diau7	all		100	openteochew	
+捍家	huan7 ge1	all		100	openteochew	
+捔掉	gak8 diau7	all		150	openteochew	
+捶腰	dui5 ie1	dieziu,tenghai		100	openteochew	
+捶腰	dui5 io1	suantau,riaupeng,gekion,dioion		100	openteochew	
+掃帚	sau3 siu2	all		100	openteochew	
+掌櫃	ziang2 guin7	all		100	openteochew	
+掌管	ziang2 guang2	all		100	openteochew	
+排回	bai5 hue5	all		100	openteochew	
+排場	pai5 ciang5	all		150	openteochew	
+排年	bai5 nin5	all		100	openteochew	
+排日	bai5 rek8	gekion		100	openteochew	
+排日	bai5 rik8	all,-gekion		100	openteochew	
+排時	bai5 si5	all		100	openteochew	
+排比	bai5 bi2	all		100	openteochew	
+排轉	bai5 dng2	all		100	openteochew	
+排陣	bai5 deng7	gekion		100	openteochew	
+排陣	bai5 ding7	all,-gekion		100	openteochew	
+掛心	kua3 sim1	all,-tenghai		150	openteochew	
+掛心	kua3 sing1	tenghai		150	openteochew	
+掛念	kua3 liam6	suantau,riaupeng,gekion,dioion		100	openteochew	
+掛念	kua3 liang6	tenghai		100	openteochew	
+掛念	kua3 liem6	dieziu		100	openteochew	
+掛慮	kua3 lu6	dioion		150	openteochew	
+掛慮	kua3 lv6	all,-dioion		150	openteochew	
+掛灱	kua3 da1	all		100	openteochew	
+掠舵	liah8 dua6	all		100	openteochew	
+掠賤	liah8 zuan7	all		100	openteochew	
+探問	tam3 mng7	all,-tenghai		100	openteochew	
+探問	tang3 mng7	tenghai		100	openteochew	
+探囝	tam3 gian2	all,-tenghai		100	openteochew	
+探囝	tang3 gian2	tenghai		100	openteochew	
+探聽	tam3 tian1	all,-tenghai		100	openteochew	
+探聽	tang3 tian1	tenghai		100	openteochew	
+接納	ziak4 nak8	tenghai		100	openteochew	
+接納	ziap4 nap8	suantau,riaupeng,gekion,dioion		100	openteochew	
+接納	ziep4 nap8	dieziu		100	openteochew	
+接續	ziak4 sok8	tenghai		100	openteochew	
+接續	ziap4 sok8	suantau,riaupeng,gekion,dioion		100	openteochew	
+接續	ziep4 sok8	dieziu		100	openteochew	
+推論	cui1 lung6	all		100	openteochew	
+推辭	to1 si5	all		100	openteochew	
+掩飾	iam2 sek4	suantau,riaupeng,gekion,dioion		100	openteochew	
+掩飾	iang2 sek4	tenghai		100	openteochew	
+掩飾	iem2 sek4	dieziu		100	openteochew	
+揀擇	goin2 doh8	all		100	openteochew	
+提浮	ti5 pu5	all		100	openteochew	
+提起	ti5 ki2	all		100	openteochew	
+提防	ti5 huang5	all		150	openteochew	
+插事	cak4 sv7	tenghai		100	openteochew	
+插事	cap4 su7	dioion		100	openteochew	
+插事	cap4 sv7	dieziu,suantau,riaupeng,gekion		100	openteochew	
+插羼	cah4 cang6	all	C	200	hokkien-writing	爭前
 揭陽	gek4 ion5	gekion	C	200	community	
 揭陽	gik4 ien5	dieziu,tenghai	C	200	community	
 揭陽	gik4 ion5	suantau,riaupeng,dioion	C	200	community	
+損害	sung2 hai7	all		100	openteochew	
+搖動	iau5 dong6	all		100	openteochew	
+搖搖擺擺	iau5 iau5 bai2 bai2	all		100	openteochew	
+搖籃	ie5 nan5	dieziu,tenghai		100	openteochew	
+搖籃	io5 nan5	suantau,riaupeng,gekion,dioion		100	openteochew	
+搖鼓	ie5 gou2	dieziu,tenghai		100	openteochew	
+搖鼓	io5 gou2	suantau,riaupeng,gekion,dioion		100	openteochew	
+搬厝	buan1 cu3	all		100	openteochew	
+搶剝	cien2 bak4	dieziu,tenghai		100	openteochew	
+搶剝	cion2 bak4	suantau,riaupeng,gekion,dioion		100	openteochew	
+搶劫	cien2 giak4	tenghai		100	openteochew	
+搶劫	cien2 giep4	dieziu		100	openteochew	
+搶劫	cion2 giap4	suantau,riaupeng,gekion,dioion		100	openteochew	
+摒擋	beng1 dng3	gekion		100	openteochew	
+摒擋	bing1 dng3	all,-gekion		100	openteochew	
+摘要	diah4 iau3	all		100	openteochew	
+摺襊	zih4 zue7	all		100	openteochew	
+撞着	zuang6 dieh8	dieziu,tenghai		100	openteochew	
+撞着	zuang6 dioh8	suantau,riaupeng,gekion,dioion		100	openteochew	
+撫院	bhu2 in7	all		100	openteochew	
+撫養	bhu2 iang2	all		100	openteochew	
+播揚	bua3 iang5	all		100	openteochew	
+撼掉	ham2 diau7	all,-tenghai		100	openteochew	
+撼掉	hang2 diau7	tenghai		100	openteochew	
+擂幼	lui5 iun3	all		100	openteochew	
+操兵	cau1 bian1	all		100	openteochew	
+操練	cau1 liang7	all,-dieziu		100	openteochew	
+操練	cau1 lieng7	dieziu		100	openteochew	
+擎筆	kia5 bek4	gekion		100	openteochew	
+擎筆	kia5 bik4	all,-gekion		100	openteochew	
+擔承	dam1 seng5	all,-tenghai		150	openteochew	
+擔承	dang1 seng5	tenghai		150	openteochew	
+擔擔	dan1 dan3	all		100	openteochew	
+擲掉	sek4 diau7	all		100	openteochew	
+擺床	bai2 cng5	all		100	openteochew	
+攆倒	leng2 do2	all		100	openteochew	
+攆跋	leng2 buah8	all		100	openteochew	
+攆開	leng2 kui1	all		100	openteochew	
+攏總	long2 zong2	all		150	openteochew	
+攔阻	nuan5 zo2	all		100	openteochew	
+攪擾	giau2 riau2	all		150	openteochew	
+收冬	siu1 dang1	all		100	openteochew	
+收拾	siu1 sik8	tenghai		150	openteochew	
+收拾	siu1 sip8	all,-tenghai		150	openteochew	
+收拾好	siu1 sik8 ho2	tenghai		100	openteochew	
+收拾好	siu1 sip8 ho2	all,-tenghai		100	openteochew	
+收監	siu1 gam1	all,-tenghai		150	openteochew	
+收監	siu1 gang1	tenghai		150	openteochew	
+改正	goi2 zian3	all		100	openteochew	
+改過	goi2 gue3	all		100	openteochew	
+攻擊	gong1 kek4	all		100	openteochew	
+放冗	bang3 leng7	all		100	openteochew	
+放出血	bang3 cuk4 hueh4	all		100	openteochew	
+放寬	bang3 kuang1	all		100	openteochew	
+放掉	bang3 diau7	all		150	openteochew	
+放火	bang3 hue2	all		100	openteochew	
+放炮	bang3 pau3	all		100	openteochew	
+放紅	bang3 ang5	all		100	openteochew	
+放縱	huang3 zong3	all		100	openteochew	
+放肆	huang3 su3	dioion		150	openteochew	
+放肆	huang3 sv3	all,-dioion		150	openteochew	
+放蕩	huang3 dang6	all		100	openteochew	
+放銃	bang3 ceng3	all		100	openteochew	
+放開	bang3 kui1	all		100	openteochew	
+放鬆	bang3 sang1	all		150	openteochew	
+故意	gu3 i3	all		100	openteochew	
+故此	gu3 cu2	dioion		100	openteochew	
+故此	gu3 cv2	all,-dioion		100	openteochew	
+效驗	hau7 ngiam7	suantau,riaupeng,gekion,dioion		150	openteochew	
+效驗	hau7 ngiang7	tenghai		150	openteochew	
+效驗	hau7 ngiem7	dieziu		150	openteochew	
+救援	giu3 iang6	all,-dieziu		100	openteochew	
+救援	giu3 ieng6	dieziu		100	openteochew	
+救濟	giu3 zi3	all		100	openteochew	
+救火	giu3 hue2	all		100	openteochew	
+敗害	bai7 hai7	all		100	openteochew	
+敗走	bai7 zau2	all		100	openteochew	
+敗陣	bai7 deng7	gekion		100	openteochew	
+敗陣	bai7 ding7	all,-gekion		100	openteochew	
+教唆	ga3 so1	all		150	openteochew	
+教導	ga3 dau6	all		150	openteochew	
+教書先生	ga3 zu1 sing1 sen1	dioion		100	openteochew	
+教書先生	ga3 zv1 seng1 sen1	gekion		100	openteochew	
+教書先生	ga3 zv1 sing1 sen1	dieziu,suantau,tenghai,riaupeng		100	openteochew	
+教示	ga3 si7	all		100	openteochew	
+教訓	ga3 hung3	all		100	openteochew	
+教誨	ga3 hue3	all		100	openteochew	
+敢做敢爲	gan2 zo3 gan2 ui5	all		100	openteochew	
+敢是	gan2 si6	all		100	openteochew	
+敢死	gan2 si2	all		100	openteochew	
+敬奉	geng3 hong6	all		100	openteochew	
+敬重	geng3 dong6	all		150	openteochew	
+整理	zian2 li2	all		150	openteochew	
+敵手	dek8 ciu2	all		100	openteochew	
+數目清楚	siau3 bhak8 ceng1 co2	all		100	openteochew	
+文書	bhung5 zu1	dioion		100	openteochew	
+文書	bhung5 zv1	all,-dioion		100	openteochew	
+文章	bhung5 zien1	dieziu,tenghai		100	openteochew	
+文章	bhung5 zion1	suantau,riaupeng,gekion,dioion		100	openteochew	
+文藝	bhung5 ghoi7	all		100	openteochew	
+料毋到	liau7 m7 gau3	all		100	openteochew	
+料理	liau7 li2	all		100	openteochew	
+斟酌	zim1 ziak4	all,-tenghai		150	openteochew	
+斟酌	zing1 ziak4	tenghai		150	openteochew	
+斡轉頭	uk4 dng2 tau5	all		100	openteochew	
+斧頭	bou2 tau5	all		100	openteochew	
+斬截	ziam2 zoih8	suantau,riaupeng,gekion,dioion		100	openteochew	
+斬截	ziang2 zoih8	tenghai		100	openteochew	
+斬截	ziem2 zoih8	dieziu		100	openteochew	
+斬掉	zam2 diau7	all,-tenghai		100	openteochew	
+斬掉	zang2 diau7	tenghai		100	openteochew	
+斬頭	zam2 tau5	all,-tenghai		150	openteochew	
+斬頭	zang2 tau5	tenghai		150	openteochew	
+新人	seng1 nang5	gekion	C	200	hokkien-writing	新娘
+新人	sing1 nang5	all,-gekion	C	200	hokkien-writing	新娘
+新娘	seng1 nion5	gekion		100	openteochew	
+新娘	sing1 nien5	dieziu,tenghai		100	openteochew	
+新娘	sing1 nion5	suantau,riaupeng,dioion		100	openteochew	
+新婚	seng1 hung1	gekion		100	openteochew	
+新婚	sing1 hung1	all,-gekion		100	openteochew	
 新婦	sim1 bu6	all,-tenghai			dieghv-ext	
 新婦	sing1 bu6	tenghai			dieghv-ext	
+新聞	seng1 bhung6	gekion		100	openteochew	
+新聞	sing1 bhung6	all,-gekion		100	openteochew	
+斷氣	dng6 kui3	all		100	openteochew	
+方刀	bang1 do1	all		100	openteochew	
+方法	huang1 huak4	tenghai		100	openteochew	
+方法	huang1 huap4	all,-tenghai		100	openteochew	
+施恩	si1 ng1	dioion		100	openteochew	
+施恩	si1 vng1	all,-dioion		100	openteochew	
+施濟	si1 zi3	all		150	openteochew	
+施爲	si1 ui5	all	C	200	hokkien-writing	辦法
+族譜	zok8 pou2	all		100	openteochew	
+既然	gi3 riang5	all,-dieziu		100	openteochew	
+既然	gi3 rieng5	dieziu		100	openteochew	
+日出	rek8 cuk4	gekion		100	openteochew	
+日出	rik8 cuk4	all,-gekion		100	openteochew	
+日日	rek8 rek8	gekion		100	openteochew	
+日日	rik8 rik8	all,-gekion		100	openteochew	
+日旰	rek8 gua3	gekion		100	openteochew	
+日旰	rik8 gua3	all,-gekion		100	openteochew	
+日晝	rek8 dau3	gekion		100	openteochew	
+日晝	rik8 dau3	all,-gekion		100	openteochew	
+日暗	rek8 am3	gekion		100	openteochew	
+日暗	rik8 am3	dieziu,suantau,riaupeng,dioion		100	openteochew	
+日暗	rik8 ang3	tenghai		100	openteochew	
+日用	rek8 eng7	gekion		100	openteochew	
+日用	rik8 eng7	all,-gekion		100	openteochew	
+日落	rek8 loh8	gekion		100	openteochew	
+日落	rik8 loh8	all,-gekion		100	openteochew	
+日蝕	rek8 sih8	gekion		100	openteochew	
+日蝕	rik8 sih8	all,-gekion		100	openteochew	
+日規	rek8 gui1	gekion		100	openteochew	
+日規	rik8 gui1	all,-gekion		100	openteochew	
+日針	rek8 zam1	gekion		100	openteochew	
+日針	rik8 zam1	dieziu,suantau,riaupeng,dioion		100	openteochew	
+日針	rik8 zang1	tenghai		100	openteochew	
 早起	za2 ki2	all	C	150	community	早上
 明年	me5 ni5	all			dieghv-ext	
+明日	ma3 rek8	gekion		200	lpc	“tomorrow”, semantic replacement for ma3
+明日	ma3 rik8	all,-gekion		200	lpc	“tomorrow”, semantic replacement for ma3
+明日	meng5 rek8	gekion		100	openteochew	
+明日	meng5 rik8	all,-gekion		100	openteochew	
+明日	mua3 rek8	gekion	H	200	lpc	“tomorrow”
+明日	mua3 rik8	all,-gekion	H	200	lpc	“tomorrow”
 明旦	meng5 dang3	all	C	150	community	明天
+明明	meng5 meng5	all		100	openteochew	
+明白	meng5 beh8	all		150	openteochew	
+明起	ma3 ki2	all		200	lpc	“tomorrow morning”, semantic replacement for ma3
+明起	mua3 ki2	all	H	200	lpc	“tomorrow”
+昏戇	hung1 gong5	all		100	openteochew	
+昨夜	za1 men5	all		100	openteochew	
 昨昏	za2 hung1	all	C	150	community	昨天
+是乜緣故	si6 mih4 uang5 gu3	all		150	openteochew	
+時令	si5 leng6	all		100	openteochew	
+時尚	si5 siang6	all		100	openteochew	
+時時	si5 si5	all		150	openteochew	
+時鐘	si5 zeng1	all		100	openteochew	
+時鐘墜	si5 zeng1 tui7	all		100	openteochew	
+普天下	pou2 tin1 e6	all		100	openteochew	
+暍着暑	hiak4 dieh8 su2	dieziu,tenghai	C	200	hokkien-writing	中暑
+暍着暑	hiak4 dioh8 su2	suantau,riaupeng,gekion,dioion	C	200	hokkien-writing	中暑
+暖爐	zuang2 lou5	all	C	200	hokkien-writing	火鍋
 暗冥	am3 meng5	all,-tenghai	C	150	community	晚上
 暗冥	ang3 meng5	tenghai	C	150	community	晚上
+暗號	am3 ho7	all,-tenghai		150	openteochew	
+暗號	ang3 ho7	tenghai		150	openteochew	
+暗靜	am3 zen6	all,-tenghai		150	openteochew	
+暗靜	ang3 zen6	tenghai		150	openteochew	
+暗靜想	am3 zen6 sien6	dieziu		100	openteochew	
+暗靜想	am3 zen6 sion6	suantau,riaupeng,gekion,dioion		100	openteochew	
+暗靜想	ang3 zen6 sien6	tenghai		100	openteochew	
+暗頭	am3 tau5	all,-tenghai		100	openteochew	
+暗頭	ang3 tau5	tenghai		100	openteochew	
+暢意	tiang3 i3	all		100	openteochew	
+暫別	ziam6 biak8	suantau,riaupeng,gekion,dioion		100	openteochew	
+暫別	ziang6 biak8	tenghai		100	openteochew	
+暫別	ziem6 biek8	dieziu		100	openteochew	
+暫時	ziam6 si5	suantau,riaupeng,gekion,dioion		150	openteochew	
+暫時	ziang6 si5	tenghai		150	openteochew	
+暫時	ziem6 si5	dieziu		150	openteochew	
+暴芽	bauh4 ghe5	all		100	openteochew	
+暴虐	bau6 ngiak8	all		100	openteochew	
+曆日	lah8 rek8	gekion		100	openteochew	
+曆日	lah8 rik8	all,-gekion		100	openteochew	
+曈曈光	dang7 dang7 gng1	all		100	openteochew	
+曉情理	hiau2 ceng5 li2	all		100	openteochew	
+曉理	hiau2 li2	all		150	openteochew	
+曉諭	hiau2 ru6	all		100	openteochew	
+曝日	pak8 rek8	gekion		100	openteochew	
+曝日	pak8 rik8	all,-gekion		100	openteochew	
+曝灱	pak8 da1	all		100	openteochew	
+曠野	kuang3 ia2	all		100	openteochew	
+更好	geng3 ho2	all		100	openteochew	
+書信	zu1 sing3	dioion		100	openteochew	
+書信	zv1 seng3	gekion		100	openteochew	
+書信	zv1 sing3	dieziu,suantau,tenghai,riaupeng		100	openteochew	
+書金	zu1 gim1	dioion		100	openteochew	
+書金	zv1 gim1	dieziu,suantau,riaupeng,gekion		100	openteochew	
+書金	zv1 ging1	tenghai		100	openteochew	
+書院	zu1 in7	dioion		100	openteochew	
+書院	zv1 in7	all,-dioion		100	openteochew	
+書齋	zu1 ze1	dioion		100	openteochew	
+書齋	zv1 ze1	all,-dioion		100	openteochew	
 曼谷	mang6 gok8	all			dieghv-ext	
+會做得	oi6 zo3 dek4	gekion		100	openteochew	
+會做得	oi6 zo3 dik4	all,-gekion		100	openteochew	
+會光	oi6 gng1	all		100	openteochew	
+會合	hue6 hah8	all		100	openteochew	
+會堂	hue6 dng5	all		100	openteochew	
 會曉	oi6 hiau2	suantau,riaupeng,gekion,dioion	C	200	community	懂得、會
 會曉	oi6 hiou2	dieziu,tenghai	C	200	community	懂得、會
+會集	hue6 zik8	tenghai		100	openteochew	
+會集	hue6 zip8	all,-tenghai		100	openteochew	
+會面	hue6 meng7	gekion		100	openteochew	
+會面	hue6 ming7	all,-gekion		100	openteochew	
+月蝕	ghueh8 sih8	all		100	openteochew	
+有人情	u6 nang5 ceng5	all		100	openteochew	
+有力	u6 lak8	all		100	openteochew	
+有功	u6 gong1	all		100	openteochew	
+有存	u6 cung5	all		100	openteochew	
+有學問	u6 hak8 mng7	all		100	openteochew	
+有干涉	u6 gang1 siak8	tenghai		100	openteochew	
+有干涉	u6 gang1 siap8	suantau,riaupeng,gekion,dioion		100	openteochew	
+有干涉	u6 gang1 siep8	dieziu		100	openteochew	
+有度量	u6 dou7 liang6	all		100	openteochew	
+有心事	u6 sim1 su7	dioion		100	openteochew	
+有心事	u6 sim1 sv7	dieziu,suantau,riaupeng,gekion		100	openteochew	
+有心事	u6 sing1 sv7	tenghai		100	openteochew	
+有意	u6 i3	all		150	openteochew	
+有才情	u6 cai5 ceng5	all		100	openteochew	
+有智慧	u6 di3 hui6	all		100	openteochew	
+有權變	u6 kuang5 biang3	all,-dieziu		100	openteochew	
+有權變	u6 kuang5 bieng3	dieziu		100	openteochew	
+有用	u6 eng7	all		100	openteochew	
+有病	u6 ben7	all		100	openteochew	
+有益	u6 iah4	all		100	openteochew	
+有禮	u6 loi2	all		100	openteochew	
+有罪	u6 zue6	all		100	openteochew	
+有能爲	u6 leng5 ui5	all		100	openteochew	
+有膠黏	u6 ga1 liam5	suantau,riaupeng,gekion,dioion		100	openteochew	
+有膠黏	u6 ga1 liang5	tenghai		100	openteochew	
+有膠黏	u6 ga1 liem5	dieziu		100	openteochew	
+有膽	u6 dan2	all		150	openteochew	
+有膽力	u6 dan2 lak8	all		150	openteochew	
+有膽略	u6 dan2 liak8	all		100	openteochew	
+有膽量	u6 dan2 liang6	all		100	openteochew	
+有見識	u6 giang3 sek4	all,-dieziu		100	openteochew	
+有見識	u6 gieng3 sek4	dieziu		100	openteochew	
+有話	u6 ue7	all		100	openteochew	
+有變通	u6 biang3 tong1	all,-dieziu		100	openteochew	
+有變通	u6 bieng3 tong1	dieziu		100	openteochew	
+有錢	u6 zin5	all		100	openteochew	
 有閒	u6 ain5	gekion,dioion	C	150	community	有空
 有閒	u6 oin5	dieziu,suantau,tenghai,riaupeng	C	150	community	有空
+有體面	u6 ti2 meng7	gekion		100	openteochew	
+有體面	u6 ti2 ming7	all,-gekion		100	openteochew	
+朋友	peng5 iu2	all		150	openteochew	
+服飾	hok8 sek4	all		100	openteochew	
+朝見	ciau5 gin3	all		100	openteochew	
+木工司阜	bhak8 gang1 sai1 be6	all		100	openteochew	
+木耳	bhak8 ru2	dioion		100	openteochew	
+木耳	bhak8 rv2	all,-dioion		100	openteochew	
+未熟	bhue7 sek8	all		100	openteochew	
+本事	bung2 su7	dioion		100	openteochew	
+本事	bung2 sv7	all,-dioion		100	openteochew	
+本分	bng2 hung7	all		100	openteochew	
+本地人	bng2 di7 nang5	all		100	openteochew	
+本日	bng2 rek8	gekion		100	openteochew	
+本日	bng2 rik8	all,-gekion		100	openteochew	
+本等	bng2 deng2	all		100	openteochew	
+本等	bung2 deng2	all	C	200	hokkien-writing	本分
+本身	bng2 seng1	gekion		100	openteochew	
+本身	bng2 sing1	all,-gekion		100	openteochew	
+本錢	bng2 zin5	all		100	openteochew	
+本領	bung2 nian2	all		100	openteochew	
+杉楈	sam1 sai7	all,-tenghai		100	openteochew	
+杉楈	sang1 sai7	tenghai		100	openteochew	
+束脩	sok4 siu1	all		100	openteochew	
+束金	sok4 gim1	all,-tenghai		100	openteochew	
+束金	sok4 ging1	tenghai		100	openteochew	
 杠杆	gong3 hang2	all			dieghv-ext	
+東司	dang1 si1	all	C	200	hokkien-writing	廁所
+枕頭	zim2 tau5	all,-tenghai		100	openteochew	
+枕頭	zing2 tau5	tenghai		100	openteochew	
+果然	guan2 riang5	all,-dieziu		150	openteochew	
+果然	guan2 rieng5	dieziu		150	openteochew	
+某人	mong2 nang5	all		100	openteochew	
+染污	riam2 u1	suantau,riaupeng,gekion,dioion		100	openteochew	
+染污	riang2 u1	tenghai		100	openteochew	
+染污	riem2 u1	dieziu		100	openteochew	
+染色	riam2 sek4	suantau,riaupeng,gekion,dioion		100	openteochew	
+染色	riang2 sek4	tenghai		100	openteochew	
+染色	riem2 sek4	dieziu		100	openteochew	
+柔軟	riu5 nng2	all		100	openteochew	
+查問	ce5 mng7	all		100	openteochew	
 查埔	da1 bou1	all	C,T	150	community	男人
+查明	ce5 meng5	all		100	openteochew	
 查某	da1 bhou2	all	C,T	150	community	女人
+柴杮抽	ca5 pue3 tiu1	all		100	openteochew	
+柴楈	ca5 sai7	all		100	openteochew	
+柴槌	ca5 tui5	all		150	openteochew	
+柴頭	ca5 tau5	all		100	openteochew	
+柴鵝	ca5 gho5	all		100	openteochew	
+根本	gng1 bng2	dioion		100	openteochew	
+根本	gng1 bung2	dioion		100	openteochew	
+根本	gvng1 bng2	all,-dioion		100	openteochew	
+根本	gvng1 bung2	all,-dioion		100	openteochew	
+根由	gng1 iu5	dioion		100	openteochew	
+根由	gvng1 iu5	all,-dioion		100	openteochew	
+案件	uan3 gian6	all		100	openteochew	
+桌席	doh4 siah8	all		100	openteochew	
+桩家	zng1 ge1	all	C	200	hokkien-writing	莊家
+桶盤	tang2 buan5	all		100	openteochew	
+條條	diau5 diau5	all	C	200	hokkien-writing	井然
+條直	diau5 dek8	gekion	C	200	hokkien-writing	有條理／穩妥
+條直	diau5 dik8	all,-gekion	C	200	hokkien-writing	有條理／穩妥
+梟雄	hiau1 hiong5	all		100	openteochew	
+梳妝	siu1 zuang1	all		100	openteochew	
+梳辮	siu1 bin1	all		100	openteochew	
+梳頭	siu1 tau5	all		100	openteochew	
+梳頭毛	siu1 tau5 mon5	all		100	openteochew	
+棄掉	ki3 diau7	all		150	openteochew	
+棄絕	ki3 zoh8	all		100	openteochew	
+棉紗	min5 se1	all		100	openteochew	
+棉裘	min5 hiun5	all	C	200	hokkien-writing	棉襖
+棕色	zang1 sek4	all		100	openteochew	
+棧房	zang3 bang5	all		100	openteochew	
+椗索	deng3 soh4	all		100	openteochew	
+榮華	iong5 hua5	all		100	openteochew	
+槽頭肉	zo5 tau5 nek8	all	C	200	hokkien-writing	豬頭肉
+樓梯	lau5 tui1	all		100	openteochew	
+模樣	mon5 ien7	dieziu,tenghai		150	openteochew	
+模樣	mon5 ion7	suantau,riaupeng,gekion,dioion		150	openteochew	
+樣相	ien7 sien3	dieziu,tenghai		100	openteochew	
+樣相	ion7 sion3	suantau,riaupeng,gekion,dioion		100	openteochew	
+樸實	pok4 sek8	gekion		100	openteochew	
+樸實	pok4 sik8	all,-gekion		100	openteochew	
+樹林	ciu7 lim5	all,-tenghai		100	openteochew	
+樹林	ciu7 ling5	tenghai		100	openteochew	
+樹林	ciu7 nan5	all		100	openteochew	
+樹枝	ciu7 gi1	all		150	openteochew	
+樹欛	ciu7 ba3	all		100	openteochew	
+樹泥	ciu7 nin5	all		100	openteochew	
+樹皮	ciu7 pue5	all		100	openteochew	
+樹葉	ciu7 hieh8	dieziu,tenghai		100	openteochew	
+樹葉	ciu7 hioh8	suantau,riaupeng,gekion,dioion		100	openteochew	
 橄欖	gan1 na2	all			dieghv-ext	
+橋礅	gie5 dung2	dieziu,tenghai		100	openteochew	
+橋礅	gio5 dung2	suantau,riaupeng,gekion,dioion		100	openteochew	
+機兆	gi1 diau6	all		100	openteochew	
+機巧	gi1 ka2	all		100	openteochew	
+橫逆	huen5 ngek8	all		100	openteochew	
+檢點	giam2 diam2	suantau,riaupeng,gekion,dioion		100	openteochew	
+檢點	giang2 diang2	tenghai		100	openteochew	
+檢點	giem2 diem2	dieziu		100	openteochew	
+權勢	kuang5 si3	all		100	openteochew	
+權柄	kuang5 ben3	all		100	openteochew	
+權能	kuang5 leng5	all		100	openteochew	
 欖仁	lam2 ring5	dieziu,riaupeng			dieghv-ext	
 欖仁	nam2 reng5	gekion			dieghv-ext	
 欖仁	nam2 ring5	suantau,dioion			dieghv-ext	
 欖仁	nang2 ring5	tenghai			dieghv-ext	
+欠債	kiam3 ze3	suantau,riaupeng,gekion,dioion		100	openteochew	
+欠債	kiang3 ze3	tenghai		100	openteochew	
+欠債	kiem3 ze3	dieziu		100	openteochew	
+欠數	kiam3 siau3	suantau,riaupeng,gekion,dioion		100	openteochew	
+欠數	kiang3 siau3	tenghai		100	openteochew	
+欠數	kiem3 siau3	dieziu		100	openteochew	
+欠缺	kiam3 kueh4	suantau,riaupeng,gekion,dioion		100	openteochew	
+欠缺	kiang3 kueh4	tenghai		100	openteochew	
+欠缺	kiem3 kueh4	dieziu		100	openteochew	
+欠錢	kiam3 zin5	suantau,riaupeng,gekion,dioion		100	openteochew	
+欠錢	kiang3 zin5	tenghai		100	openteochew	
+欠錢	kiem3 zin5	dieziu		100	openteochew	
+次第	cu3 doin6	dioion		100	openteochew	
+次第	cv3 doin6	all,-dioion		100	openteochew	
+欺負	ki1 hu6	all		100	openteochew	
+欺騙	ki1 piang3	all,-dieziu		100	openteochew	
+欺騙	ki1 pieng3	dieziu		100	openteochew	
+欽差	kim1 ce1	all,-tenghai		100	openteochew	
+欽差	king1 ce1	tenghai		100	openteochew	
+款式	kuang2 sek4	all		100	openteochew	
+款待	kuang2 tai6	all		100	openteochew	
 歇乏	hiah4 hek8	all			dieghv-ext	
 歇假	hiah4 gia2	all			dieghv-ext	
 歇夜	hiah4 me5	all			dieghv-ext	
 歌冊	gua1 ceh4	all			dieghv-ext	
+歕過	bung5 gue3	all		100	openteochew	
+歡喜	huan1 hi2	all		150	openteochew	
+止喉	zi2 au5	all		100	openteochew	
+止痛	zi2 tian3	all		150	openteochew	
+正手	zian3 ciu2	all		100	openteochew	
+正直	zian3 dek8	gekion		100	openteochew	
+正直	zian3 dik8	all,-gekion		100	openteochew	
+正經	zian3 geng1	all		100	openteochew	
+步行	bou7 gian5	all		100	openteochew	
+步蹍	bou7 liang2	all,-dieziu		100	openteochew	
+步蹍	bou7 lieng2	dieziu		100	openteochew	
+武官	bhu2 guan1	all		100	openteochew	
+武藝	bhu2 ghoi7	all		100	openteochew	
+歪歪	uai1 cua2	all		100	openteochew	
+歸家	gui1 ge1	all		100	openteochew	
+殘暴	cang5 bau6	all		100	openteochew	
+殺戮	suah4 lok8	all		100	openteochew	
+毀掉	huin2 diau7	all		100	openteochew	
+毋信	m7 seng3	gekion		100	openteochew	
+毋信	m7 sing3	all,-gekion		100	openteochew	
+毋全	m7 cuang5	all		100	openteochew	
+毋公道	m7 gong1 dau6	all		100	openteochew	
+毋勻	m7 zau5	all		100	openteochew	
+毋合	m7 hah8	all		150	openteochew	
+毋合意	m7 hah8 i3	all		100	openteochew	
+毋合法	m7 hah8 huak4	tenghai		100	openteochew	
+毋合法	m7 hah8 huap4	all,-tenghai		100	openteochew	
+毋合適	m7 hah8 sek4	all		100	openteochew	
+毋和	m7 hua5	all		100	openteochew	
+毋和睦	m7 hua5 mok8	all		100	openteochew	
+毋堪當	m7 kam1 dng1	all,-tenghai		100	openteochew	
+毋堪當	m7 kang1 dng1	tenghai		100	openteochew	
+毋夠	m7 gau3	all		150	openteochew	
+毋好	m7 haun3	all		150	openteochew	
+毋好	m7 ho2	all		100	openteochew	
+毋好改	m7 ho2 goi2	all		100	openteochew	
+毋好睇	m7 ho2 toin2	all		100	openteochew	
+毋妥當	m7 to2 dang3	all		100	openteochew	
+毋官正	m7 guan1 zian3	all		100	openteochew	
+毋對	m7 dui3	all		100	openteochew	
+毋平	m7 ben5	all		100	openteochew	
+毋平安	m7 peng5 ang1	all		100	openteochew	
+毋應該	m7 eng1 gai1	all		100	openteochew	
+毋成樣	m7 zian5 ien7	dieziu,tenghai		100	openteochew	
+毋成樣	m7 zian5 ion7	suantau,riaupeng,gekion,dioion		100	openteochew	
+毋敢見人	m7 gan2 gin3 nang5	all		100	openteochew	
+毋是	m7 si6	all		100	openteochew	
+毋曉情理	m7 hiau2 ceng5 li2	all		100	openteochew	
+毋歡喜	m7 huan1 hi2	all		100	openteochew	
+毋正	m7 zian3	all		150	openteochew	
+毋正經	m7 zian3 geng1	all		100	openteochew	
+毋清	m7 ceng1	all		100	openteochew	
+毋清潔	m7 ceng1 kih4	all		100	openteochew	
+毋準	m7 zung2	all		100	openteochew	
+毋爽快	m7 song2 kuai3	all		100	openteochew	
+毋畏少禮	m7 ui3 siau2 li2	all		100	openteochew	
+毋相同	m7 sie1 dang5	dieziu,tenghai		100	openteochew	
+毋相同	m7 sio1 dang5	suantau,riaupeng,gekion,dioion		100	openteochew	
+毋着	m7 dieh8	dieziu,tenghai		150	openteochew	
+毋着	m7 dioh8	suantau,riaupeng,gekion,dioion		150	openteochew	
+毋知人	m7 zai1 nang5	all		150	openteochew	
+毋知足	m7 zai1 zok4	all		100	openteochew	
+毋知頭	m7 zai1 tau5	all		100	openteochew	
+毋穩當	m7 ung2 dng3	all		100	openteochew	
+毋肯	m7 keng2	all		150	openteochew	
+毋見	m7 gin3	all		150	openteochew	
+毋親像	m7 ceng1 cion6	gekion		100	openteochew	
+毋親像	m7 cing1 cien6	dieziu,tenghai		100	openteochew	
+毋親像	m7 cing1 cion6	suantau,riaupeng,dioion		100	openteochew	
+毋該	m7 gai1	all		100	openteochew	
+毋造化	m7 zau6 hue3	all		100	openteochew	
+毋過意	m7 gue3 i3	all		100	openteochew	
+毋閒	m7 oin5	all		100	openteochew	
+毋順	m7 sung6	all		100	openteochew	
+毋願	m7 nguang6	all		150	openteochew	
+母姨	bho2 i5	all		100	openteochew	
+母舅	bho2 gu6	all		100	openteochew	
+每日	muen2 rek8	gekion		100	openteochew	
+每日	muen2 rik8	all,-gekion		100	openteochew	
+每每	muen2 muen2	all		100	openteochew	
+比喻	bi2 ru6	all		100	openteochew	
+比如	bi2 ru5	all		100	openteochew	
+比方	bi2 huang1	all		100	openteochew	
+毛病	maun5 ben7	all		100	openteochew	
+氈帽	zin1 bho7	all		100	openteochew	
+氣力	ki3 lak8	all		150	openteochew	
+氣味	ki3 bhi7	all		100	openteochew	
+氣斷	kui3 dng6	all		100	openteochew	
 水墘	zui2 gin5	all	C	150	community	水邊
+水手	zui2 siu2	all		100	openteochew	
+水抽	zui2 tiu1	all		100	openteochew	
+水桶	zui2 tang2	all		100	openteochew	
+水槽	zui2 zo5	all		100	openteochew	
+水氣	zui2 ki3	all		100	openteochew	
+水泉	zui2 zuan5	all		100	openteochew	
+水溝	zui2 gau1	all		150	openteochew	
+水煙	zui2 eng1	gekion		100	openteochew	
+水煙	zui2 ing1	all,-gekion		100	openteochew	
+水牛	zui2 ghu5	all		100	openteochew	
+水罐	zui2 guang3	all		150	openteochew	
+水銀	zui2 ngung5	dioion		100	openteochew	
+水銀	zui2 ngvng5	all,-dioion		100	openteochew	
+水閘	zui2 zah8	all		100	openteochew	
+永久	iong2 gu2	all		150	openteochew	
+永遠	iong2 iang2	all,-dieziu		100	openteochew	
+永遠	iong2 ieng2	dieziu		100	openteochew	
 汕頭	suan3 tau5	all	C	200	community	
+汛地	seng3 di7	gekion		100	openteochew	
+汛地	sing3 di7	all,-gekion		100	openteochew	
 汝好	lu2 ho2	dioion	C	200	community	你好
 汝好	lv2 ho2	all,-dioion	C	200	community	你好
+污穢	u1 ue3	all		150	openteochew	
+污糟	o1 zo1	all		100	openteochew	
+決意	guak4 i3	all		100	openteochew	
+決斷	guak4 duang3	all		100	openteochew	
+沃水	ak4 zui2	all		100	openteochew	
+沃着雨	ak4 dieh8 hou6	dieziu,tenghai		100	openteochew	
+沃着雨	ak4 dioh8 hou6	suantau,riaupeng,gekion,dioion		100	openteochew	
+沙埧	sua1 ba3	all		100	openteochew	
 沙茶	sa1 de5	all			dieghv-ext	
 沙𧌊	sua1 me1	all			dieghv-ext	
+沾污	diam1 u1	suantau,riaupeng,gekion,dioion		100	openteochew	
+沾污	diang1 u1	tenghai		100	openteochew	
+沾污	diem1 u1	dieziu		100	openteochew	
+況且	kuang3 cian2	all		100	openteochew	
+法度	huak4 dou7	tenghai		150	openteochew	
+法度	huap4 dou7	all,-tenghai		150	openteochew	
+法節	huak4 zak4	tenghai		100	openteochew	
+法節	huap4 zak4	all,-tenghai		100	openteochew	
+法術	huak4 suk8	tenghai		100	openteochew	
+法術	huap4 suk8	all,-tenghai		100	openteochew	
+泡泡	po3 po3	all		100	openteochew	
+波累	bo1 lui7	all		100	openteochew	
+洗浴	soi2 ek8	all	C	200	hokkien-writing	洗澡
+洗浴桶	soi2 ek8 tang2	all		100	openteochew	
+洘流	ko2 lau5	all		100	openteochew	
+活動	uah8 dong6	all		100	openteochew	
+活潑	uah8 puah4	all		150	openteochew	
+流出	lau5 cuk4	all		100	openteochew	
+流汗	lau5 guan7	all		100	openteochew	
+流洘	lau5 ko2	all		100	openteochew	
+流涎	lau5 nuan6	all		100	openteochew	
+流漲	lau5 din6	all		100	openteochew	
+流目汁	lau5 mak8 zak4	tenghai		100	openteochew	
+流目汁	lau5 mak8 zap4	all,-tenghai		100	openteochew	
+流血	lau5 hueh4	all		100	openteochew	
 流鼻	lau5 pin7	all			dieghv-ext	
+浮水	pu5 zui2	all		100	openteochew	
+浮躁	pu5 cau3	all		100	openteochew	
+海墘	hai2 gin5	all		150	openteochew	
+海賊	hai2 cak8	all		100	openteochew	
+海量	hai2 liang6	all		100	openteochew	
+浸水	zim3 zui2	all,-tenghai		100	openteochew	
+浸水	zing3 zui2	tenghai		100	openteochew	
+消息	sie1 sik4	dieziu,tenghai		100	openteochew	
+消息	sio1 sek4	gekion		100	openteochew	
+消息	sio1 sik4	suantau,riaupeng,dioion		100	openteochew	
+消蝕	siau1 sih8	all		100	openteochew	
+淒凉	ci1 liang5	all		100	openteochew	
+淒慘	ci1 cam2	all,-tenghai		150	openteochew	
+淒慘	ci1 cang2	tenghai		150	openteochew	
+淒疑	ci1 ghi5	all		150	openteochew	
+淖糜	cieh4 muen5	dieziu,tenghai	C	200	hokkien-writing	稀粥
+淖糜	cioh4 muen5	suantau,riaupeng,gekion,dioion	C	200	hokkien-writing	稀粥
+淫慾	im5 iok8	all,-tenghai		100	openteochew	
+淫慾	ing5 iok8	tenghai		100	openteochew	
+深想	cim1 sien6	dieziu		100	openteochew	
+深想	cim1 sion6	suantau,riaupeng,gekion,dioion		100	openteochew	
+深想	cing1 sien6	tenghai		100	openteochew	
+深潭	cim1 tam5	all,-tenghai		100	openteochew	
+深潭	cing1 tang5	tenghai		100	openteochew	
+深色	cim1 sek4	all,-tenghai		100	openteochew	
+深色	cing1 sek4	tenghai		100	openteochew	
+混亂	hung6 luang6	all		100	openteochew	
+混雜	hung6 zak8	tenghai		150	openteochew	
+混雜	hung6 zap8	all,-tenghai		150	openteochew	
+淺學	ciang2 hak8	all,-dieziu		100	openteochew	
+淺學	cieng2 hak8	dieziu		100	openteochew	
+淺色	ciang2 sek4	all,-dieziu		100	openteochew	
+淺色	cieng2 sek4	dieziu		100	openteochew	
+添加	tiam1 ge1	suantau,riaupeng,gekion,dioion		100	openteochew	
+添加	tiang1 ge1	tenghai		100	openteochew	
+添加	tiem1 ge1	dieziu		100	openteochew	
+添加	tin1 ge1	all		100	openteochew	
+清數	ceng1 siau3	all		100	openteochew	
+清潔	ceng1 kih4	all		100	openteochew	
+渡船	dou7 zung5	all		100	openteochew	
+港口	gang2 kau2	all		100	openteochew	
+源頭	nguang5 tau5	all		150	openteochew	
+溪墘	koi1 gin5	all		100	openteochew	
+溫和	ung1 hua5	all		150	openteochew	
+溫柔	ung1 riu5	all		150	openteochew	
+溺愛	nek8 ai3	all		100	openteochew	
+滂沛	pang5 pai3	all	C	200	hokkien-writing	豐盛
+滅亡	mek8 bhuang5	gekion		100	openteochew	
+滅亡	mik8 bhuang5	all,-gekion		100	openteochew	
+滴囝	dih4 gian2	all	C	200	hokkien-writing	一點
 滷鵝	lou2 gho5	all	C	150	community	
+滷鹹	lou6 giam5	suantau,riaupeng,gekion,dioion		100	openteochew	
+滷鹹	lou6 giang5	tenghai		100	openteochew	
+滷鹹	lou6 giem5	dieziu		100	openteochew	
+滾水	gung2 zui1	all	C	200	hokkien-writing	開水
+滿出	muan2 cuk4	all		100	openteochew	
+漏囝	lau2 gian2	all		100	openteochew	
+漚人	au3 nang5	all		100	openteochew	
+漱光	ciu3 gng1	all		100	openteochew	
 漱齒	ciu3 ki2	all			dieghv-ext	
+漸漸	ziam6 ziam6	suantau,riaupeng,gekion,dioion		100	openteochew	
+漸漸	ziang6 ziang6	tenghai		100	openteochew	
+漸漸	ziem6 ziem6	dieziu		100	openteochew	
+潑肥	puah4 bui5	all		100	openteochew	
 潮州	die5 ziu1	dieziu,tenghai	C	200	community	
 潮州	dio5 ziu1	suantau,riaupeng,gekion,dioion	C	200	community	
 潮州話	die5 ziu1 ue7	dieziu,tenghai	C	200	community	
@@ -100,147 +2221,1820 @@ phrase	pengim	accents	layer	weight	source	note
 潮陽	die5 ien5	dieziu,tenghai	C	200	community	
 潮陽	dio5 ion5	suantau,riaupeng,gekion,dioion	C	200	community	
 澄海	teng5 hai2	all	C	200	community	
+激人氣	gek4 nang5 ki3	all		100	openteochew	
+激將	gek4 ziang3	all		100	openteochew	
+激戰	gek4 ziang3	all,-dieziu		100	openteochew	
+激戰	gek4 zieng3	dieziu		100	openteochew	
+濕氣	sik4 ki3	tenghai		100	openteochew	
+濕氣	sip4 ki3	all,-tenghai		100	openteochew	
+濛煙	mong5 eng1	gekion		100	openteochew	
+濛煙	mong5 ing1	all,-gekion		100	openteochew	
+濛霧	mong5 bhu7	all		100	openteochew	
+濟貧	zi3 peng5	gekion		100	openteochew	
+濟貧	zi3 ping5	all,-gekion		100	openteochew	
+灌腸	guang3 dng5	all	C	200	hokkien-writing	香腸
+火炭	hue2 tuan3	all		100	openteochew	
+火烌	hue2 hu1	all		100	openteochew	
+火焰	hue2 iam6	suantau,riaupeng,gekion,dioion		100	openteochew	
+火焰	hue2 iam7	suantau,riaupeng,gekion,dioion		100	openteochew	
+火焰	hue2 iang6	tenghai		100	openteochew	
+火焰	hue2 iang7	tenghai		100	openteochew	
+火焰	hue2 iem6	dieziu		100	openteochew	
+火焰	hue2 iem7	dieziu		100	openteochew	
+火燒	hue2 sie1	dieziu,tenghai		100	openteochew	
+火燒	hue2 sio1	suantau,riaupeng,gekion,dioion		100	openteochew	
+火爐	hue2 lou5	all		150	openteochew	
+火舌	hue2 zih8	all		100	openteochew	
+火艾	hue2 hian7	all		100	openteochew	
+火藥	hue2 ieh8	dieziu,tenghai		100	openteochew	
+火藥	hue2 ioh8	suantau,riaupeng,gekion,dioion		100	openteochew	
+火頭	hue2 tau5	all	C	200	hokkien-writing	廚師
+灰埕	hue1 dian5	all		100	openteochew	
+灶頭	zau3 tau5	all	C	200	hokkien-writing	灶台
+災禍	zai1 hua6	all		100	openteochew	
+災難	zai1 lang7	all		100	openteochew	
 炒粿條	ca2 gue2 diau5	suantau,riaupeng,gekion,dioion	C	200	community	
 炒粿條	ca2 gue2 diou5	dieziu,tenghai	C	200	community	
+炕床	kang3 cng5	all	C	200	hokkien-writing	炕
+炮臺	pau3 tai5	all		100	openteochew	
 烏欖	ou1 lam2	dieziu,riaupeng			dieghv-ext	
 烏欖	ou1 nam2	suantau,gekion,dioion			dieghv-ext	
 烏欖	ou1 nang2	tenghai			dieghv-ext	
+無中用	bho5 deng3 eng7	all	C	200	hokkien-writing	不中用
+無久	bho5 gu2	all		100	openteochew	
+無乜㩼	bho5 mih4 zoi7	all		100	openteochew	
+無了	bho5 liau2	all		100	openteochew	
+無事	bho5 dai7	all		100	openteochew	
+無人情	bho5 nang5 ceng5	all		150	openteochew	
+無仁義	bho5 reng5 ngi6	gekion		100	openteochew	
+無仁義	bho5 ring5 ngi6	all,-gekion		100	openteochew	
+無介意	bho5 gai3 i3	all		100	openteochew	
+無仔細	bho5 zu2 soi3	dioion		100	openteochew	
+無仔細	bho5 zv2 soi3	all,-dioion		100	openteochew	
+無伊入	bho5 i1 rik8	tenghai		100	openteochew	
+無伊入	bho5 i1 rip8	all,-tenghai		100	openteochew	
+無伴	bho5 puan6	all		100	openteochew	
+無偏心	bho5 piang1 sim1	suantau,riaupeng,gekion,dioion		100	openteochew	
+無偏心	bho5 piang1 sing1	tenghai		100	openteochew	
+無偏心	bho5 pieng1 sim1	dieziu		100	openteochew	
+無價寶	bho5 ge3 bo2	all		100	openteochew	
+無切要	bho5 ciak4 iau3	all,-dieziu		150	openteochew	
+無切要	bho5 ciek4 iau3	dieziu		150	openteochew	
+無力	bho5 lak8	all		150	openteochew	
+無可奈何	bho5 ko2 nain6 ho5	all		100	openteochew	
+無向㩼	bho5 hien3 zoi7	dieziu,tenghai		100	openteochew	
+無向㩼	bho5 hion3 zoi7	suantau,riaupeng,gekion,dioion		100	openteochew	
+無味	bho5 bhi7	all		150	openteochew	
+無奈伊何	bho5 da1 i1 ua5	all		100	openteochew	
+無奈何	bho5 da1 ua5	all		100	openteochew	
+無奈何	bho5 nain6 ho5	all		150	openteochew	
+無好嫌	bho5 ho2 hiam5	suantau,riaupeng,gekion,dioion		100	openteochew	
+無好嫌	bho5 ho2 hiang5	tenghai		100	openteochew	
+無好嫌	bho5 ho2 hiem5	dieziu		100	openteochew	
+無好比	bho5 ho2 bi2	all		100	openteochew	
+無妨	bho5 huang5	all		100	openteochew	
+無定着	bho5 dian7 dieh8	dieziu,tenghai		150	openteochew	
+無定着	bho5 dian7 dioh8	suantau,riaupeng,gekion,dioion		150	openteochew	
+無干涉	bho5 gang1 siak8	tenghai		100	openteochew	
+無干涉	bho5 gang1 siap8	suantau,riaupeng,gekion,dioion		100	openteochew	
+無干涉	bho5 gang1 siep8	dieziu		100	openteochew	
+無度量	bho5 dou7 liang6	all		100	openteochew	
+無廉恥	bho5 liam5 ci2	suantau,riaupeng,gekion,dioion		100	openteochew	
+無廉恥	bho5 liang5 ci2	tenghai		100	openteochew	
+無廉恥	bho5 liem5 ci2	dieziu		100	openteochew	
+無影跡	bho5 ian2 ziah4	all		100	openteochew	
+無心	bho5 sim1	all,-tenghai		100	openteochew	
+無心	bho5 sing1	tenghai		100	openteochew	
+無情理	bho5 ceng5 li2	all		100	openteochew	
+無意	bho5 i3	all		100	openteochew	
 無愛	bho5 ain3	all	C	200	community	不要
+無數	bhu5 su3	all		100	openteochew	
+無望	bho5 mon7	all		100	openteochew	
+無本事	bho5 bung2 su7	dioion		100	openteochew	
+無本事	bho5 bung2 sv7	all,-dioion		100	openteochew	
+無歇	bho5 hiah4	all		100	openteochew	
+無步	bho5 bou7	all		150	openteochew	
+無法	bho5 huak4	tenghai		100	openteochew	
+無法	bho5 huap4	all,-tenghai		100	openteochew	
+無法度	bho5 huak4 dou7	tenghai		100	openteochew	
+無法度	bho5 huap4 dou7	all,-tenghai		100	openteochew	
+無理	bho5 li2	all		100	openteochew	
+無用	bho5 eng7	all		150	openteochew	
+無益	bho5 iah4	all		150	openteochew	
 無相干	bho5 sie1 gang1	dieziu,tenghai	C	150	community	沒關係
 無相干	bho5 sio1 gang1	suantau,riaupeng,gekion,dioion	C	150	community	沒關係
+無禮	bho5 loi2	all		100	openteochew	
+無節度	bho5 zak4 dou7	all		100	openteochew	
+無範	bho5 bang7	all		100	openteochew	
+無精神	bho5 zeng1 seng5	gekion		100	openteochew	
+無精神	bho5 zeng1 sing5	all,-gekion		100	openteochew	
+無罪	bho5 zue6	all		100	openteochew	
+無能爲	bho5 leng5 ui5	all		200	lpc	“unable, incapable” 李新魁、林伦伦 1992《潮汕方言詞考释》69
+無膽	bho5 dan2	all		150	openteochew	
+無行	bho5 heng6	all	C	200	hokkien-writing	缺德
+無要緊	bho5 iau3 geng2	gekion		100	openteochew	
+無要緊	bho5 iau3 ging2	all,-gekion		100	openteochew	
+無規矩	bho5 gui1 gu2	dioion		150	openteochew	
+無規矩	bho5 gui1 gv2	all,-dioion		150	openteochew	
+無誠實	bho5 seng5 sek8	gekion		100	openteochew	
+無誠實	bho5 seng5 sik8	all,-gekion		100	openteochew	
 無變	bho5 biang3	all,-dieziu	C	200	community	沒辦法
 無變	bho5 bieng3	dieziu	C	200	community	沒辦法
+無道理	bho5 do6 li2	all		100	openteochew	
+無錢	bho5 zin5	all		100	openteochew	
+無錯	bho5 co3	all		150	openteochew	
 無閒	bho5 ain5	gekion,dioion	C	150	community	沒空、忙
 無閒	bho5 oin5	dieziu,suantau,tenghai,riaupeng	C	150	community	沒空、忙
+無間斷	bho5 goin3 dng6	all		100	openteochew	
+無限量	bho5 hang6 liang6	all		100	openteochew	
+無預備	bho5 u6 bi6	dioion		100	openteochew	
+無預備	bho5 v6 bi6	all,-dioion		100	openteochew	
+無頭帖	bho5 tau5 tiak4	tenghai		100	openteochew	
+無頭帖	bho5 tau5 tiap4	suantau,riaupeng,gekion,dioion		100	openteochew	
+無頭帖	bho5 tau5 tiep4	dieziu		100	openteochew	
+煆火	hian5 hue2	all	C	200	hokkien-writing	燒火
+煙筒	eng1 dang5	gekion		150	openteochew	
+煙筒	ing1 dang5	all,-gekion		150	openteochew	
+煙霧	eng1 bhu7	gekion		100	openteochew	
+煙霧	ing1 bhu7	all,-gekion		100	openteochew	
+煞尾	suah4 bhue2	all		150	openteochew	
+照樣	zie3 ien7	dieziu,tenghai		150	openteochew	
+照樣	zio3 ion7	suantau,riaupeng,gekion,dioion		150	openteochew	
+照顧	ziau3 gu3	all		100	openteochew	
+煩勞	huang5 lau5	all		100	openteochew	
+煩心	huang5 sim1	all,-tenghai		150	openteochew	
+煩心	huang5 sing1	tenghai		150	openteochew	
 煩惱	huang5 lo2	all,-dieziu			dieghv-ext	
 煩惱	huang5 nau2	all,-dieziu			dieghv-ext	
 煩惱	hueng5 lo2	dieziu			dieghv-ext	
 煩惱	hueng5 nau2	dieziu			dieghv-ext	
+煮食	zu2 ziah8	dioion		100	openteochew	
+煮食	zv2 ziah8	all,-dioion		100	openteochew	
+熟手	sek8 ciu2	all		150	openteochew	
+熟皮	sek8 pue5	all		150	openteochew	
+熟鐵	sek8 tih4	all		100	openteochew	
+熱心	riak8 sim1	suantau,riaupeng,gekion,dioion		150	openteochew	
+熱心	riak8 sing1	tenghai		150	openteochew	
+熱心	riek8 sim1	dieziu		150	openteochew	
+熱毒	ruah8 dak8	all		100	openteochew	
+燁燁熠	iak8 iak8 sih4	tenghai		150	openteochew	
+燁燁熠	iap8 iap8 sih4	suantau,riaupeng,gekion,dioion		150	openteochew	
+燁燁熠	iep8 iep8 sih4	dieziu		150	openteochew	
+燈心	deng1 sim1	all,-tenghai		100	openteochew	
+燈心	deng1 sing1	tenghai		100	openteochew	
+燒掉	sie1 diau7	dieziu,tenghai		100	openteochew	
+燒掉	sio1 diau7	suantau,riaupeng,gekion,dioion		100	openteochew	
+燕窩	iang3 o1	all,-dieziu		100	openteochew	
+燕窩	ieng3 o1	dieziu		100	openteochew	
+營盤	ian5 buan5	all		150	openteochew	
+爬上	beh4 zien6	dieziu,tenghai		100	openteochew	
+爬上	beh4 zion6	suantau,riaupeng,gekion,dioion		100	openteochew	
+爭論	zen1 lung6	all		100	openteochew	
+爲着	ui6 dieh8	dieziu,tenghai		100	openteochew	
+爲着	ui6 dioh8	suantau,riaupeng,gekion,dioion		100	openteochew	
+爽口	suang2 kau2	all		100	openteochew	
+爽快	song2 kuai3	all		150	openteochew	
+片言賅括	piang3 ngang5 gai1 guak4	all,-dieziu		100	openteochew	
+片言賅括	pieng3 ngang5 gai1 guak4	dieziu		100	openteochew	
+牙頭齒	ghe5 tau5 ki2	all		100	openteochew	
+牛囝	ghu5 gian2	all		100	openteochew	
 牛肉丸	ghu5 nek8 in5	all	C	200	community	
 牡丹	bhou2 duan1	all			dieghv-ext	
+物件	mueh8 gian6	all		100	openteochew	
+物掉	mueh8 diau7	all		100	openteochew	
+物業	mueh8 ngiak8	tenghai		100	openteochew	
+物業	mueh8 ngiap8	suantau,riaupeng,gekion,dioion		100	openteochew	
+物業	mueh8 ngiep8	dieziu		100	openteochew	
+牲口	sen1 kau2	all		100	openteochew	
+牽成	kang1 seng5	all		100	openteochew	
+牽爐	kang1 lou5	all		100	openteochew	
+牽馬索	kang1 bhe2 soh4	all		100	openteochew	
+犯人	huam6 reng5	gekion		150	openteochew	
+犯人	huam6 ring5	dieziu,suantau,riaupeng,dioion		150	openteochew	
+犯人	huang6 ring5	tenghai		150	openteochew	
+犯法	huam6 huap4	all,-tenghai		150	openteochew	
+犯法	huang6 huak4	tenghai		150	openteochew	
+犯罪	huam6 zue6	all,-tenghai		150	openteochew	
+犯罪	huang6 zue6	tenghai		150	openteochew	
 狀元	zo6 nguang5	all,-dieziu			dieghv-ext	
 狀元	zo6 ngueng5	dieziu			dieghv-ext	
+狂風猛雨	kuang5 huang1 men2 hou6	all		100	openteochew	
+狹細	oih8 soih4	all	C	200	hokkien-writing	(心胸)狹隘
+猛烈	men2 liak8	all,-dieziu		100	openteochew	
+猛烈	men2 liek8	dieziu		100	openteochew	
+猛猛	men2 men2	all		100	openteochew	
+猜疑	cai1 ghi5	all		100	openteochew	
+猜謎	cai1 min6	all		100	openteochew	
+王后	uang5 hou6	all		100	openteochew	
+王寶	uang5 bo2	all		150	openteochew	
+玻璃	bo1 li5	all		100	openteochew	
+玻璃杯	bo1 li5 bue1	all		100	openteochew	
+玻璃樽	bo1 li5 zung1	all		100	openteochew	
+珍重	diang1 dong6	all,-dieziu		100	openteochew	
+珍重	dieng1 dong6	dieziu		100	openteochew	
+現今	heng7 gim1	gekion		100	openteochew	
+現今	hing7 gim1	dieziu,suantau,riaupeng,dioion		100	openteochew	
+現今	hing7 ging1	tenghai		100	openteochew	
 現在	hing7 zai6	all			dieghv-ext	
+現日	heng7 rek8	gekion		100	openteochew	
+現日	hing7 rik8	all,-gekion		100	openteochew	
+理事	li2 su7	dioion		100	openteochew	
+理事	li2 sv7	all,-dioion		100	openteochew	
+瓠𣟵	bu5 hia1	all	C	200	hokkien-writing	水瓢
+甘心	gam1 sim1	all,-tenghai		100	openteochew	
+甘心	gang1 sing1	tenghai		100	openteochew	
+甘心情願	gam1 sim1 ceng5 nguang6	all,-tenghai		100	openteochew	
+甘心情願	gang1 sing1 ceng5 nguang6	tenghai		100	openteochew	
+甘願	gam1 nguang6	all,-tenghai		100	openteochew	
+甘願	gang1 nguang6	tenghai		100	openteochew	
+甜糕	diam5 go1	suantau,riaupeng,gekion,dioion		100	openteochew	
+甜糕	diang5 go1	tenghai		100	openteochew	
+甜糕	diem5 go1	dieziu		100	openteochew	
+生事	sen1 su7	dioion	C	200	hokkien-writing	惹事
+生事	sen1 sv7	all,-dioion	C	200	hokkien-writing	惹事
+生份儂	cen1 hung7 nang5	all	C	200	hokkien-writing	陌生人
+生分儂	cen1 hung7 nang5	all	C	200	hokkien-writing	陌生人
+生囝	sen1 gian2	all		100	openteochew	
+生成	sen1 seng5	all		100	openteochew	
+生手	cen1 ciu2	all		150	openteochew	
+生排場	sen1 pai5 ciang5	all		100	openteochew	
+生氣	sen1 ki3	all		100	openteochew	
+生物	sen1 mueh8	all		100	openteochew	
+生理	seng1 li2	all		150	openteochew	
+生番	cen1 huang1	all		100	openteochew	
 生菇	sen1 gou1	all			dieghv-ext	
+生菜	cen1 cai3	all		100	openteochew	
+生話	sen1 ue7	all		100	openteochew	
+產業	suan2 ngiak8	tenghai		100	openteochew	
+產業	suan2 ngiap8	suantau,riaupeng,gekion,dioion		100	openteochew	
+產業	suan2 ngiep8	dieziu		100	openteochew	
+用功	eng7 gang1	all		100	openteochew	
+用工	eng7 gang1	all		100	openteochew	
+用心	eng7 sim1	all,-tenghai		100	openteochew	
+用心	eng7 sing1	tenghai		100	openteochew	
+田主	cang5 zu2	all		100	openteochew	
+田園	cang5 hng5	all		100	openteochew	
+田地	cang5 di7	all		100	openteochew	
+甲萬	gak4 bhuang7	tenghai		100	openteochew	
+甲萬	gap4 bhuang7	all,-tenghai		100	openteochew	
+界限	gai3 hang6	all		100	openteochew	
+畏少禮	ui3 siau2 li2	all		100	openteochew	
+留心	liu5 sim1	all,-tenghai		100	openteochew	
+留心	liu5 sing1	tenghai		100	openteochew	
+畢拔掉	bek8 boih8 diau7	gekion		100	openteochew	
+畢拔掉	bik8 boih8 diau7	all,-gekion		100	openteochew	
+番人	huang1 nang5	all		100	openteochew	
+番囝	huang1 gian2	all		200	lpc	
 番梨	huang1 lai5	all,-dieziu			dieghv-ext	
 番梨	hueng1 lai5	dieziu			dieghv-ext	
 番葛	hung1 guah4	all			dieghv-ext	
+畫像	ue7 sien3	dieziu,tenghai		100	openteochew	
+畫像	ue7 sion3	suantau,riaupeng,gekion,dioion		100	openteochew	
+畫圖	ue7 dou5	all		100	openteochew	
+畫尪囝	ue7 ang1 gian2	all		100	openteochew	
+當時	dng1 si5	all		150	openteochew	
+當面	dng1 meng7	gekion		100	openteochew	
+當面	dng1 ming7	all,-gekion		100	openteochew	
+疑猜	ghi5 cai1	all		100	openteochew	
+疲倦	pi5 guang6	all		150	openteochew	
+疲困	pi5 kung3	all		100	openteochew	
+疲惰	pi5 duan6	all		100	openteochew	
+痀腰	gu1 ie1	dieziu,tenghai	C	200	hokkien-writing	佝僂
+痀腰	gu1 io1	suantau,riaupeng,gekion,dioion	C	200	hokkien-writing	佝僂
+病症	ben7 zeng3	all		100	openteochew	
+痊癒	cuang5 ru2	all		100	openteochew	
+痕跡	hung5 ziah4	all		100	openteochew	
+痛改前非	tian3 goi2 zoin5 hui1	all		100	openteochew	
+痞人	pain2 nang5	all		100	openteochew	
+痞囝	pai2 gian2	all	C	200	lpc	“mischievous, bad person” 李新魁、林伦伦 1992《潮汕方言詞考释》69
+瘟疫	ung1 muk8	all		100	openteochew	
+癲狂	diang1 kuang5	all,-dieziu		100	openteochew	
+癲狂	dieng1 kuang5	dieziu		100	openteochew	
+登位	deng1 ui7	all		100	openteochew	
+登基	deng1 gi1	all		100	openteochew	
+發光	huak4 gng1	all		100	openteochew	
+發出	huak4 cuk4	all		100	openteochew	
+發惱	huak4 naun2	all		100	openteochew	
+發燒	huak4 sie1	dieziu,tenghai		100	openteochew	
+發燒	huak4 sio1	suantau,riaupeng,gekion,dioion		100	openteochew	
+發狂	huak4 kuang5	all		100	openteochew	
+發現	huak4 heng7	gekion		100	openteochew	
+發現	huak4 hing7	all,-gekion		100	openteochew	
+發癲	huak4 diang1	all,-dieziu		100	openteochew	
+發癲	huak4 dieng1	dieziu		100	openteochew	
+發芽	huak4 ghe5	all		100	openteochew	
+發財	huak4 cai5	all		150	openteochew	
+白發	beh8 huak4	all		100	openteochew	
 白糜	beh8 mue5	all	C	150	community	白粥
+白肉	beh8 nek8	all	C	200	hokkien-writing	肥肉
+白話	beh8 ue7	all		100	openteochew	
+白話字	beh8 ue7 ri7	all	C	200	hokkien-writing	白話字
+白鉛	beh8 eng5	gekion		100	openteochew	
+白鉛	beh8 ing5	all,-gekion		100	openteochew	
+白鯃魚	beh8 ghou5 hu5	dioion		100	openteochew	
+白鯃魚	beh8 ghou5 hv5	all,-dioion		100	openteochew	
+百姓	beh4 sen3	all		150	openteochew	
+的的	dek8 dek8	all		100	openteochew	
+皇帝	huang5 di3	all		100	openteochew	
+皺眉	niaun3 bhai5	all		100	openteochew	
+盡本分	zeng6 bng2 hung7	gekion		150	openteochew	
+盡本分	zing6 bng2 hung7	all,-gekion		150	openteochew	
+監察	gam3 cak4	all,-tenghai		100	openteochew	
+監察	gang3 cak4	tenghai		100	openteochew	
 盪嘴	dng6 cui3	riaupeng,gekion,dioion			dieghv-ext	
 盪嘴	dvng6 cui3	dieziu,suantau,tenghai			dieghv-ext	
 目仁	mak8 reng5	gekion			dieghv-ext	
 目仁	mak8 ring5	all,-gekion			dieghv-ext	
 目屎	mak8 sai2	all			dieghv-ext	
+目汁	mak8 zak4	tenghai	C	200	hokkien-writing	眼淚
+目汁	mak8 zap4	all,-tenghai	C	200	hokkien-writing	眼淚
+目澀	mak8 siak4	tenghai	C	200	hokkien-writing	睏倦
+目澀	mak8 siap4	suantau,riaupeng,gekion,dioion	C	200	hokkien-writing	睏倦
+目澀	mak8 siep4	dieziu	C	200	hokkien-writing	睏倦
+目珠光	mak8 ziu1 gng1	all		100	openteochew	
+目珠花	mak8 ziu1 hue1	all		100	openteochew	
+目眉	mak8 bhai5	all		100	openteochew	
+目眥毛	mak8 ci3 mo5	all	C	200	hokkien-writing	眼睫毛
+目錄	mak8 lok8	all		100	openteochew	
+目鏡	mak8 gian3	all		100	openteochew	
+盯綴	deng1 due3	all		100	openteochew	
+相似	siang1 su6	dioion		100	openteochew	
+相似	siang1 sv6	all,-dioion		100	openteochew	
+相信	siang1 seng3	gekion		150	openteochew	
+相信	siang1 sing3	all,-gekion		150	openteochew	
 相借問	sie1 zieh4 mung7	dieziu,tenghai			dieghv-ext	
 相借問	sio1 zioh4 mng7	riaupeng,gekion,dioion			dieghv-ext	
 相借問	sio1 zioh4 mung7	suantau			dieghv-ext	
 相共	sie1 gang7	dieziu,tenghai			dieghv-ext	
 相共	sio1 gang7	suantau,riaupeng,gekion,dioion			dieghv-ext	
+相兼界	sie1 giang1 gai3	tenghai		100	openteochew	
+相兼界	sie1 giem1 gai3	dieziu		100	openteochew	
+相兼界	sio1 giam1 gai3	suantau,riaupeng,gekion,dioion		100	openteochew	
+相刣	sie1 tai5	dieziu,tenghai		150	openteochew	
+相刣	sio1 tai5	suantau,riaupeng,gekion,dioion		150	openteochew	
+相别	siang1 biak8	all,-dieziu		100	openteochew	
+相别	siang1 biek8	dieziu		100	openteochew	
+相反	siang1 huang2	all		150	openteochew	
+相合	siang1 hah8	all		150	openteochew	
+相同	siang1 dang5	all		100	openteochew	
+相同	sie1 dang5	dieziu,tenghai		150	openteochew	
+相同	sio1 dang5	suantau,riaupeng,gekion,dioion		150	openteochew	
+相告	sie1 go3	dieziu,tenghai		100	openteochew	
+相告	sio1 go3	suantau,riaupeng,gekion,dioion		100	openteochew	
+相和	siang1 hua5	all		100	openteochew	
+相嚷	sie1 riang2	dieziu,tenghai		150	openteochew	
+相嚷	sio1 riang2	suantau,riaupeng,gekion,dioion		150	openteochew	
+相對	siang1 dui3	all		100	openteochew	
+相對	sie1 dui3	dieziu,tenghai		100	openteochew	
+相對	sio1 dui3	suantau,riaupeng,gekion,dioion		100	openteochew	
+相幫	siang1 bang1	all		150	openteochew	
+相愛	siang1 ai3	all		100	openteochew	
+相拍	sie1 pah4	dieziu,tenghai		100	openteochew	
+相拍	sio1 pah4	suantau,riaupeng,gekion,dioion		100	openteochew	
+相接	sie1 ziak4	tenghai		150	openteochew	
+相接	sie1 ziep4	dieziu		150	openteochew	
+相接	sio1 ziap4	suantau,riaupeng,gekion,dioion		150	openteochew	
+相換	sie1 uan7	dieziu,tenghai		100	openteochew	
+相換	sio1 uan7	suantau,riaupeng,gekion,dioion		100	openteochew	
+相摻	sie1 cam1	dieziu		100	openteochew	
+相摻	sie1 cang1	tenghai		100	openteochew	
+相摻	sio1 cam1	suantau,riaupeng,gekion,dioion		100	openteochew	
+相撞	sie1 zuang6	dieziu,tenghai		100	openteochew	
+相撞	sio1 zuang6	suantau,riaupeng,gekion,dioion		100	openteochew	
+相擠	sie1 zin3	dieziu,tenghai		100	openteochew	
+相擠	sio1 zin3	suantau,riaupeng,gekion,dioion		100	openteochew	
+相爭	sie1 zen1	dieziu,tenghai		150	openteochew	
+相爭	sio1 zen1	suantau,riaupeng,gekion,dioion		150	openteochew	
+相紲	sie1 sua3	dieziu,tenghai		150	openteochew	
+相紲	sio1 sua3	suantau,riaupeng,gekion,dioion		150	openteochew	
 相罵	sie1 me7	dieziu,tenghai			dieghv-ext	
 相罵	sio1 me7	suantau,riaupeng,gekion,dioion			dieghv-ext	
+相耍	sie1 sng2	dieziu,tenghai		150	openteochew	
+相耍	sio1 sng2	suantau,riaupeng,gekion,dioion		150	openteochew	
+相詏	sie1 a3	dieziu,tenghai		150	openteochew	
+相詏	sio1 a3	suantau,riaupeng,gekion,dioion		150	openteochew	
 相輔	sie1 hu6	dieziu,tenghai			dieghv-ext	
 相輔	sio1 hu6	suantau,riaupeng,gekion,dioion			dieghv-ext	
+相輪	sie1 lung5	dieziu,tenghai		100	openteochew	
+相輪	sio1 lung5	suantau,riaupeng,gekion,dioion		100	openteochew	
 相輸	sie1 su1	dieziu,tenghai			dieghv-ext	
 相輸	sio1 su1	suantau,riaupeng,gekion,dioion			dieghv-ext	
+相近	siang1 gng6	dioion		100	openteochew	
+相近	siang1 gvng6	all,-dioion		100	openteochew	
+相連	siang1 liang5	all,-dieziu		150	openteochew	
+相連	siang1 lieng5	dieziu		150	openteochew	
+相鬥	sie1 dau3	dieziu,tenghai		150	openteochew	
+相鬥	sio1 dau3	suantau,riaupeng,gekion,dioion		150	openteochew	
+省察	sen2 cak4	all		100	openteochew	
+省約	sen2 iak4	all		100	openteochew	
+真實	zeng1 sek8	gekion		150	openteochew	
+真實	zing1 sik8	all,-gekion		150	openteochew	
+眠床	meng5 cng5	gekion	C	200	hokkien-writing	床
+眠床	meng7 cvng5	gekion		200	lpc	“bed”
+眠床	ming5 cng5	all,-gekion	C	200	hokkien-writing	床
+眠床	ming7 cng5	dioion		200	lpc	“bed”
+眠床	ming7 cvng5	dieziu,suantau,tenghai,riaupeng		200	lpc	“bed”
+眠起	mng5 ki2	all		100	openteochew	
+眩船	heng5 zung5	gekion		100	openteochew	
+眩船	hing5 zung5	all,-gekion		100	openteochew	
+眾人	zeng3 nang5	all		100	openteochew	
+着火	doh8 hue2	all		150	openteochew	
+着驚	dieh8 gian1	dieziu,tenghai		100	openteochew	
+着驚	dioh8 gian1	suantau,riaupeng,gekion,dioion		100	openteochew	
+睇守	toin2 siu2	all		100	openteochew	
+睇書	toin2 zu1	dioion		100	openteochew	
+睇書	toin2 zv1	all,-dioion		100	openteochew	
+睇毋上目	toin2 m7 zien6 mak8	dieziu,tenghai		100	openteochew	
+睇毋上目	toin2 m7 zion6 mak8	suantau,riaupeng,gekion,dioion		100	openteochew	
+睇破	toin2 pua3	all		100	openteochew	
+睇聖婆	toin2 sian3 pua5	all		100	openteochew	
 睇見	tain2 gin3	gekion,dioion	C	150	community	看見
 睇見	toin2 gin3	dieziu,suantau,tenghai,riaupeng	C	150	community	看見
+睇輕	toin2 keng1	gekion		150	openteochew	
+睇輕	toin2 king1	all,-gekion		150	openteochew	
+睇重	toin2 dong6	all		150	openteochew	
+睹遇	du2 ngo6	all		100	openteochew	
 知影	zai1 ian2	all	C	150	community	知道
+知足	zai1 zok4	all		100	openteochew	
 石叻	sek8 lak8	gekion			dieghv-ext	
 石叻	sik8 lak8	all,-gekion			dieghv-ext	
 石榴	sieh8 liu5	dieziu,tenghai			dieghv-ext	
 石榴	sioh8 liu5	suantau,riaupeng,gekion,dioion			dieghv-ext	
+石碑	zieh8 bi1	dieziu,tenghai		100	openteochew	
+石碑	zioh8 bi1	suantau,riaupeng,gekion,dioion		100	openteochew	
+石路	zieh8 lou7	dieziu,tenghai		100	openteochew	
+石路	zioh8 lou7	suantau,riaupeng,gekion,dioion		100	openteochew	
+矺着	deh4 dieh8	dieziu,tenghai		100	openteochew	
+矺着	deh4 dioh8	suantau,riaupeng,gekion,dioion		100	openteochew	
+研末	ngoin2 bhuah8	all		100	openteochew	
+砣子	do5 zi2	all		100	openteochew	
+破家	pua3 ge1	all		100	openteochew	
+破家囝	pua3 ge1 gian2	all	C	200	hokkien-writing	敗家子
+破病	pua3 ben7	all		100	openteochew	
+破盡	pua3 zeng6	gekion		100	openteochew	
+破盡	pua3 zing6	all,-gekion		100	openteochew	
+破相	bua3 sien3	dieziu,tenghai	C	200	hokkien-writing	毀容
+破相	bua3 sion3	suantau,riaupeng,gekion,dioion	C	200	hokkien-writing	毀容
+破相	pua3 sien3	dieziu,tenghai		100	openteochew	
+破相	pua3 sion3	suantau,riaupeng,gekion,dioion		100	openteochew	
+破碎	pua3 cui3	all		100	openteochew	
+破綻	pua3 dian6	all		100	openteochew	
+破裂	pua3 lih8	all		100	openteochew	
+破計	pua3 goi3	all		150	openteochew	
+破錢	pua3 zin5	all	C	200	hokkien-writing	破費
+破鏡	pua3 gian3	all		100	openteochew	
+破開	pua3 kui1	all		150	openteochew	
+硫磺	liu5 ng5	all		100	openteochew	
+硬性	nge6 sen3	all		100	openteochew	
+硬掠	nge6 liah8	all		150	openteochew	
+碗公	uan2 gong1	all		100	openteochew	
+碰鰾	pong3 pie6	dieziu,tenghai		100	openteochew	
+碰鰾	pong3 pio6	suantau,riaupeng,gekion,dioion		100	openteochew	
+碰鰾心性	pong3 pie6 sim1 sen3	dieziu		100	openteochew	
+碰鰾心性	pong3 pie6 sing1 sen3	tenghai		100	openteochew	
+碰鰾心性	pong3 pio6 sim1 sen3	suantau,riaupeng,gekion,dioion		100	openteochew	
+確實	kak4 sek8	gekion		100	openteochew	
+確實	kak4 sik8	all,-gekion		100	openteochew	
+碼囝	bhe2 gian2	all		100	openteochew	
+碼頭	bhe2 tau5	all		100	openteochew	
+磨光	bhua5 gng1	all		100	openteochew	
+磨刀石	bhua5 do1 zieh8	dieziu,tenghai		100	openteochew	
+磨刀石	bhua5 do1 zioh8	suantau,riaupeng,gekion,dioion		100	openteochew	
+磨勞	bhua5 lau5	all		100	openteochew	
+磨墨	bhua5 bhak8	all		100	openteochew	
+磨累	bhua5 lui7	all		100	openteochew	
+磨難	bhua5 lang7	all		100	openteochew	
+祖公	zou2 gong1	all		100	openteochew	
+祖宗	zou2 zong1	all		100	openteochew	
+神明	seng5 meng5	gekion		100	openteochew	
+神明	sing5 meng5	all,-gekion		100	openteochew	
+神龕	seng5 kam1	gekion		100	openteochew	
+神龕	sing5 kam1	dieziu,suantau,riaupeng,dioion		100	openteochew	
+神龕	sing5 kang1	tenghai		100	openteochew	
+祠堂	su5 dng5	dioion		100	openteochew	
+祠堂	sv5 dng5	all,-dioion		100	openteochew	
+祥瑞	siang5 sui6	all		100	openteochew	
+禁子	gim3 zi2	all,-tenghai		100	openteochew	
+禁子	ging3 zi2	tenghai		100	openteochew	
+禁止	gim3 zi2	all,-tenghai		150	openteochew	
+禁止	ging3 zi2	tenghai		150	openteochew	
+禁監	gim3 gam1	all,-tenghai		150	openteochew	
+禁監	ging3 gang1	tenghai		150	openteochew	
+禁誡	gim3 gai3	all,-tenghai		100	openteochew	
+禁誡	ging3 gai3	tenghai		100	openteochew	
+禍患	hua6 huam6	all,-tenghai		100	openteochew	
+禍患	hua6 huang6	tenghai		100	openteochew	
+福氣	hok4 ki3	all		150	openteochew	
+禮儀	loi2 ngi5	all		100	openteochew	
+禮拜堂	loi2 bai3 dng5	all		100	openteochew	
+禮數	loi2 siau3	all		150	openteochew	
+禮文	loi2 bhung5	all		100	openteochew	
+禮貌	loi2 maun6	all		100	openteochew	
+禽獸	kim5 siu3	all,-tenghai		100	openteochew	
+禽獸	king5 siu3	tenghai		100	openteochew	
+禿掌	tok4 zian2	all	C	200	hokkien-writing	禿頂
+私下	sai1 e6	all		150	openteochew	
+私奇下	sai1 kia1 e6	all		150	openteochew	
 私家	sai1 kia1	all			dieghv-ext	
 私家	su1 ge1	dioion			dieghv-ext	
 私家	sv1 ge1	all,-dioion			dieghv-ext	
+私家錢	sai1 kia1 zin5	all	C	200	hokkien-writing	私房錢
+私慾	su1 iok8	dioion		100	openteochew	
+私慾	sv1 iok8	all,-dioion		100	openteochew	
+私通	sai1 tong1	all		100	openteochew	
+秤錘	ceng3 tui5	gekion		100	openteochew	
+秤錘	cing3 tui5	all,-gekion		100	openteochew	
+移居	i5 gu1	dioion		100	openteochew	
+移居	i5 gv1	all,-dioion		100	openteochew	
+種作	zeng3 zoh4	all		150	openteochew	
+種珠	zeng3 zu1	all		100	openteochew	
+稱讚	ceng1 zang3	all		100	openteochew	
 穀雨	gok4 u2	all			dieghv-ext	
 積惡	zek4 ak4	all			dieghv-ext	
+積蓄	zek4 tiok4	all		100	openteochew	
+積財	zek4 cai5	all		100	openteochew	
+穢氣	ue3 ki3	all		100	openteochew	
+穢着病	ue3 dieh8 ben7	dieziu,tenghai		100	openteochew	
+穢着病	ue3 dioh8 ben7	suantau,riaupeng,gekion,dioion		100	openteochew	
+穩當	ung2 dng3	all		100	openteochew	
+究問	giu3 mng7	all		100	openteochew	
+空殼	kang1 kak4	all		100	openteochew	
+空銜	kang1 ham5	all,-tenghai		100	openteochew	
+空銜	kang1 hang5	tenghai		100	openteochew	
+穿衫	ceng7 san1	all		100	openteochew	
+窗友	teng1 iu2	all		100	openteochew	
+窗子	teng1 zi2	all		100	openteochew	
+立定主意	lik8 dian7 zu2 i3	tenghai		150	openteochew	
+立定主意	lip8 dian7 zu2 i3	all,-tenghai		150	openteochew	
+立心	lik8 sing1	tenghai		100	openteochew	
+立心	lip8 sim1	all,-tenghai		100	openteochew	
+立意	lik8 i3	tenghai		100	openteochew	
+立意	lip8 i3	all,-tenghai		100	openteochew	
+立約	lik8 ieh4	tenghai		150	openteochew	
+立約	lip8 ieh4	dieziu		150	openteochew	
+立約	lip8 ioh4	suantau,riaupeng,gekion,dioion		150	openteochew	
+童乩	dang5 gi1	all		100	openteochew	
+童身	dang5 seng1	gekion		100	openteochew	
+童身	dang5 sing1	all,-gekion		100	openteochew	
+端正	duang1 zian3	all		100	openteochew	
+竹林	dek4 nan5	all		100	openteochew	
+竹椅	dek4 in2	all		100	openteochew	
+竹篙	dek4 go1	all		100	openteochew	
+第一	doin6 ek4	gekion		100	openteochew	
+第一	doin6 ik4	all,-gekion		100	openteochew	
+筆墨好	bek4 bhak8 ho2	gekion		100	openteochew	
+筆墨好	bik4 bhak8 ho2	all,-gekion		100	openteochew	
+答答滴	dak8 dak8 dih4	tenghai		100	openteochew	
+答答滴	dap8 dap8 dih4	all,-tenghai		100	openteochew	
+箍掉	kou1 diau7	all		100	openteochew	
+算數	sng3 siau3	all		100	openteochew	
+算歇	sng3 hiah4	all		100	openteochew	
+管下	guang2 e6	all		100	openteochew	
+管理	guang2 li2	all		150	openteochew	
+管轄	guang2 hak4	all		100	openteochew	
 節令	zoih4 leng6	all			dieghv-ext	
+節度	zak4 dou7	all		100	openteochew	
 節氣	zoih4 ki3	all			dieghv-ext	
+節用	zak4 eng7	all		150	openteochew	
+簡省	gang2 sen2	all		150	openteochew	
+簸箕	bua3 gi1	all		100	openteochew	
+簽名	ciam1 mian5	suantau,riaupeng,gekion,dioion		150	openteochew	
+簽名	ciang1 mian5	tenghai		150	openteochew	
+簽名	ciem1 mian5	dieziu		150	openteochew	
+米篩	bhi2 tai1	all		100	openteochew	
+米籮	bhi2 lo5	all		100	openteochew	
+米糧	bhi2 nien5	dieziu,tenghai		100	openteochew	
+米糧	bhi2 nion5	suantau,riaupeng,gekion,dioion		100	openteochew	
 粉纖	hung2 ciam1	suantau,riaupeng,gekion,dioion			dieghv-ext	
 粉纖	hung2 ciang1	tenghai			dieghv-ext	
 粉纖	hung2 ciem1	dieziu			dieghv-ext	
+粉飾	hung2 sek4	all		100	openteochew	
+粗俗	cou1 sok8	all		100	openteochew	
+粗澀	cou1 siak4	tenghai		100	openteochew	
+粗澀	cou1 siap4	suantau,riaupeng,gekion,dioion		100	openteochew	
+粗澀	cou1 siep4	dieziu		100	openteochew	
+粗糠	cou1 kng1	all		100	openteochew	
+粗話	cou1 ue7	all		100	openteochew	
+粗陋	cou1 lou6	all		100	openteochew	
 粘米	ziam1 bhi2	suantau,riaupeng,gekion,dioion			dieghv-ext	
 粘米	ziang1 bhi2	tenghai			dieghv-ext	
 粘米	ziem1 bhi2	dieziu			dieghv-ext	
+粟倉	cek4 cng1	all		100	openteochew	
+精微	zeng1 muin5	all		100	openteochew	
+精牲	zeng1 sen1	all		100	openteochew	
+精細	zeng1 soi3	all		100	openteochew	
 粿條	gue2 diau5	suantau,riaupeng,gekion,dioion	C	200	community	
 粿條	gue2 diou5	dieziu,tenghai	C	200	community	
+糊抹	gou5 bhuah4	all		100	openteochew	
+糖水	tng5 zui2	all		100	openteochew	
+糞斗	bung3 dau2	all		100	openteochew	
+糞箕	bung3 gi1	all		100	openteochew	
+糧差	nien5 ce1	dieziu,tenghai		100	openteochew	
+糧差	nion5 ce1	suantau,riaupeng,gekion,dioion		100	openteochew	
+糧草	nien5 cau2	dieziu,tenghai		100	openteochew	
+糧草	nion5 cau2	suantau,riaupeng,gekion,dioion		100	openteochew	
+糴米	diah8 bhi2	all		100	openteochew	
+約字	ieh4 ri7	dieziu,tenghai		100	openteochew	
+約字	ioh4 ri7	suantau,riaupeng,gekion,dioion		100	openteochew	
+約束	iak4 sok4	all		100	openteochew	
+約條	ieh4 diau5	dieziu,tenghai		100	openteochew	
+約條	ioh4 diau5	suantau,riaupeng,gekion,dioion		100	openteochew	
+約量	iak4 liang6	all		100	openteochew	
+紅心	ang5 sim1	all,-tenghai		100	openteochew	
+紅心	ang5 sing1	tenghai		100	openteochew	
+納凉	la7 liang5	all		100	openteochew	
+納意	nak8 i3	tenghai		100	openteochew	
+納意	nap8 i3	all,-tenghai		100	openteochew	
+紡車	pang2 cia1	all		100	openteochew	
+索囝	soh4 gian2	all		100	openteochew	
+累汝	lui7 lu2	dioion		100	openteochew	
+累汝	lui7 lv2	all,-dioion		100	openteochew	
+細囝	soi3 gian2	all		100	openteochew	
+細詳	soi3 siang5	all		150	openteochew	
+絀毋夥	zuah8 m7 ua6	all		100	openteochew	
+終久	zong1 gu2	all		100	openteochew	
+終日	zong1 rek8	gekion		100	openteochew	
+終日	zong1 rik8	all,-gekion		100	openteochew	
+結婚	gak4 hung1	all		100	openteochew	
+結子	gek4 zi2	gekion		100	openteochew	
+結子	gik4 zi2	all,-gekion		100	openteochew	
+結實	gak4 sek8	gekion		100	openteochew	
+結實	gak4 sik8	all,-gekion		100	openteochew	
+結果	gak4 guen2	all		100	openteochew	
+結疕	gek4 pi2	gekion	C	200	hokkien-writing	結痂
+結疕	gik4 pi2	all,-gekion	C	200	hokkien-writing	結痂
+結約	gak4 ieh4	dieziu,tenghai		100	openteochew	
+結約	gak4 ioh4	suantau,riaupeng,gekion,dioion		100	openteochew	
+結黨	gak4 dang2	all		100	openteochew	
+絕交	zoh8 gau1	all		100	openteochew	
+絞死	ga2 si2	all		100	openteochew	
+絞索	ga2 soh4	all		100	openteochew	
+絲線	si1 suan3	all		100	openteochew	
+經布	gen1 bou3	all		100	openteochew	
+經緯	gen1 hui7	all		100	openteochew	
+緊急	geng2 gip4	gekion		100	openteochew	
+緊急	ging2 gik4	tenghai		100	openteochew	
+緊急	ging2 gip4	dieziu,suantau,riaupeng,dioion		100	openteochew	
+緊性	geng2 sen3	gekion		100	openteochew	
+緊性	ging2 sen3	all,-gekion		100	openteochew	
+緊緊	geng2 geng2	gekion		100	openteochew	
+緊緊	ging2 ging2	all,-gekion		100	openteochew	
+緊要	geng2 iau3	gekion		100	openteochew	
+緊要	ging2 iau3	all,-gekion		100	openteochew	
+緣因	uang5 eng1	gekion		100	openteochew	
+緣因	uang5 ing1	all,-gekion		100	openteochew	
+緣故	uang5 gu3	all		100	openteochew	
+編辮	bin6 bin1	all		100	openteochew	
+練熟	liang7 sek8	all,-dieziu		100	openteochew	
+練熟	lieng7 sek8	dieziu		100	openteochew	
+縛船	bak8 zung5	all		100	openteochew	
+縮摩	sok4 bhua5	all		100	openteochew	
+縱慾	zong3 iok8	all		100	openteochew	
+縱然	zong3 riang5	all,-dieziu		100	openteochew	
+縱然	zong3 rieng5	dieziu		100	openteochew	
+總而言之	zong2 ru5 ngang5 zu1	dioion		100	openteochew	
+總而言之	zong2 rv5 ngang5 zv1	all,-dioion		100	openteochew	
+繡花	siu3 hue1	all		100	openteochew	
+繳尾	giau2 bhue2	all		150	openteochew	
+繼母	gi3 bho2	all		100	openteochew	
+纏骹	din5 ka1	all		100	openteochew	
+纖碎	cam3 cui3	all,-tenghai		100	openteochew	
+纖碎	cang3 cui3	tenghai		100	openteochew	
 纖須	siam1 su1	suantau,riaupeng,gekion,dioion			dieghv-ext	
 纖須	siang1 su1	tenghai			dieghv-ext	
 纖須	siem1 su1	dieziu			dieghv-ext	
+缶器	hui5 ki3	all		100	openteochew	
+缺乏	kueh4 huak8	all		100	openteochew	
+缺喙	kih4 cui3	all		100	openteochew	
+罕得	hang2 dek4	gekion		100	openteochew	
+罕得	hang2 dik4	all,-gekion		100	openteochew	
+罪人	zue6 reng5	gekion		100	openteochew	
+罪人	zue6 ring5	all,-gekion		100	openteochew	
+罪惡	zue6 ak4	all		100	openteochew	
+置家	di3 ge1	all		100	openteochew	
+罰銀	huak8 ngung5	dioion		100	openteochew	
+罰銀	huak8 ngvng5	all,-dioion		100	openteochew	
+罷了	ba6 liau2	all		100	openteochew	
+罷職	ba6 zeh4	all		100	openteochew	
+羅經	lo5 gen1	all		200	lpc	
+美人	muin2 reng5	gekion		100	openteochew	
+美人	muin2 ring5	all,-gekion		100	openteochew	
+美貌	muin2 maun6	all		100	openteochew	
+羼隊	cang6 dui7	all	C	200	hokkien-writing	插隊
+羽毛	u2 mon5	all		100	openteochew	
+羽紗	u2 se1	all		100	openteochew	
+羽緞	u2 dng7	all		100	openteochew	
 翁姐	ang1 zia2	all			dieghv-ext	
+翁姐囝	ang1 zia2 gian2	all	C	200	hokkien-writing	小兩口
+翕死	hik4 si2	tenghai		100	openteochew	
+翕死	hip4 si2	all,-tenghai		100	openteochew	
+翹尾	kiau3 bhue2	all		100	openteochew	
+翹楚	kiau5 co2	all	C	200	hokkien-writing	出眾
+翻譯	huang1 ek8	all		100	openteochew	
+老人家	lau6 nang5 ge1	all		100	openteochew	
+老君	lau1 gung1	all		200	lpc	
+老君厝	lau1 gung1 cu3	all		200	lpc	
+老大	lau6 dua7	all		100	openteochew	
+老實	lau2 sek8	gekion		150	openteochew	
+老實	lau2 sik8	all,-gekion		150	openteochew	
+老爺	lau6 ia5	all		150	openteochew	
+老舉	lau2 gu2	dioion		100	openteochew	
+老舉	lau2 gv2	all,-dioion		100	openteochew	
+考問	kau2 mng7	all		100	openteochew	
+考究	kau2 giu3	all		100	openteochew	
+耐久	nain6 gu2	all		100	openteochew	
+耐毋去	nain6 m7 ku3	dioion		150	openteochew	
+耐毋去	nain6 m7 kv3	all,-dioion		150	openteochew	
+耕作	gen1 zoh4	all		150	openteochew	
+耳聾	hin6 lang5	all		100	openteochew	
+耽擱	dam1 goh4	all,-tenghai		150	openteochew	
+耽擱	dang1 goh4	tenghai		150	openteochew	
+聖書	sian3 zu1	dioion		100	openteochew	
+聖書	sian3 zv1	all,-dioion		100	openteochew	
 聖杯	seng3 bue1	all			dieghv-ext	
+聖神	sian3 seng5	gekion		100	openteochew	
+聖神	sian3 sing5	all,-gekion		100	openteochew	
+聖經	sian3 gian1	all		100	openteochew	
+聚會	zu6 hue6	all		100	openteochew	
+聚集	zu6 zik8	tenghai		150	openteochew	
+聚集	zu6 zip8	all,-tenghai		150	openteochew	
+聰明	cong1 meng5	all		150	openteochew	
+聲音	sian1 im1	all,-tenghai		100	openteochew	
+聲音	sian1 ing1	tenghai		100	openteochew	
+職任	zeh4 rim6	all,-tenghai		150	openteochew	
+職任	zeh4 ring6	tenghai		150	openteochew	
+職分	zeh4 hung7	all		100	openteochew	
+聽人呾	tian1 nang5 dan3	all		100	openteochew	
+聽呾	teng3 dan3	all		150	openteochew	
+聽造化	teng3 zau6 hue3	all		150	openteochew	
+肉慾	nek8 iok8	all		100	openteochew	
+肉桂	nek8 gui3	all		100	openteochew	
+肉脞	nek8 co7	all	C	200	hokkien-writing	肉末
+肚枵	dou2 iau1	all		100	openteochew	
+肚痛	dou2 tian3	all		100	openteochew	
+肚腸	dou2 dng5	all		100	openteochew	
+肚臍	dou2 zai5	all		100	openteochew	
+肩頭	goin1 tau5	all		100	openteochew	
+背後	bue3 au6	all		100	openteochew	
+背教	bue6 ga3	all		100	openteochew	
+背約	bue6 ieh4	dieziu,tenghai		100	openteochew	
+背約	bue6 ioh4	suantau,riaupeng,gekion,dioion		100	openteochew	
+胕腫	bu6 zeng2	all	C	200	hokkien-writing	浮腫
+胕膿	bu6 lang5	all		100	openteochew	
+胭泥	eng1 nin5	gekion		100	openteochew	
+胭泥	ing1 nin5	all,-gekion		100	openteochew	
+能爲	leng5 ui5	all	C	200	hokkien-writing	能力
+脢肉	bhue5 nek8	all	C	200	hokkien-writing	裏脊肉
+脫去	luk4 ku3	dioion		100	openteochew	
+脫去	luk4 kv3	all,-dioion		100	openteochew	
+脹肚	dien3 dou2	dieziu,tenghai	C	200	hokkien-writing	腹脹
+脹肚	dion3 dou2	suantau,riaupeng,gekion,dioion	C	200	hokkien-writing	腹脹
+腈肉	zian1 nek8	all	C	200	hokkien-writing	瘦肉
+腰佝	ie1 gu1	dieziu,tenghai	C	200	hokkien-writing	駝背
+腰佝	io1 gu1	suantau,riaupeng,gekion,dioion	C	200	hokkien-writing	駝背
+腰痀	ie1 gu1	dieziu,tenghai	C	200	hokkien-writing	駝背
+腰痀	io1 gu1	suantau,riaupeng,gekion,dioion	C	200	hokkien-writing	駝背
+腰肚	ie1 dou6	dieziu,tenghai		100	openteochew	
+腰肚	io1 dou6	suantau,riaupeng,gekion,dioion		100	openteochew	
+腰脊骨	ie1 ziah4 guk4	dieziu,tenghai		100	openteochew	
+腰脊骨	io1 ziah4 guk4	suantau,riaupeng,gekion,dioion		100	openteochew	
+腰龍骨	ie1 leng5 guk4	dieziu,tenghai		100	openteochew	
+腰龍骨	io1 leng5 guk4	suantau,riaupeng,gekion,dioion		100	openteochew	
 腸粉	dng5 hung2	riaupeng,gekion,dioion	C	150	community	
 腸粉	dvng5 hung2	dieziu,suantau,tenghai	C	150	community	
+腿頭	tui2 tau5	all		100	openteochew	
+膏藥	go1 ieh8	dieziu,tenghai		100	openteochew	
+膏藥	go1 ioh8	suantau,riaupeng,gekion,dioion		100	openteochew	
 膠己人	ga1 gi7 nang5	all	C,J	200	community	自己人（常見借字寫法，本字作「家己人」）
+膠離	ga1 li5	all	C	200	hokkien-writing	咖喱
+膽礬	dan2 huang5	all		100	openteochew	
+自主	zu6 zu2	dioion		100	openteochew	
+自主	zv6 zu2	all,-dioion		100	openteochew	
+自在	zu6 zai6	dioion		100	openteochew	
+自在	zv6 zai6	all,-dioion		100	openteochew	
+自大	zu6 dua7	dioion		100	openteochew	
+自大	zv6 dua7	all,-dioion		100	openteochew	
+自專	zu6 zuang1	dioion		100	openteochew	
+自專	zv6 zuang1	all,-dioion		100	openteochew	
+自尊	zu6 zung1	dioion		100	openteochew	
+自尊	zv6 zung1	all,-dioion		100	openteochew	
+自是	zu6 si6	dioion		100	openteochew	
+自是	zv6 si6	all,-dioion		100	openteochew	
+自然	zu6 riang5	dioion		100	openteochew	
+自然	zv6 riang5	suantau,tenghai,riaupeng,gekion		100	openteochew	
+自然	zv6 rieng5	dieziu		100	openteochew	
+自盡	zu6 zing6	dioion		150	openteochew	
+自盡	zv6 zeng6	gekion		150	openteochew	
+自盡	zv6 zing6	dieziu,suantau,tenghai,riaupeng		150	openteochew	
+自誇	zu6 kua1	dioion		100	openteochew	
+自誇	zv6 kua1	all,-dioion		100	openteochew	
+臭羶	cau3 hiang3	all,-dieziu		150	openteochew	
+臭羶	cau3 hieng3	dieziu		150	openteochew	
+至到	zi3 gau3	all		100	openteochew	
+至好	zi3 ho2	all		100	openteochew	
+致命	di3 mian7	all		100	openteochew	
+與我無干	u2 ua2 bho5 gang1	dioion		100	openteochew	
+與我無干	v2 ua2 bho5 gang1	all,-dioion		100	openteochew	
+興旺	heng1 uang6	all		100	openteochew	
+興盛	heng1 seng6	all		150	openteochew	
+舉動	gu2 dong6	dioion		100	openteochew	
+舉動	gv2 dong6	all,-dioion		100	openteochew	
+舉薦	gu2 zing3	dioion		100	openteochew	
+舉薦	gv2 zeng3	gekion		100	openteochew	
+舉薦	gv2 zing3	dieziu,suantau,tenghai,riaupeng		100	openteochew	
+舉起	gu2 ki2	dioion		100	openteochew	
+舉起	gv2 ki2	all,-dioion		100	openteochew	
+舖號	pou3 ho7	all		100	openteochew	
+舞弄	bhu2 long6	all		100	openteochew	
+舵公	dai6 gong1	all		100	openteochew	
+船主	zung5 zu2	all		100	openteochew	
+船尾樓	zung5 bhue2 lau5	all		100	openteochew	
+船租	zung5 zou1	all		150	openteochew	
+艐沙	kua3 sua1	all		100	openteochew	
+艱苦	gang1 kou2	all		150	openteochew	
+花喙	hue1 cui3	all	C	200	hokkien-writing	花言巧語
+花園	hue1 hng5	all		100	openteochew	
+花娘	hue1 nien5	dieziu,tenghai	C	200	hokkien-writing	妓女
+花娘	hue1 nion5	suantau,riaupeng,gekion,dioion	C	200	hokkien-writing	妓女
+花布	hue1 bou3	all		100	openteochew	
+花瓏	hue1 long1	all		100	openteochew	
+花謝	hue1 sia3	all		100	openteochew	
+花費	hua1 hui3	all		150	openteochew	
+花露水	hue1 lou7 zui2	all		100	openteochew	
+芹菜	kng5 cai3	dioion		100	openteochew	
+芹菜	kvng5 cai3	all,-dioion		100	openteochew	
+苛刻	ko2 kek4	all		100	openteochew	
+若㩼	rieh8 zoi7	dieziu,tenghai		200	lpc	
+若㩼	rioh8 zoi7	suantau,riaupeng,gekion,dioion		200	lpc	
+若㩼歲	rieh8 zoi7 hue3	dieziu,tenghai		100	openteochew	
+若㩼歲	rioh8 zoi7 hue3	suantau,riaupeng,gekion,dioion		100	openteochew	
+苦命	kou2 mian7	all		150	openteochew	
+苦楚	kou2 co2	all		100	openteochew	
+茂盛	mong6 seng6	all		150	openteochew	
+茶几	de5 gi2	all		100	openteochew	
+茶盅	de5 zeng1	all		100	openteochew	
+茶鍋	de5 ue1	all		100	openteochew	
+草埔	cau2 bou1	all		150	openteochew	
+草場	cau2 dien5	dieziu,tenghai		100	openteochew	
+草場	cau2 dion5	suantau,riaupeng,gekion,dioion		100	openteochew	
+草字	co2 ri7	all		100	openteochew	
+草寮	cau2 liau5	all		100	openteochew	
+草帽	cau2 bho7	all		100	openteochew	
 草猴	cau2 gau5	all			dieghv-ext	
+草略	co2 liak8	all		100	openteochew	
+草眼	cau2 ngang2	all		100	openteochew	
 草蜢	cau2 me2	all			dieghv-ext	
+荋荋	ru5 ru5	dioion		100	openteochew	
+荋荋	rv5 rv5	all,-dioion		100	openteochew	
+荒唐	huang1 tang5	all		100	openteochew	
 荔菓	nai7 guain2	gekion,dioion			dieghv-ext	
 荔菓	noi7 guain2	dieziu,suantau,tenghai,riaupeng			dieghv-ext	
+荷包	ho5 bau1	all		100	openteochew	
+菊花	gek4 hue1	all		100	openteochew	
+菜頭	cai3 tau5	all	C	200	hokkien-writing	白蘿蔔
+菜頭槁	cai3 tau5 kau2	all	C	200	hokkien-writing	(醃製)蘿蔔條
+萌芽	meng5 ghe5	all		100	openteochew	
+落價	loh8 ge3	all		100	openteochew	
+落神婆	loh8 seng5 pua5	gekion		100	openteochew	
+落神婆	loh8 sing5 pua5	all,-gekion		100	openteochew	
+落肥	loh8 bui5	all		100	openteochew	
+落船	loh8 zung5	all		100	openteochew	
+落色	loh8 sek4	all		100	openteochew	
+落貨	loh8 hue3	all		100	openteochew	
+落馬	loh8 bhe2	all		100	openteochew	
+葊葊	ak4 ak4	tenghai		100	openteochew	
+葊葊	ap4 ap4	all,-tenghai		100	openteochew	
+著書	du3 zu1	dioion		100	openteochew	
+著書	du3 zv1	all,-dioion		100	openteochew	
+葡萄干	pu5 to5 guan1	all		100	openteochew	
+蓋印	kak4 ing3	tenghai		150	openteochew	
+蓋印	kap4 eng3	gekion		150	openteochew	
+蓋印	kap4 ing3	dieziu,suantau,riaupeng,dioion		150	openteochew	
+蓮花	noin5 hue1	all		100	openteochew	
 蓮霧	liem1 bhu7	dieziu			dieghv-ext	
 蓮霧	niang1 bhu7	suantau			dieghv-ext	
+蔗粕	zia3 poh4	all	C	200	hokkien-writing	甘蔗渣
+薄命	boh8 mian7	all		100	openteochew	
+薄待	boh8 tai6	all		100	openteochew	
 薄荷	bo7 ho3	dieziu			dieghv-ext	
 薄荷	boh8 ho3	suantau			dieghv-ext	
+薟椒	hiam1 zio1	suantau,riaupeng,gekion,dioion	C	200	hokkien-writing	辣椒
+薟椒	hiang1 zie1	tenghai	C	200	hokkien-writing	辣椒
+薟椒	hiem1 zie1	dieziu	C	200	hokkien-writing	辣椒
+薰筒	hung1 dang5	all		100	openteochew	
+藉勢	zia6 si3	all		100	openteochew	
+藏匿	cang5 nek8	all		100	openteochew	
+藏囥	cang5 kng3	all		100	openteochew	
+藐視	miau2 si6	all		100	openteochew	
+藤牌	deng5 bai5	gekion		100	openteochew	
+藤牌	ding5 bai5	all,-gekion		100	openteochew	
+藥丸	ieh8 in5	dieziu,tenghai		100	openteochew	
+藥丸	ioh8 in5	suantau,riaupeng,gekion,dioion		100	openteochew	
+藥單	ieh8 duan1	dieziu,tenghai		100	openteochew	
+藥單	ioh8 duan1	suantau,riaupeng,gekion,dioion		100	openteochew	
+藥料	ieh8 liau7	dieziu,tenghai		100	openteochew	
+藥料	ioh8 liau7	suantau,riaupeng,gekion,dioion		100	openteochew	
+藥方	ieh8 hng1	dieziu,tenghai		100	openteochew	
+藥方	ioh8 hng1	suantau,riaupeng,gekion,dioion		100	openteochew	
+藥粉	ieh4 hung2	dieziu,tenghai		200	lpc	
+藥粉	ioh4 hung2	suantau,riaupeng,gekion,dioion		200	lpc	
+藥鬼	ieh8 gui2	dieziu,tenghai		150	openteochew	
+藥鬼	ioh8 gui2	suantau,riaupeng,gekion,dioion		150	openteochew	
+虼蚤	ga1 zau2	all		100	openteochew	
+蚊膽	bhung1 dan2	all		100	openteochew	
+蛀蟲	zu3 tang5	all		100	openteochew	
+蛤婆	gak4 bo5	tenghai		100	openteochew	
+蛤婆	gap4 bo5	all,-tenghai		100	openteochew	
+蜂岫	pang1 siu7	all		100	openteochew	
 蜈蚣	ghe5 gang1	all			dieghv-ext	
 蜈蚣	ghou5 gong1	all			dieghv-ext	
+蜘蛛絲	di1 du1 si1	all		100	openteochew	
+蝕本	sih8 bng2	all		100	openteochew	
+蝦米	he5 bhi2	all		100	openteochew	
+蠓帳	mang2 dien3	dieziu,tenghai		100	openteochew	
+蠓帳	mang2 dion3	suantau,riaupeng,gekion,dioion		100	openteochew	
 蠔烙	o5 lok8	all	C	150	community	
+蠶繭	coin5 goin2	all		100	openteochew	
+衊着垃圾	mak4 dieh8 nah4 sak4	tenghai		150	openteochew	
+衊着垃圾	mak4 dieh8 nah4 sap4	dieziu		150	openteochew	
+衊着垃圾	mak4 dioh8 nah4 sap4	suantau,riaupeng,gekion,dioion		150	openteochew	
+衋心	gek4 sim1	all,-tenghai	C	200	hokkien-writing	痛心
+衋心	gek4 sing1	tenghai	C	200	hokkien-writing	痛心
+行事	gian5 su7	dioion		100	openteochew	
+行事	gian5 sv7	all,-dioion		100	openteochew	
+行來行去	gian5 lai5 gian5 ku3	dioion		100	openteochew	
+行來行去	gian5 lai5 gian5 kv3	all,-dioion		100	openteochew	
+行動	gian5 dang6	all		100	openteochew	
+行口	hang5 kau2	all		100	openteochew	
+行和	gian5 hua5	all		150	openteochew	
+行大禮	gian5 dua7 loi2	all		100	openteochew	
+行孝	gian5 hau3	all		100	openteochew	
+行情	hang5 ceng5	all		100	openteochew	
+行摩	gian5 bhua5	all		100	openteochew	
+行李	heng5 li2	all		100	openteochew	
+行止	heng6 zi2	all	C	200	hokkien-writing	品德
+行爲	gian5 ui5	all		150	openteochew	
+行爲	heng5 ui5	all		100	openteochew	
+行禮	gian5 loi2	all		100	openteochew	
+行船人	gian5 zung5 nang5	all		100	openteochew	
+行賺路	gian5 dan7 lou7	all		150	openteochew	
+行路	gian5 lou7	all		100	openteochew	
+行踏	gian5 dah8	all	C	200	hokkien-writing	走動
+行開	gian5 kui1	all		100	openteochew	
+衙門	ghe5 mng5	all		100	openteochew	
+衝性	zeng3 sen5	all	C	200	hokkien-writing	發脾氣
+衣服	i1 hok8	all		150	openteochew	
+表兄弟	bie2 hian1 di6	dieziu,tenghai		100	openteochew	
+表兄弟	bio2 hian1 di6	suantau,riaupeng,gekion,dioion		100	openteochew	
+表樣	biau2 ien7	dieziu,tenghai		100	openteochew	
+表樣	biau2 ion7	suantau,riaupeng,gekion,dioion		100	openteochew	
+衫䘼	san1 ng2	all	C	200	hokkien-writing	衣袖
+衫裾	san1 gu1	dioion	C	200	hokkien-writing	衣襟
+衫裾	san1 gv1	all,-dioion	C	200	hokkien-writing	衣襟
+衫褲	san1 kou3	all	C	200	hokkien-writing	衣服
+衰微	sue1 muin5	all		100	openteochew	
+衰疲	sue1 pi5	all	C	200	hokkien-writing	萎靡
+衰颯	sue1 sak4	tenghai	C	200	hokkien-writing	萎靡
+衰颯	sue1 sap4	all,-tenghai	C	200	hokkien-writing	萎靡
+袂孬	bhoi6 mo2	all	C	200	hokkien-writing	不錯
+袂得	bhoi6 dek4	gekion		100	openteochew	
+袂得	bhoi6 dik4	all,-gekion		100	openteochew	
+袂得免	bhoi6 dek4 miang2	gekion		150	openteochew	
+袂得免	bhoi6 dik4 miang2	suantau,tenghai,riaupeng,dioion		150	openteochew	
+袂得免	bhoi6 dik4 mieng2	dieziu		150	openteochew	
 袂曉	mi6 hiau2	suantau,riaupeng,gekion,dioion	C	150	community	不懂、不會
 袂曉	mi6 hiou2	dieziu,tenghai	C	150	community	不懂、不會
+袂生	bhoi6 sen1	all		100	openteochew	
+被告	bi6 go3	all		100	openteochew	
+被單	pue6 duan1	all		100	openteochew	
+被掠	bi6 liah8	all		100	openteochew	
+裙衫	gung5 san1	all		100	openteochew	
+補缺	bou2 kueh4	all		100	openteochew	
+補藥	bou2 ieh8	dieziu,tenghai		100	openteochew	
+補藥	bou2 ioh8	suantau,riaupeng,gekion,dioion		100	openteochew	
+裝扮	zuang1 bang3	all		100	openteochew	
+裝飾	zuang1 sek4	all		100	openteochew	
+褪掉	tng3 diau7	all		100	openteochew	
+褪掉衫	tng3 diau7 san1	all		100	openteochew	
+褪色	to3 sek4	all		100	openteochew	
+褲橛	kou3 gueh8	all		100	openteochew	
+褲骹	kou3 ka1	all	C	200	hokkien-writing	褲腿
+要緊	iau3 geng2	gekion		150	openteochew	
+要緊	iau3 ging2	all,-gekion		150	openteochew	
+見笑	giang3 siau3	all,-dieziu		100	openteochew	
+見笑	gieng3 siau3	dieziu		100	openteochew	
+見識	giang3 sek4	all,-dieziu		100	openteochew	
+見識	gieng3 sek4	dieziu		100	openteochew	
+規條	gui1 diau5	all		100	openteochew	
+規矩	gui1 gu2	dioion		150	openteochew	
+規矩	gui1 gv2	all,-dioion		150	openteochew	
+覓着	cue7 dieh8	dieziu,tenghai		150	openteochew	
+覓着	cue7 dioh8	suantau,riaupeng,gekion,dioion		150	openteochew	
+親人	ceng1 nang5	gekion		100	openteochew	
+親人	cing1 nang5	all,-gekion		100	openteochew	
+親像	ceng1 cion6	gekion		150	openteochew	
+親像	cing1 cien6	dieziu,tenghai		150	openteochew	
+親像	cing1 cion6	suantau,riaupeng,dioion		150	openteochew	
+親屬	ceng1 sok8	gekion		100	openteochew	
+親屬	cing1 sok8	all,-gekion		100	openteochew	
+親情	ceng1 zian5	gekion		100	openteochew	
+親情	ceng1 zian6	gekion	C	200	hokkien-writing	親戚
+親情	cing1 zian5	all,-gekion		100	openteochew	
+親情	cing1 zian6	all,-gekion	C	200	hokkien-writing	親戚
+親戚	ceng1 cek4	gekion		150	openteochew	
+親戚	cing1 cek4	all,-gekion		150	openteochew	
+親目睇見	ceng1 mak8 toin2 gin3	gekion		100	openteochew	
+親目睇見	cing1 mak8 toin2 gin3	all,-gekion		100	openteochew	
+親身	ceng1 seng1	gekion		100	openteochew	
+親身	cing1 sing1	all,-gekion		100	openteochew	
+觀顧	guang1 gu3	all		100	openteochew	
+解明	goi2 meng5	all		150	openteochew	
+解渴	goi2 kuah4	all		100	openteochew	
+解說	goi2 sueh4	all		100	openteochew	
+計共	goi3 gang7	all		100	openteochew	
+計策	goi3 ceh4	all		100	openteochew	
+計算	goi3 sng3	all		100	openteochew	
+計謀	goi3 mong5	all		150	openteochew	
+討數	to2 siau3	all		100	openteochew	
+託靠	toh4 gou6	all		100	openteochew	
+記得	gi3 dek4	gekion		100	openteochew	
+記得	gi3 dik4	all,-gekion		100	openteochew	
+記念	gi3 liam6	suantau,riaupeng,gekion,dioion		100	openteochew	
+記念	gi3 liang6	tenghai		100	openteochew	
+記念	gi3 liem6	dieziu		100	openteochew	
+記號	gi3 ho7	all		100	openteochew	
+記錄	gi3 lok8	all		100	openteochew	
+訟師	song6 su1	dioion		100	openteochew	
+訟師	song6 sv1	all,-dioion		100	openteochew	
+訪問	huang2 mng7	all		100	openteochew	
+設立	siak4 lik8	tenghai		150	openteochew	
+設立	siak4 lip8	suantau,riaupeng,gekion,dioion		150	openteochew	
+設立	siek4 lip8	dieziu		150	openteochew	
+設計	siak4 goi3	all,-dieziu		100	openteochew	
+設計	siek4 goi3	dieziu		100	openteochew	
 許個	hu2 gai5	dioion	C	150	community	那個
 許個	hv2 gai5	all,-dioion	C	150	community	那個
+許時	hu2 si5	dioion		100	openteochew	
+許時	hv2 si5	all,-dioion		100	openteochew	
+許陣	hu2 zung5	dioion		200	lpc	
+許陣	hv2 zung5	all,-dioion		200	lpc	
+註解	zu3 goi2	all		100	openteochew	
+詐僞	za3 ngui6	all		100	openteochew	
+詖話	pueh8 ue7	all		150	openteochew	
+試睇	ci3 toin2	all		150	openteochew	
+話句	ue7 gu3	all		100	openteochew	
+詳細	siang5 soi3	all		100	openteochew	
+誆棍	guang1 gung3	all		100	openteochew	
+誆騙	guang1 piang3	all,-dieziu		150	openteochew	
+誆騙	guang1 pieng3	dieziu		150	openteochew	
+認罪	reng7 zue6	gekion		100	openteochew	
+認罪	ring7 zue6	all,-gekion		100	openteochew	
+認錯	reng7 co3	gekion		100	openteochew	
+認錯	ring7 co3	all,-gekion		100	openteochew	
+誘惑	iu2 hok8	all		100	openteochew	
+誚笑	ciau2 cie3	dieziu,tenghai		100	openteochew	
+誚笑	ciau2 cio3	suantau,riaupeng,gekion,dioion		100	openteochew	
+誠實	seng5 sek8	gekion		100	openteochew	
+誠實	seng5 sik8	all,-gekion		100	openteochew	
+誣賴	bhu5 lua7	all		100	openteochew	
+誤事	ghou7 su7	dioion		100	openteochew	
+誤事	ghou7 sv7	all,-dioion		100	openteochew	
+說書	sueh4 zu1	dioion		100	openteochew	
+說書	sueh4 zv1	all,-dioion		100	openteochew	
+說謊	sueh4 huang2	all		100	openteochew	
+誹謗	huin2 bang6	all		150	openteochew	
+調和	tiau5 hua5	all		100	openteochew	
+調換	tiau5 uan7	all		100	openteochew	
+諂媚	tiam2 min6	suantau,riaupeng,gekion,dioion		100	openteochew	
+諂媚	tiang2 min6	tenghai		100	openteochew	
+諂媚	tiem2 min6	dieziu		100	openteochew	
+談論	tam5 lung6	all,-tenghai		100	openteochew	
+談論	tang5 lung6	tenghai		100	openteochew	
+請安	cian2 uan1	all		100	openteochew	
+請酒	cian2 ziu2	all		100	openteochew	
+論到	lung6 gau3	all		100	openteochew	
+論及	lung6 gik8	tenghai		100	openteochew	
+論及	lung6 gip8	all,-tenghai		100	openteochew	
+諸娘	zu1 nio5	dioion		200	lpc	
+諸娘	zu1 nion5	dioion	C	200	hokkien-writing	女人
+諸娘	zv1 nie5	dieziu,tenghai		200	lpc	
+諸娘	zv1 nien5	dieziu,tenghai	C	200	hokkien-writing	女人
+諸娘	zv1 nio5	suantau,riaupeng,gekion		200	lpc	
+諸娘	zv1 nion5	suantau,riaupeng,gekion	C	200	hokkien-writing	女人
+諸母	za1 bhou2	all	B	200	lpc	“woman, female”
+謀反	mong5 huang2	all		100	openteochew	
+謙讓	kiam1 riang6	suantau,riaupeng,gekion,dioion		100	openteochew	
+謙讓	kiang1 riang6	tenghai		100	openteochew	
+謙讓	kiem1 riang6	dieziu		100	openteochew	
+謙遜	kiam1 sung3	suantau,riaupeng,gekion,dioion		100	openteochew	
+謙遜	kiang1 sung3	tenghai		100	openteochew	
+謙遜	kiem1 sung3	dieziu		100	openteochew	
+講究	gang2 giu3	all		100	openteochew	
+講論	gang2 lung6	all		100	openteochew	
+講道	gang2 dau6	all		100	openteochew	
+謠謗	iau5 bang6	all		100	openteochew	
+謹心	gng2 sim1	dioion		100	openteochew	
+謹心	gvng2 sim1	dieziu,suantau,riaupeng,gekion		100	openteochew	
+謹心	gvng2 sing1	tenghai		100	openteochew	
+謹慎	gng2 sing2	dioion		150	openteochew	
+謹慎	gvng2 seng2	gekion		150	openteochew	
+謹慎	gvng2 sing2	dieziu,suantau,tenghai,riaupeng		150	openteochew	
+謹防	gng2 huang5	dioion		100	openteochew	
+謹防	gvng2 huang5	all,-dioion		100	openteochew	
+證實	zeng3 sek8	gekion		100	openteochew	
+證實	zeng3 sik8	all,-gekion		100	openteochew	
+證據	zeng3 gu6	dioion		100	openteochew	
+證據	zeng3 gv6	all,-dioion		100	openteochew	
+譏嘲	gi1 ciau2	all		100	openteochew	
+譏笑	gi1 cie3	dieziu,tenghai		100	openteochew	
+譏笑	gi1 cio3	suantau,riaupeng,gekion,dioion		100	openteochew	
+譏誚	gi1 ciau2	all		100	openteochew	
+譗𧫡	dah8 dih8	all	C	200	hokkien-writing	囉嗦
+警誡	geng2 gai3	all		100	openteochew	
+警醒	geng2 cen2	all		100	openteochew	
+譬喻	pi3 ru6	all		150	openteochew	
+譬如	pi3 ru5	all		150	openteochew	
+議論	ngi2 lung6	all		100	openteochew	
+讀書	tak8 zu1	dioion		100	openteochew	
+讀書	tak8 zv1	all,-dioion		100	openteochew	
+讀書人	tak8 zu1 nang5	dioion		100	openteochew	
+讀書人	tak8 zv1 nang5	all,-dioion		100	openteochew	
+變化	biang3 hue3	all,-dieziu		100	openteochew	
+變化	bieng3 hue3	dieziu		100	openteochew	
+變色	biang3 sek4	all,-dieziu		100	openteochew	
+變色	bieng3 sek4	dieziu		100	openteochew	
+讓位	riang6 ui7	all		100	openteochew	
+讚美	zang3 muin2	all		100	openteochew	
 豆仁	dau7 reng5	gekion			dieghv-ext	
 豆仁	dau7 ring5	all,-gekion			dieghv-ext	
+豈有此理	ki2 u6 cu2 li2	dioion		100	openteochew	
+豈有此理	ki2 u6 cv2 li2	all,-dioion		100	openteochew	
 豉油	si7 iu5	all			dieghv-ext	
+豐盛	hong1 seng6	all		100	openteochew	
+象牙	cien6 ghe5	dieziu,tenghai		100	openteochew	
+象牙	cion6 ghe5	suantau,riaupeng,gekion,dioion		100	openteochew	
+豪光	hau5 gng1	all		100	openteochew	
+豬牢	du1 lo5	dioion		100	openteochew	
+豬牢	dv1 lo5	all,-dioion		100	openteochew	
+豬肝色	du1 guan1 sek4	dioion		100	openteochew	
+豬肝色	dv1 guan1 sek4	all,-dioion		100	openteochew	
+財主	cai5 zu2	all		100	openteochew	
+財副	cai5 hu3	all		100	openteochew	
+財帛	cai5 beh8	all		100	openteochew	
+財氣	cai5 ki3	all		150	openteochew	
+貧窮	peng5 kiong5	gekion		100	openteochew	
+貧窮	ping5 kiong5	all,-gekion		100	openteochew	
+貨單	hue3 duan1	all		100	openteochew	
+貨物	hue3 mueh8	all		100	openteochew	
+貪心	tam1 sim1	all,-tenghai		150	openteochew	
+貪心	tang1 sing1	tenghai		150	openteochew	
+貪錢	tam1 zin5	all,-tenghai		100	openteochew	
+貪錢	tang1 zin5	tenghai		100	openteochew	
+貪食	tam1 ziah8	all,-tenghai		100	openteochew	
+貪食	tang1 ziah8	tenghai		100	openteochew	
+責備	zeh4 bi6	all		150	openteochew	
+責嫌	zeh4 hiam5	suantau,riaupeng,gekion,dioion		150	openteochew	
+責嫌	zeh4 hiang5	tenghai		150	openteochew	
+責嫌	zeh4 hiem5	dieziu		150	openteochew	
+責罪	zeh4 zue7	all	C	200	hokkien-writing	責備
+貴器	gui3 ki3	all		100	openteochew	
+貴姓	gui3 sen3	all		100	openteochew	
+貴庚	gui3 gen1	all		100	openteochew	
+貴重	gui3 dong6	all		150	openteochew	
+買賣	bhoi2 bhoi7	all		100	openteochew	
+買配	bhoi2 pue3	all	C	200	hokkien-writing	買菜
+費用	hui3 eng7	all		100	openteochew	
+貼綴	dah4 due3	all		100	openteochew	
+貼金	dah4 gim1	all,-tenghai		100	openteochew	
+貼金	dah4 ging1	tenghai		100	openteochew	
+賊馬	cak8 bhe2	all		100	openteochew	
+賑濟	zeng2 zi3	gekion		100	openteochew	
+賑濟	zing2 zi3	all,-gekion		100	openteochew	
+賠還	bue5 hoin5	all		100	openteochew	
+賢阿娘	ghau5 a1 nien5	dieziu,tenghai		100	openteochew	
+賢阿娘	ghau5 a1 nion5	suantau,riaupeng,gekion,dioion		100	openteochew	
+贏過	ian5 gue3	all		100	openteochew	
+贖罪	sok8 zue6	all		150	openteochew	
+赤肉	ciah4 nek8	all	C	200	hokkien-writing	瘦肉
+赤骹	ciah4 ka1	all		150	openteochew	
+赦免	sia3 miang2	all,-dieziu		100	openteochew	
+赦免	sia3 mieng2	dieziu		100	openteochew	
+赦罪	sia3 zue6	all		150	openteochew	
+走去坫	zau2 ku3 diam3	dioion		100	openteochew	
+走去坫	zau2 kv3 diam3	suantau,riaupeng,gekion		100	openteochew	
+走去坫	zau2 kv3 diang3	tenghai		100	openteochew	
+走去坫	zau2 kv3 diem3	dieziu		100	openteochew	
+走囝	zau2 gian2	all	J,F	200	lpc	“daughter”
+走餉	zau2 hiang3	all		100	openteochew	
+走鬼	zau2 gui2	all		150	openteochew	
+起來	ki2 lai5	all		100	openteochew	
+起先	ki2 soin1	all		100	openteochew	
+起工	ki2 gang1	all		100	openteochew	
+起帆	ki2 pang5	all		100	openteochew	
+起水	ki2 zui2	all		100	openteochew	
+起火	ki2 hue2	all		100	openteochew	
+起程	ki2 teng5	all		100	openteochew	
+起行	ki2 gian5	all		150	openteochew	
+起貨	ki2 hue3	all		150	openteochew	
+起身	ki2 seng1	gekion		150	openteochew	
+起身	ki2 sing1	all,-gekion		150	openteochew	
+起頭	ki2 tau5	all		100	openteochew	
+超群	tiau3 kung5	all		100	openteochew	
+趣味	cu3 bhi7	all		150	openteochew	
+趴佝	pak4 gu1	all		100	openteochew	
+跋落	buah8 loh8	all		100	openteochew	
+跟班	gng1 bang1	dioion		150	openteochew	
+跟班	gvng1 bang1	all,-dioion		150	openteochew	
+跟隨	gng1 sui5	dioion		150	openteochew	
+跟隨	gvng1 sui5	all,-dioion		150	openteochew	
+路囝	lou7 gian2	all		100	openteochew	
+路徑	lou7 gen3	all		100	openteochew	
+路票	lou7 pie3	dieziu,tenghai		100	openteochew	
+路票	lou7 pio3	suantau,riaupeng,gekion,dioion		100	openteochew	
+路頭	lou7 tau5	all		100	openteochew	
+跳脫	tiau3 tuk4	all	C	200	hokkien-writing	脫俗
+踢球	tak4 giu5	all		100	openteochew	
+踢醒	tak4 cen2	all		100	openteochew	
+躇慢	tu5 mang7	all		100	openteochew	
+躊躇	tiu5 tu5	all		100	openteochew	
+身份漤	seng1 hung7 lam2	gekion		150	openteochew	
+身份漤	sing1 hung7 lam2	dieziu,suantau,riaupeng,dioion		150	openteochew	
+身份漤	sing1 hung7 lang2	tenghai		150	openteochew	
+身分冇	seng1 hung7 pan3	gekion		150	openteochew	
+身分冇	sing1 hung7 pan3	all,-gekion		150	openteochew	
+身屍	seng1 si1	gekion	C	200	hokkien-writing	屍體
+身屍	sing1 si1	all,-gekion	C	200	hokkien-writing	屍體
+身底衫	seng1 doi2 san1	gekion		100	openteochew	
+身底衫	sing1 doi2 san1	all,-gekion		100	openteochew	
+身穿	seng1 ceng7	gekion		100	openteochew	
+身穿	sing1 ceng7	all,-gekion		100	openteochew	
+車租	cia1 zou1	all	C	200	hokkien-writing	車費
+軟弱	nng2 riak8	all		150	openteochew	
+較早	kah4 za2	all		100	openteochew	
+較過頭	kah4 gue3 tau5	all		100	openteochew	
+輔助	hu6 zo6	all		100	openteochew	
+輕健	keng1 gian7	gekion		100	openteochew	
+輕健	king1 gian7	all,-gekion		100	openteochew	
+輕忽	keng1 huk4	gekion		100	openteochew	
+輕忽	king1 huk4	all,-gekion		100	openteochew	
+輕慢	keng1 bhuang6	gekion		100	openteochew	
+輕慢	king1 bhuang6	all,-gekion		100	openteochew	
+輕浮	keng1 pu5	gekion		100	openteochew	
+輕浮	king1 pu5	all,-gekion		100	openteochew	
+輕鬆	keng1 sang1	gekion		100	openteochew	
+輕鬆	king1 sang1	all,-gekion		100	openteochew	
+轉來	dng2 lai5	all		100	openteochew	
+辦事	poin7 su7	dioion		100	openteochew	
+辦事	poin7 sv7	all,-dioion		100	openteochew	
+辦頭	bang7 tau5	all		100	openteochew	
+辭別	si5 biak8	all,-dieziu		100	openteochew	
+辭別	si5 biek8	dieziu		100	openteochew	
+辭官	si5 guan1	all		100	openteochew	
+辭掉	si5 diau7	all		100	openteochew	
+辭掉	si5 diou3	all		100	openteochew	
+辯倒	biang6 do2	all,-dieziu		100	openteochew	
+辯倒	bieng6 do2	dieziu		100	openteochew	
+辯論	biang6 lung6	all,-dieziu		150	openteochew	
+辯論	bieng6 lung6	dieziu		150	openteochew	
+辯贏	biang6 ian5	all,-dieziu		100	openteochew	
+辯贏	bieng6 ian5	dieziu		100	openteochew	
+辯駁	biang6 boh4	all,-dieziu		150	openteochew	
+辯駁	bieng6 boh4	dieziu		150	openteochew	
+農事	long5 su7	dioion		100	openteochew	
+農事	long5 sv7	all,-dioion		100	openteochew	
+農夫	long5 hu1	all		100	openteochew	
+近摩	gng6 bhua5	dioion		100	openteochew	
+近摩	gvng6 bhua5	all,-dioion		100	openteochew	
+近覷	gng6 cu3	dioion	C	200	hokkien-writing	近視
+近覷	gvng6 cv3	all,-dioion	C	200	hokkien-writing	近視
+迫切	bek4 ciak4	all,-dieziu		150	openteochew	
+迫切	bek4 ciek4	dieziu		150	openteochew	
+迷惑	min5 hok8	all		100	openteochew	
+退縮	to3 sok4	all		100	openteochew	
+送行	sang3 gian5	all		100	openteochew	
+逃走	do5 zau2	all		150	openteochew	
+逃避	do5 bi7	all		150	openteochew	
+逆風	ngek8 huang1	all		100	openteochew	
+透大風	tau3 dua7 huang1	all		100	openteochew	
+透徹	tau3 tiak4	all,-dieziu		100	openteochew	
+透徹	tau3 tiek4	dieziu		100	openteochew	
+逐出	dok8 cuk4	all		100	openteochew	
+逗留	dau1 lau5	all		100	openteochew	
+通事	tong1 su7	dioion		100	openteochew	
+通事	tong1 sv7	all,-dioion		100	openteochew	
+通徹	tong1 tiak4	all,-dieziu		100	openteochew	
+通徹	tong1 tiek4	dieziu		100	openteochew	
+通知	tong1 zai1	all		150	openteochew	
+通風	tong1 huang1	all		100	openteochew	
+造化	zau6 hue3	all		150	openteochew	
+造船	zo6 zung5	all		100	openteochew	
+逢迎	hong5 ngeng5	all		100	openteochew	
+連累	liang5 lui7	all,-dieziu		100	openteochew	
+連累	lieng5 lui7	dieziu		100	openteochew	
+進前	zeng3 zoin5	gekion		150	openteochew	
+進前	zing3 zoin5	all,-gekion		150	openteochew	
+進貢	zeng3 gong3	gekion		100	openteochew	
+進貢	zing3 gong3	all,-gekion		100	openteochew	
+逼惻	bek4 cek4	all		200	lpc	蔡俊明 1991《潮州方言詞匯》#2473
+遇着	ngo6 dieh8	dieziu,tenghai		150	openteochew	
+遇着	ngo6 dioh8	suantau,riaupeng,gekion,dioion		150	openteochew	
+遊玩	iu5 nguang2	all		100	openteochew	
+過世	gue3 si3	all		100	openteochew	
+過分	gue3 hung7	all		100	openteochew	
+過國	gue3 gok4	all		100	openteochew	
+過失	gue3 sek4	gekion		150	openteochew	
+過失	gue3 sik4	all,-gekion		150	openteochew	
+過帆	gue3 pang5	all		100	openteochew	
+過年	gue3 nin5	all		100	openteochew	
 過年暝	gue3 ni5 me5	all	C	150	community	除夕夜
+過度	gue3 dou7	all		100	openteochew	
+過意	gue3 i3	all		150	openteochew	
+過番	gue3 huang1	all		100	openteochew	
+過責	gue3 zeh4	all	C	200	hokkien-writing	責備
+遏止	ak4 zi2	all		100	openteochew	
+道士	dau6 su6	dioion		100	openteochew	
+道士	dau6 sv6	all,-dioion		100	openteochew	
+道理	do6 li2	all		100	openteochew	
+達知	dak8 zai1	all		100	openteochew	
+遙遠	iau5 iang2	all,-dieziu		100	openteochew	
+遙遠	iau5 ieng2	dieziu		100	openteochew	
+適意	sek4 i5	all	C	200	hokkien-writing	樂意
+遲慢	ci5 mang7	all		150	openteochew	
+遵法	zung1 huak4	tenghai		100	openteochew	
+遵法	zung1 huap4	all,-tenghai		100	openteochew	
+遷居	ciang1 gu1	dioion		100	openteochew	
+遷居	ciang1 gv1	suantau,tenghai,riaupeng,gekion		100	openteochew	
+遷居	cieng1 gv1	dieziu		100	openteochew	
+遷徙	ciang1 sua2	all,-dieziu		100	openteochew	
+遷徙	cieng1 sua2	dieziu		100	openteochew	
+選擇	suang2 doh8	all		100	openteochew	
+遺業	rui6 ngiak8	tenghai		100	openteochew	
+遺業	rui6 ngiap8	suantau,riaupeng,gekion,dioion		100	openteochew	
+遺業	rui6 ngiep8	dieziu		100	openteochew	
+避摩	bi7 bhua5	all		100	openteochew	
+避走	bi7 zau2	all		100	openteochew	
+邀路	giau1 lou7	all		100	openteochew	
+還了	huang5 liau2	all		150	openteochew	
+還夭	huang5 iau2	all		100	openteochew	
+還有亞無	huang5 u6 a1 bho5	all		100	openteochew	
+邋遢	lak4 tak4	tenghai	C	200	hokkien-writing	邋遢
+邋遢	lap4 tap4	all,-tenghai	C	200	hokkien-writing	邋遢
+邪術	sia5 suk8	all		100	openteochew	
+鄉下人	hien1 e6 nang5	dieziu,tenghai		150	openteochew	
+鄉下人	hion1 e6 nang5	suantau,riaupeng,gekion,dioion		150	openteochew	
+鄉談	hiang1 tam5	all,-tenghai		100	openteochew	
+鄉談	hiang1 tang5	tenghai		100	openteochew	
+鄉里	hien1 li2	dieziu,tenghai		100	openteochew	
+鄉里	hion1 li2	suantau,riaupeng,gekion,dioion		100	openteochew	
+鄙陋	pi2 lou6	all		100	openteochew	
+鄰近	leng5 gvng6	gekion		150	openteochew	
+鄰近	ling5 gng6	dioion		150	openteochew	
+鄰近	ling5 gvng6	dieziu,suantau,tenghai,riaupeng		150	openteochew	
+酵母	gan3 bho2	all		100	openteochew	
+酷㩼	hoh4 zoi7	all		100	openteochew	
+酸味	sng1 bhi7	all		100	openteochew	
+醃雞	iam1 goi1	suantau,riaupeng,gekion,dioion		100	openteochew	
+醃雞	iang1 goi1	tenghai		100	openteochew	
+醃雞	iem1 goi1	dieziu		100	openteochew	
+醒起來	cen2 ki2 lai5	all		100	openteochew	
+醜惡	ciu2 ak4	all		100	openteochew	
+醫生	ui1 seng1	all		100	openteochew	
+醫病	ui1 ben7	all		100	openteochew	
+醫館	ui1 guang2	all		100	openteochew	
+釋放	sek4 bang3	all		150	openteochew	
+野樣	ia2 ien7	dieziu,tenghai		150	openteochew	
+野樣	ia2 ion7	suantau,riaupeng,gekion,dioion		150	openteochew	
+野獸	ia2 siu3	all		100	openteochew	
+金鑾殿	gim1 luang5 doin7	all,-tenghai		100	openteochew	
+金鑾殿	ging1 luang5 doin7	tenghai		100	openteochew	
+釣竿	dien3 go1	dieziu,tenghai		100	openteochew	
+釣竿	dion3 go1	suantau,riaupeng,gekion,dioion		100	openteochew	
+鉎鍋	sen1 ue1	all		100	openteochew	
+鉛子	eng5 zi2	gekion		100	openteochew	
+鉛子	ing5 zi2	all,-gekion		100	openteochew	
 鉸刀	ga1 do1	all			dieghv-ext	
+鉸布	ga1 bou3	all		100	openteochew	
 鉸毛	ga1 mo5	all			dieghv-ext	
+銀單	ngung5 duan1	dioion		150	openteochew	
+銀單	ngvng5 duan1	all,-dioion		150	openteochew	
+銀錠	ngung5 dian6	dioion		100	openteochew	
+銀錠	ngvng5 dian6	all,-dioion		100	openteochew	
+銃子	ceng3 zi2	all		100	openteochew	
+銃藥	ceng3 ieh8	dieziu,tenghai		100	openteochew	
+銃藥	ceng3 ioh8	suantau,riaupeng,gekion,dioion		100	openteochew	
+鋤頭	du5 tau5	dioion		100	openteochew	
+鋤頭	dv5 tau5	all,-dioion		100	openteochew	
+鋪陳	pou1 deng5	gekion	C	200	hokkien-writing	鋪蓋
+鋪陳	pou1 ding5	all,-gekion	C	200	hokkien-writing	鋪蓋
+鋸弦	gu3 hin5	dioion		100	openteochew	
+鋸弦	gv3 hin5	all,-dioion		100	openteochew	
+錙金	zu2 gim1	dioion		100	openteochew	
+錙金	zv2 gim1	dieziu,suantau,riaupeng,gekion		100	openteochew	
+錙金	zv2 ging1	tenghai		100	openteochew	
+錢財	zin5 cai5	all		100	openteochew	
+錢銀	zin5 ngung5	dioion		100	openteochew	
+錢銀	zin5 ngvng5	all,-dioion		100	openteochew	
+錯誤	co3 ghou7	all		100	openteochew	
+鎖頭	so2 tau5	all		100	openteochew	
+鎦金	liu7 gim1	all,-tenghai		100	openteochew	
+鎦金	liu7 ging1	tenghai		100	openteochew	
+鎮中	deng3 dang1	gekion		150	openteochew	
+鎮中	ding3 dang1	all,-gekion		150	openteochew	
+鎮掉地方	deng3 diau7 di7 hng1	gekion		100	openteochew	
+鎮掉地方	ding3 diau7 di7 hng1	all,-gekion		100	openteochew	
+鐵甲	tih4 gah4	all		100	openteochew	
+鐵石心肝	tih4 zieh8 sim1 guan1	dieziu		100	openteochew	
+鐵石心肝	tih4 zieh8 sing1 guan1	tenghai		100	openteochew	
+鐵石心肝	tih4 zioh8 sim1 guan1	suantau,riaupeng,gekion,dioion		100	openteochew	
+鐵碎	tih4 cui3	all		100	openteochew	
+鐵鉗	tih4 gin5	all		100	openteochew	
+鐵鉗	tih4 kin5	all		100	openteochew	
+鑲玉	sien1 ghek8	dieziu,tenghai		100	openteochew	
+鑲玉	sion1 ghek8	suantau,riaupeng,gekion,dioion		100	openteochew	
+鑲金	sien1 gim1	dieziu		100	openteochew	
+鑲金	sien1 ging1	tenghai		100	openteochew	
+鑲金	sion1 gim1	suantau,riaupeng,gekion,dioion		100	openteochew	
+鑷囝	niak4 gian2	tenghai		100	openteochew	
+鑷囝	niap4 gian2	suantau,riaupeng,gekion,dioion		100	openteochew	
+鑷囝	niep4 gian2	dieziu		100	openteochew	
+鑽囝	zng3 gian2	all		150	openteochew	
+鑽空	zng3 kang1	all		100	openteochew	
+鑿囝	cak8 gian2	all		100	openteochew	
+長命	dng5 mian7	all		100	openteochew	
+長大	ziang2 dua7	all		100	openteochew	
+長成	ziang2 seng5	all		100	openteochew	
+長椅	dng5 in2	all		100	openteochew	
+門扇後	mng5 sin3 au6	all	C	200	hokkien-writing	門後
+門生	mng5 seng1	all		100	openteochew	
+門臼	mng5 ku6	all		100	openteochew	
+門閂	mng5 cuan3	all		100	openteochew	
+閂門	cuan3 mng5	all		100	openteochew	
+閃避	siam2 bi7	suantau,riaupeng,gekion,dioion		100	openteochew	
+閃避	siang2 bi7	tenghai		100	openteochew	
+閃避	siem2 bi7	dieziu		100	openteochew	
 開元	kai1 ngang5	dieziu			dieghv-ext	
+開單	kui1 duan1	all		100	openteochew	
+開手	kui1 ciu2	all		100	openteochew	
+開椏	kui1 a1	all		100	openteochew	
+開聲	kui1 sian1	all		100	openteochew	
+開花	kui1 hue1	all		100	openteochew	
+開銃	kui1 ceng3	all		100	openteochew	
+開闊	kui1 kuah4	all		100	openteochew	
+閏月	rung7 ghueh8	all		100	openteochew	
+閒遊	oin5 iu5	all		100	openteochew	
+閘路	zah8 lou7	all		100	openteochew	
 閘車	sak8 cia1	tenghai			dieghv-ext	
 閘車	sap8 cia1	all,-tenghai			dieghv-ext	
+閣羅	goh4 lo5	all		150	openteochew	
+閨房	gui1 bang5	all		100	openteochew	
+闊大	kuah4 dua7	all		100	openteochew	
+闊曠	kuah4 kng3	all		100	openteochew	
+闊活	kuan3 uah8	all		100	openteochew	
+闊穿	kuan3 ceng7	all		100	openteochew	
+闊達	kuah4 dak8	all	C	200	hokkien-writing	(心胸)寬廣
+關係	guang1 hi6	all		100	openteochew	
+關口	guang1 kau2	all		100	openteochew	
+關門	guen1 mng5	all		100	openteochew	
+阻止	zo2 zi2	all		150	openteochew	
+阻隔	zo2 geh4	all		150	openteochew	
+阿㜷	a1 ni1	all	C	200	hokkien-writing	奶媽(面稱)
+阿丈	a1 dien6	dieziu,tenghai		100	openteochew	
+阿丈	a1 dion6	suantau,riaupeng,gekion,dioion		100	openteochew	
 阿伯	a1 beh4	all	C	150	community	伯父
 阿兄	a1 hian1	all	C	150	community	哥哥
 阿公	a1 gong1	all	C	150	community	祖父
 阿叔	a1 zek4	all	C	150	community	叔父
+阿奶	a1 nain2	all		100	openteochew	
+阿妗	a1 gim6	all,-tenghai	C	200	hokkien-writing	舅母
+阿妗	a1 ging6	tenghai	C	200	hokkien-writing	舅母
 阿妹	a1 mue7	all	C	150	community	妹妹
 阿姆	a1 m2	dieziu,riaupeng,gekion,dioion	C	150	community	伯母
 阿姆	a1 ng2	suantau,tenghai	C	150	community	伯母
+阿姈	a1 ne1	all		200	lpc	
 阿姐	a1 ze2	all	C	150	community	姐姐
 阿姑	a1 gou1	all	C	150	community	姑母
 阿姨	a1 i5	all	C	150	community	姨母
+阿娘	a1 nien5	dieziu,tenghai		150	openteochew	
+阿娘	a1 nion5	suantau,riaupeng,gekion,dioion		150	openteochew	
+阿娘囝	a1 nien5 gian2	dieziu,tenghai		100	openteochew	
+阿娘囝	a1 nion5 gian2	suantau,riaupeng,gekion,dioion		100	openteochew	
+阿媽	a1 ma2	all	C	200	hokkien-writing	奶奶
 阿嬤	a1 ma2	all	C	150	community	祖母
+阿嬭	a1 nen1	all		100	openteochew	
+阿嬭	a1 ni1	all	C	200	hokkien-writing	奶媽(面稱)
+阿孥	a1 noun5	all		100	openteochew	
 阿弟	a1 di6	all	C	150	community	弟弟
 阿母	a1 bho2	all	C	150	community	母親
 阿父	a1 be6	all	C	150	community	父親
+阿爹	a1 dia1	all		100	openteochew	
+阿總	a1 zong2	all		100	openteochew	
 阿舅	a1 gu6	all	C	150	community	舅父
+阿舍	a1 sia3	all	C	200	hokkien-writing	富少／官少
+阿𡟓	a1 ai5	all	C	200	hokkien-writing	媽媽
+降服	hang5 hok8	all		100	openteochew	
+降級	gang3 kik4	tenghai		100	openteochew	
+降級	gang3 kip4	all,-tenghai		100	openteochew	
+除減	du5 giam2	dioion		100	openteochew	
+除減	dv5 giam2	suantau,riaupeng,gekion		100	openteochew	
+除減	dv5 giang2	tenghai		100	openteochew	
+除減	dv5 giem2	dieziu		100	openteochew	
+陰間	im1 gang1	all,-tenghai		100	openteochew	
+陰間	ing1 gang1	tenghai		100	openteochew	
+陷害	ham7 hai7	all,-tenghai		150	openteochew	
+陷害	hang7 hai7	tenghai		150	openteochew	
+隔壁	geh4 biah4	all		100	openteochew	
+障生	zien3 sen1	dieziu,tenghai		100	openteochew	
+障生	zion3 sen1	suantau,riaupeng,gekion,dioion		100	openteochew	
+隨便	sui5 biang6	all,-dieziu		150	openteochew	
+隨便	sui5 bieng6	dieziu		150	openteochew	
+隨即	sui5 ziak4	all,-dieziu		150	openteochew	
+隨即	sui5 ziek4	dieziu		150	openteochew	
+隨時	sui5 si5	all		150	openteochew	
+隨隨便便	sui5 sui5 biang6 biang6	all,-dieziu		100	openteochew	
+隨隨便便	sui5 sui5 bieng6 bieng6	dieziu		100	openteochew	
+隱密	ng2 bhak8	dioion		100	openteochew	
+隱密	vng2 bhak8	all,-dioion		100	openteochew	
+隱居	ng2 gu1	dioion		100	openteochew	
+隱居	vng2 gv1	all,-dioion		100	openteochew	
+隱藏	ng2 cang5	dioion		100	openteochew	
+隱藏	vng2 cang5	all,-dioion		100	openteochew	
+雀暝	ziau2 men5	all	C	200	hokkien-writing	夜盲
+集摩	zik8 bhua5	tenghai		100	openteochew	
+集摩	zip8 bhua5	all,-tenghai		100	openteochew	
+集會	zik8 hue6	tenghai		100	openteochew	
+集會	zip8 hue6	all,-tenghai		100	openteochew	
+雖然	sui1 riang5	all,-dieziu		100	openteochew	
+雖然	sui1 rieng5	dieziu		100	openteochew	
+雙關兩意	sang1 guang1 liang2 i3	all		100	openteochew	
+雜物	zak8 mueh8	tenghai		100	openteochew	
+雜物	zap8 mueh8	all,-tenghai		100	openteochew	
+雜疾	zak8 zik8	tenghai	C	200	hokkien-writing	不舒坦
+雜疾	zap8 zip8	all,-tenghai	C	200	hokkien-writing	不舒坦
+雜色	zak8 sek4	tenghai		100	openteochew	
+雜色	zap8 sek4	all,-tenghai		100	openteochew	
 雜鹹	zak8 giang5	tenghai	C	150	community	配粥小菜
 雜鹹	zap8 giam5	suantau,riaupeng,gekion,dioion	C	150	community	配粥小菜
 雜鹹	zap8 giem5	dieziu	C	150	community	配粥小菜
 雞翁	goi1 ang1	all			dieghv-ext	
+離別	li7 biak8	all,-dieziu		100	openteochew	
+離別	li7 biek8	dieziu		100	openteochew	
+離開	li5 kui1	all		100	openteochew	
+離開	li7 kui1	all		150	openteochew	
+難耐	lang5 nain6	all		100	openteochew	
+雨傘	hou6 suan3	all		100	openteochew	
+雨晴	hou6 zen5	all		100	openteochew	
 雨水	hou6 zui2	all			dieghv-ext	
 雨水	u2 zui2	all			dieghv-ext	
 雨遮	hou6 zia1	all			dieghv-ext	
+雲霧	hung5 bhu7	all		100	openteochew	
+零些	lang5 lo2	all		100	openteochew	
+零裸	lang5 lo2	all		100	openteochew	
+霎時	siak4 si5	tenghai		100	openteochew	
+霎時	siap4 si5	suantau,riaupeng,gekion,dioion		100	openteochew	
+霎時	siep4 si5	dieziu		100	openteochew	
+霧水	bhu7 zui2	all		100	openteochew	
+霧霧	bhu7 bhu7	all		100	openteochew	
+露出	lou3 cuk4	all		100	openteochew	
+霶霈	pang5 pai3	all	C	200	hokkien-writing	豐盛
+靈活	leng5 uah8	all		100	openteochew	
+靈精	leng5 zeng1	all		100	openteochew	
+靈魂	leng5 hung5	all		100	openteochew	
+青天	cen1 tin1	all		150	openteochew	
+青盲	cen1 men5	all	C	200	hokkien-writing	瞎
+靜靜	zen6 zen6	all		100	openteochew	
+非常	hui1 sien5	dieziu,tenghai		100	openteochew	
+非常	hui1 sion5	suantau,riaupeng,gekion,dioion		100	openteochew	
+面䩍䩍青	meng7 liau1 liau1 zen1	gekion	C	200	hokkien-writing	臉色蒼白
+面䩍䩍青	ming7 liau1 liau1 zen1	all,-gekion	C	200	hokkien-writing	臉色蒼白
+面布	meng7 bou3	gekion		100	openteochew	
+面布	ming7 bou3	all,-gekion		100	openteochew	
+面桶	meng7 tang2	gekion		100	openteochew	
+面桶	ming7 tang2	all,-gekion		100	openteochew	
+面皮	meng7 pue5	gekion	C	200	hokkien-writing	臉皮
+面皮	ming7 pue5	all,-gekion	C	200	hokkien-writing	臉皮
+面皮厚	meng7 pue5 gau6	gekion		100	openteochew	
+面皮厚	ming7 pue5 gau6	all,-gekion		100	openteochew	
+面盆	meng7 pung5	gekion		100	openteochew	
+面盆	ming7 pung5	all,-gekion		100	openteochew	
+面色	meng7 sek4	gekion		150	openteochew	
+面色	ming7 sek4	all,-gekion		150	openteochew	
+面貌	meng7 maun6	gekion		150	openteochew	
+面貌	ming7 maun6	all,-gekion		150	openteochew	
+革職	geh4 zeh4	all		100	openteochew	
+鞋拖	oi5 tua1	all		100	openteochew	
+音語	im1 ghu2	dioion		100	openteochew	
+音語	im1 ghv2	dieziu,suantau,riaupeng,gekion		100	openteochew	
+音語	ing1 ghv2	tenghai		100	openteochew	
+頂級	deng2 kik4	tenghai		100	openteochew	
+頂級	deng2 kip4	all,-tenghai		100	openteochew	
+順便	sung6 biang6	all,-dieziu		100	openteochew	
+順便	sung6 bieng6	dieziu		100	openteochew	
+順從	sung6 cong5	all		100	openteochew	
+順流	sung6 lau5	all		100	openteochew	
+順風	sung6 huang1	all		100	openteochew	
+須囝	su1 gian2	all		200	lpc	
+預備	u6 bi6	dioion		150	openteochew	
+預備	v6 bi6	all,-dioion		150	openteochew	
+預言	u6 ngang5	dioion		100	openteochew	
+預言	v6 ngang5	all,-dioion		100	openteochew	
+預防	u6 huang5	dioion		100	openteochew	
+預防	v6 huang5	all,-dioion		100	openteochew	
+領事府	nian2 su7 hu2	dioion		100	openteochew	
+領事府	nian2 sv7 hu2	all,-dioion		100	openteochew	
+領情	nian2 ceng5	all		100	openteochew	
+頭人	tau5 nang5	all		100	openteochew	
+頭家	tau5 ge1	all	C	200	hokkien-writing	老闆
+頭尾	tau5 bhue2	all		100	openteochew	
+頭殼	tau5 kak4	all		100	openteochew	
+頭殼眩	tau5 kak4 heng5	gekion		100	openteochew	
+頭殼眩	tau5 kak4 hing5	all,-gekion		100	openteochew	
+頭殼髓	tau5 kak4 cue2	all		100	openteochew	
 頭毛	tau5 mo5	all			dieghv-ext	
+頭目	tau5 mak8	all		100	openteochew	
+頭路	tau5 lou7	all		100	openteochew	
+頰溝	gih4 gau1	all		100	openteochew	
+頷幋	am6 puang5	all,-tenghai	C	200	hokkien-writing	圍巾
+頷幋	ang6 puang5	tenghai	C	200	hokkien-writing	圍巾
+頷幔	am6 muan1	all,-tenghai	C	200	hokkien-writing	圍巾
+頷幔	ang6 muan1	tenghai	C	200	hokkien-writing	圍巾
+頷領	am6 nian2	all,-tenghai		100	openteochew	
+頷領	ang6 nian2	tenghai		100	openteochew	
+題錢	doi5 zin5	all		100	openteochew	
+額囟	hiah8 seng3	gekion	C	200	hokkien-writing	囟門
+額囟	hiah8 sing3	all,-gekion	C	200	hokkien-writing	囟門
+額門神	hiah8 mng5 seng5	gekion		100	openteochew	
+額門神	hiah8 mng5 sing5	all,-gekion		100	openteochew	
+額頭	hiah8 tau5	all	C	200	hokkien-writing	前額
+顛倒	deng1 do3	gekion		100	openteochew	
+顛倒	ding1 do3	all,-gekion		100	openteochew	
+顛倒頭	deng1 do3 tau5	gekion		100	openteochew	
+顛倒頭	ding1 do3 tau5	all,-gekion		100	openteochew	
+顯名	hiang2 mian5	all,-dieziu		100	openteochew	
+顯名	hieng2 mian5	dieziu		100	openteochew	
+顯微鏡	hiang2 muin5 gian3	all,-dieziu		100	openteochew	
+顯微鏡	hieng2 muin5 gian3	dieziu		100	openteochew	
+顯明	hiang2 meng5	all,-dieziu		150	openteochew	
+顯明	hieng2 meng5	dieziu		150	openteochew	
+顯現	hiang2 heng7	gekion		100	openteochew	
+顯現	hiang2 hing7	suantau,tenghai,riaupeng,dioion		100	openteochew	
+顯現	hieng2 hing7	dieziu		100	openteochew	
+風俗	hong1 sok8	all		100	openteochew	
+風大	huang1 dua7	all		100	openteochew	
 風爐	huang1 lou5	all			dieghv-ext	
 風禽	huang1 kim5	all			dieghv-ext	
+風聞	hong1 bhung6	all		100	openteochew	
+風聲	hong1 sian1	all		100	openteochew	
+風險	hong1 hiam2	suantau,riaupeng,gekion,dioion		100	openteochew	
+風險	hong1 hiang2	tenghai		100	openteochew	
+風險	hong1 hiem2	dieziu		100	openteochew	
+風險	huang1 hiam2	suantau,riaupeng,gekion,dioion		100	openteochew	
+風險	huang1 hiang2	tenghai		100	openteochew	
+風險	huang1 hiem2	dieziu		100	openteochew	
 風颱	huang1 tai1	all			dieghv-ext	
+食到勿	ziah8 gau3 main3	all		100	openteochew	
+食日晝	ziah8 rek8 dau3	gekion		100	openteochew	
+食日晝	ziah8 rik8 dau3	all,-gekion		100	openteochew	
 食晝	ziah8 diu6	all	C	150	community	吃午飯
 食暗	ziah8 am3	all,-tenghai	C	150	community	吃晚飯
 食暗	ziah8 ang3	tenghai	C	150	community	吃晚飯
+食槅	ziah8 geh4	all	C	200	hokkien-writing	飯盒
+食櫥	ziah8 du5	all		100	openteochew	
+食毋落	ziah8 m7 loh8	all		100	openteochew	
+食積	ziah8 zek4	all	C	200	hokkien-writing	積食
+食臊	ziah8 co1	all	C	200	hokkien-writing	吃葷
 食茶	ziah8 de5	all	C	200	community	喝茶
+食薰	ziah8 hung1	all	C	200	hokkien-writing	抽菸
+食藥	ziah8 ieh8	dieziu,tenghai		100	openteochew	
+食藥	ziah8 ioh8	suantau,riaupeng,gekion,dioion		100	openteochew	
+食言	ziah8 ngang5	all		100	openteochew	
+食酒醉	ziah8 ziu2 zui3	all		100	openteochew	
 食飯	ziah8 bung7	all	C	200	community	吃飯
+食飽了	ziah8 ba2 liau2	all		100	openteochew	
+食齋	ziah8 ze1	all		100	openteochew	
+飯床	bng7 cng5	all	C	200	hokkien-writing	飯桌
+養囝	iang2 gian2	all		100	openteochew	
+養育	iang2 iok8	all		100	openteochew	
+餓死	gho7 si2	all		100	openteochew	
+饑荒	gi1 hng1	all		100	openteochew	
+饒器	riau5 ki3	all		100	openteochew	
 饒平	riau5 peng5	suantau,riaupeng,gekion,dioion	C	200	community	
 饒平	riou5 peng5	dieziu,tenghai	C	200	community	
 香口膠	hiang1 kau2 ga1	all			dieghv-ext	
+香料	hien1 liau7	dieziu,tenghai		100	openteochew	
+香料	hion1 liau7	suantau,riaupeng,gekion,dioion		100	openteochew	
+香爐	hien1 lou5	dieziu,tenghai		100	openteochew	
+香爐	hion1 lou5	suantau,riaupeng,gekion,dioion		100	openteochew	
+香菇	hien1 gou1	dieziu,tenghai		100	openteochew	
+香菇	hion1 gou1	suantau,riaupeng,gekion,dioion		100	openteochew	
+馬兵	bhe2 bian1	all		100	openteochew	
+馬索	bhe2 soh4	all		100	openteochew	
+馬車	bhe2 cia1	all		100	openteochew	
+駁倒	boh4 do2	all		100	openteochew	
+駁問	boh4 mng7	all		100	openteochew	
+駁氣	boh4 kui3	all		100	openteochew	
+駭異	hai6 i6	all		100	openteochew	
+駱駝	loh8 toh8	all		100	openteochew	
+騎馬	kia5 bhe2	all		150	openteochew	
+騙人驚	piang3 nang5 gian1	all,-dieziu		150	openteochew	
+騙人驚	pieng3 nang5 gian1	dieziu		150	openteochew	
+驕傲	giau1 ngau6	all		150	openteochew	
+驚嚇	gian1 heh4	all		100	openteochew	
+驚懼	gian1 gu6	all		100	openteochew	
+驚死人	gian1 si2 nang5	all		100	openteochew	
+驚畏	gian1 ui3	all		100	openteochew	
 驚蟄	geng1 dek8	all			dieghv-ext	
+骨殖	guk4 sek8	gekion	C	200	hokkien-writing	屍骨
+骨殖	guk4 sik8	all,-gekion	C	200	hokkien-writing	屍骨
+骹底	ka1 doi2	all		100	openteochew	
+骹手會	ka1 ciu2 oi6	all		100	openteochew	
+骹桶	ka1 tang2	all		100	openteochew	
+骹痠	ka1 sng1	all		100	openteochew	
+骹腸肚	ka1 dng5 dou2	all	C	200	hokkien-writing	小腿肚
+骹腿	ka1 tui2	all		100	openteochew	
+骹臁	ka1 niam5	suantau,riaupeng,gekion,dioion	C	200	hokkien-writing	前脛骨
+骹臁	ka1 niang5	tenghai	C	200	hokkien-writing	前脛骨
+骹臁	ka1 niem5	dieziu	C	200	hokkien-writing	前脛骨
+骹蹯	ka1 buan5	all	C	200	hokkien-writing	足面
+骹𢅎	ka1 giau2	all	C	200	hokkien-writing	綁腿
+體式	toi2 sek4	all		100	openteochew	
+體貼	toi2 tiak4	tenghai		100	openteochew	
+體貼	toi2 tiap4	suantau,riaupeng,gekion,dioion		100	openteochew	
+體貼	toi2 tiep4	dieziu		100	openteochew	
+體面	ti2 meng7	gekion		100	openteochew	
+體面	ti2 ming7	all,-gekion		100	openteochew	
+高價	gau1 ge3	all		100	openteochew	
+高升	gau1 seng1	all		100	openteochew	
 髧眉	dam3 bhai7	all,-tenghai			dieghv-ext	
 髧眉	dang3 bhai7	tenghai			dieghv-ext	
+鬥墟	dau3 hu1	dioion		100	openteochew	
+鬥墟	dau3 hv1	all,-dioion		100	openteochew	
 鬧熱	lau7 riak8	all,-dieziu			dieghv-ext	
 鬧熱	lau7 riek8	dieziu			dieghv-ext	
+魔鬼	mon5 gui2	all		100	openteochew	
 魚丸	hu5 in5	dioion	C	150	community	
 魚丸	hv5 in5	all,-dioion	C	150	community	
+魚卵	hu5 nng6	dioion		100	openteochew	
+魚卵	hv5 nng6	all,-dioion		100	openteochew	
+魚春	hu5 cung1	dioion		100	openteochew	
+魚春	hv5 cung1	all,-dioion		100	openteochew	
+魚翼	hu5 sik8	dioion		100	openteochew	
+魚翼	hv5 sek8	gekion		100	openteochew	
+魚翼	hv5 sik8	dieziu,suantau,tenghai,riaupeng		100	openteochew	
+魚脯	hu5 bou2	dioion		100	openteochew	
+魚脯	hv5 bou2	all,-dioion		100	openteochew	
+魯鈍	lu2 dung6	all		100	openteochew	
+鯊魚	sua1 hu5	dioion		100	openteochew	
+鯊魚	sua1 hv5	all,-dioion		100	openteochew	
+鳥銃	ziau2 ceng3	all		100	openteochew	
 鴨母𥺴	ah4 bho2 liem3	dieziu			dieghv-ext	
 鴨母𥺴	ah4 bho2 nim3	suantau			dieghv-ext	
+鹹澀	giam5 siap4	suantau,riaupeng,gekion,dioion		100	openteochew	
+鹹澀	giang5 siak4	tenghai		100	openteochew	
+鹹澀	giem5 siep4	dieziu		100	openteochew	
+鹿母	dek8 bho2	all		100	openteochew	
+鹿牯	dek8 gou2	all		100	openteochew	
+鹿茸	dek8 rong5	all		100	openteochew	
+麵包	min7 bau1	all		100	openteochew	
+麻布	muan5 bou3	all		100	openteochew	
 麻秧	mua5 ng2	all			dieghv-ext	
+黃昏	han2 hung1	all		100	openteochew	
+黃銅	ng5 dang5	all		100	openteochew	
+黃𦅇瘦㾪	ng5 sng1 sou2 sang2	all	C	200	hokkien-writing	面黃肌瘦
+黜職	tuk4 zeh4	all		150	openteochew	
+點卯	diam2 bhau2	suantau,riaupeng,gekion,dioion	C	200	hokkien-writing	點名
+點卯	diang2 bhau2	tenghai	C	200	hokkien-writing	點名
+點卯	diem2 bhau2	dieziu	C	200	hokkien-writing	點名
+點囝	diam2 gian2	suantau,riaupeng,gekion,dioion		150	openteochew	
+點囝	diang2 gian2	tenghai		150	openteochew	
+點囝	diem2 gian2	dieziu		150	openteochew	
+點心	diam2 sim1	suantau,riaupeng,gekion,dioion		100	openteochew	
+點心	diang2 sing1	tenghai		100	openteochew	
+點心	diem2 sim1	dieziu		100	openteochew	
+點掉	diam2 diau7	suantau,riaupeng,gekion,dioion		100	openteochew	
+點掉	diang2 diau7	tenghai		100	openteochew	
+點掉	diem2 diau7	dieziu		100	openteochew	
+點翰林	diam2 hang5 lim5	suantau,riaupeng,gekion,dioion		100	openteochew	
+點翰林	diang2 hang5 ling5	tenghai		100	openteochew	
+點翰林	diem2 hang5 lim5	dieziu		100	openteochew	
+鼓舞	gou2 bhu2	all		100	openteochew	
+鼻薰	pin7 hung1	all		100	openteochew	
+齊備	zoi5 bi6	all		100	openteochew	
+齊整	zoi5 zian2	all		150	openteochew	
 齒漱	ki2 ciu3	all			dieghv-ext	
+齒齦	ki2 ngung5	dioion		100	openteochew	
+齒齦	ki2 ngvng5	all,-dioion		100	openteochew	
+龍蝦	leng5 he5	all		100	openteochew	
+𠀾孬	bhoi6 mo2	all	C	200	hokkien-writing	不錯
+𤆬人惜	cua7 nang5 sieh4	dieziu,tenghai		100	openteochew	
+𤆬人惜	cua7 nang5 sioh4	suantau,riaupeng,gekion,dioion		100	openteochew	
+𤆬人惱	cua7 nang5 lou2	all		100	openteochew	
+𤆬人畏	cua7 nang5 ui3	all		100	openteochew	
+𤆬路	cua7 lou7	all		100	openteochew	
+𤞚狗	siau2 gau2	all	C	200	hokkien-writing	狂犬
+𤷗裂	bek4 lih8	gekion	C	200	hokkien-writing	龜裂
+𤷗裂	bik4 lih8	all,-gekion	C	200	hokkien-writing	龜裂
 𨑨迌	tek4 to5	gekion	C,B	200	community	玩耍
 𨑨迌	tik4 to5	all,-gekion	C,B	200	community	玩耍
 𨻧隍	liu5 ng5	all			dieghv-ext	
+𩩍籬	pian1 li5	all	C	200	hokkien-writing	脇骨
+𫢗時	diang1 si5	all		200	lpc	
