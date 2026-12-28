@@ -50,18 +50,23 @@ Maintainers will verify the Peng'im spelling/tone and add it to `data/*.tsv`.
    - Valid `layer` codes (`L, C, B, S, J, H, F, T`) and `weight` format
    - Phrase syllable count matching character count (unless tagged with `F` for contraction)
 
-4. **Run the test suite:**
+4. **Refresh lexicon metrics (when editing `data/*.tsv` or `config/*.json`):**
+   ```bash
+   python3 scripts/stats.py --update
+   ```
+
+5. **Run the test suite:**
    ```bash
    python3 -m unittest discover -s scripts/tests -v
    ```
 
-5. **Build and test locally in Rime (recommended for schema/lexicon changes):**
+6. **Build and test locally in Rime (recommended for schema/lexicon changes):**
    ```bash
    python3 scripts/build.py
    ```
    Copy the generated `dist/rime/*.yaml` files into your Rime user folder, click **Redeploy**, and test typing your new entries.
 
-6. **Commit and open a Pull Request:**
+7. **Commit and open a Pull Request:**
    - Keep commits focused (e.g., separate lexicon additions from script/schema changes).
    - Fill out the PR checklist and mention your reference sources.
 

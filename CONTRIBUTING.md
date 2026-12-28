@@ -50,7 +50,7 @@
    - 合法的 `layer` 代碼（`L, C, B, S, J, H, F, T`）與 `weight` 格式
    - 詞彙音節數與字數相符（合音詞需標記 `F`）
 
-4. **更新詞庫統計數據（可選，若大量增補詞彙建議執行）：**
+4. **更新詞庫統計數據（若修改了 `data/*.tsv` 或 `config/*.json`）：**
    ```bash
    python3 scripts/stats.py --update
    ```
