@@ -1,12 +1,13 @@
-## Summary
+## 修改摘要（Summary）
 
-- What changed? (e.g., added missing colloquial readings, new Teochew phrases, schema fix)
-- Related issue(s): #
+- 改動內容（例如：補充白讀字音、新增潮語詞彙、修正拼寫規則）：
+- 關聯 Issue：#
 
-## Contributor Checklist
+## 貢獻者檢查清單（Contributor Checklist）
 
-- [ ] Edited only canonical source files (`data/*.tsv`, `config/*.json`, `scripts/`, `docs/`) — not generated `dist/` files
-- [ ] Ran `python3 scripts/validate.py --fix` and verified zero errors
-- [ ] Ran `python3 -m unittest discover -s scripts/tests -v`
-- [ ] Verified Traditional Chinese headwords and `source` / `note` metadata for new entries
-- [ ] Confirmed any third-party reference data is compatible with **GPL-3.0**
+- [ ] 僅修改規範來源檔（`data/*.tsv`、`config/*.json`、`scripts/`、`docs/`），未提交 `dist/` 生成檔
+- [ ] 已執行 `python3 scripts/validate.py --fix` 且無任何錯誤
+- [ ] 已執行 `python3 -m unittest discover -s scripts/tests -v` 並全數通過
+- [ ] 新增字詞已使用繁體字頭並填寫 `source`／`note` 出處
+- [ ] 確認引用的外部資料符合 **GPL-3.0** 授權相容要求
+- [ ] （可選）若大量增補字詞，已執行 `python3 scripts/stats.py --update` 更新統計指標

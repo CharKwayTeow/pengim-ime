@@ -1,70 +1,71 @@
-name: Missing character, reading, or Teochew phrase
-description: Report a missing character, colloquial/literary reading, or Teochew phrase
-title: "[Lexicon] "
+name: 補充漏字、讀音或潮語詞彙 (Missing character, reading, or phrase)
+description: 回報漏收的單字、白讀／文讀音或日常潮汕話詞彙
+title: "[詞庫] "
 labels: ["lexicon"]
 body:
   - type: markdown
     attributes:
       value: |
-        Thank you for helping improve **pengim-ime**! You don't need to know Git or TSV to suggest new characters or Teochew phrases—just fill out what you know below.
+        感謝您協助完善 **潮拼輸入法（pengim-ime）**！無需熟悉 Git 或 TSV，只需填寫您知道的資訊即可。
+        *(You don't need Git or TSV to suggest entries—just fill in what you know below.)*
 
   - type: dropdown
     id: entry_type
     attributes:
-      label: Entry type
+      label: 類型（Entry type）
       options:
-        - Single character / missing reading (單字或漏收讀音)
-        - Multi-character Teochew phrase (潮語詞彙)
-        - Correction to existing entry (更正現有讀音或字形)
+        - 單字或漏收讀音 (Single character / missing reading)
+        - 潮語多字詞彙 (Multi-character Teochew phrase)
+        - 更正現有讀音或字形 (Correction to existing entry)
     validations:
       required: true
 
   - type: input
     id: text
     attributes:
-      label: Character or phrase (Traditional Chinese preferred / 推薦繁體字)
-      placeholder: "e.g. 囥, 貼, 食飯, 𨑨迌"
+      label: 字詞（推薦繁體字 / Traditional Chinese preferred）
+      placeholder: "例如：囥、貼、食飯、𨑨迌"
     validations:
       required: true
 
   - type: input
     id: pengim
     attributes:
-      label: Teochew pronunciation (Peng'im with tone 1-8 if known / 潮拼與聲調)
-      placeholder: "e.g. keng3, dah4, ziah8 bung7"
+      label: 潮拼讀音（如知道請附聲調 1–8 / Peng'im with tone if known）
+      placeholder: "例如：kng3、dah4、ziah8 bung7"
     validations:
       required: true
 
   - type: checkboxes
     id: accents
     attributes:
-      label: Which accent(s) does this apply to? (適用口音)
+      label: 適用口音（Accents）
       options:
-        - label: All 6 accents (全部六種口音)
-        - label: Chaozhou / 潮州 (dieziu)
-        - label: Shantou / 汕頭 (suantau)
-        - label: Chenghai / 澄海 (tenghai)
-        - label: Raoping / 饒平 (riaupeng)
-        - label: Jieyang / 揭陽 (gekion)
-        - label: Chaoyang / 潮陽 (dioion)
+        - label: 全部六種口音 (All 6 accents)
+        - label: 潮州 (dieziu)
+        - label: 汕頭 (suantau)
+        - label: 澄海 (tenghai)
+        - label: 饒平 (riaupeng)
+        - label: 揭陽 (gekion)
+        - label: 潮陽 (dioion)
 
   - type: dropdown
     id: layer
     attributes:
-      label: Reading / character layer (文白讀或用字類型，可選)
+      label: 文白讀或用字類型（可選 / Layer）
       options:
-        - Unspecified / Not sure
-        - C — 白讀 (Colloquial reading)
-        - L — 文讀 (Literary reading)
-        - B — 本字 (Etymological character)
-        - S — 俗字 (Common vernacular form)
-        - J — 借字 (Phonetic loan / borrowed character)
+        - 不確定／留空 (Unspecified)
+        - C — 白讀 (Colloquial)
+        - L — 文讀 (Literary)
+        - B — 本字 (Etymological)
+        - S — 俗字 (Vernacular form)
+        - J — 借字 (Phonetic loan)
         - H — 訓讀 (Semantic reading)
-        - F — 合音 (Fused contraction)
+        - F — 合音 (Contraction)
         - T — 臺語 (Taiwanese / Hokkien convention)
 
   - type: textarea
     id: context
     attributes:
-      label: Meaning, example usage, or dictionary reference (釋義、例句或出處)
-      placeholder: "e.g. Meaning: to hide / put away. Example: 囥起來. Reference: 《新潮汕字典》 / native speaker."
+      label: 釋義、例句或辭書出處（Meaning, example, or reference）
+      placeholder: "例如：釋義：藏、收起；例詞：囥起來；出處：《新潮汕字典》或母語習慣。"

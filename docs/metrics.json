@@ -1,0 +1,98 @@
+{
+  "totals": {
+    "unique_chars": 7496,
+    "canonical_char_rows": 11527,
+    "unique_phrases": 162,
+    "canonical_phrase_rows": 245,
+    "chars_in_all_accents": 7492,
+    "phrases_in_all_accents": 157,
+    "accents": 6,
+    "frontends": 4,
+    "rime_schemas": 24
+  },
+  "per_accent": [
+    {
+      "id": "dieziu",
+      "zh_name": "潮州",
+      "en_name": "Chaozhou",
+      "unique_chars": 7495,
+      "char_readings": 8608,
+      "unique_phrases": 162,
+      "phrase_readings": 166
+    },
+    {
+      "id": "suantau",
+      "zh_name": "汕頭",
+      "en_name": "Shantou",
+      "unique_chars": 7495,
+      "char_readings": 8640,
+      "unique_phrases": 161,
+      "phrase_readings": 165
+    },
+    {
+      "id": "tenghai",
+      "zh_name": "澄海",
+      "en_name": "Chenghai",
+      "unique_chars": 7492,
+      "char_readings": 8583,
+      "unique_phrases": 157,
+      "phrase_readings": 161
+    },
+    {
+      "id": "riaupeng",
+      "zh_name": "饒平",
+      "en_name": "Raoping",
+      "unique_chars": 7492,
+      "char_readings": 8591,
+      "unique_phrases": 157,
+      "phrase_readings": 161
+    },
+    {
+      "id": "gekion",
+      "zh_name": "揭陽",
+      "en_name": "Jieyang",
+      "unique_chars": 7493,
+      "char_readings": 8592,
+      "unique_phrases": 157,
+      "phrase_readings": 161
+    },
+    {
+      "id": "dioion",
+      "zh_name": "潮陽",
+      "en_name": "Chaoyang",
+      "unique_chars": 7493,
+      "char_readings": 8589,
+      "unique_phrases": 157,
+      "phrase_readings": 161
+    }
+  ],
+  "by_source": {
+    "characters": {
+      "community": 28,
+      "dieghv": 11311,
+      "dieghv-ext": 188
+    },
+    "phrases": {
+      "community": 109,
+      "dieghv-ext": 136
+    }
+  },
+  "by_layer": {
+    "characters": {
+      "(unmarked)": 11492,
+      "C": 31,
+      "B": 9,
+      "S": 1,
+      "H": 2,
+      "J": 1,
+      "L": 2
+    },
+    "phrases": {
+      "C": 109,
+      "(unmarked)": 136,
+      "T": 2,
+      "J": 1,
+      "B": 2
+    }
+  }
+}
