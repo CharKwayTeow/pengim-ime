@@ -37,7 +37,7 @@ Header: `phrase	pengim	accents	layer	weight	source	note`
 | Column | Required | Format & Semantics | Examples |
 | :--- | :---: | :--- | :--- |
 | `char` / `phrase` | Yes | `characters.tsv`: exactly 1 Unicode character (including CJK Extension B–G like `𨑨`). `phrases.tsv`: 2 or more characters. No whitespace. | `潮`, `囥`, `食飯`, `𨑨迌` |
-| `pengim` | Yes | Canonical **潮語拼音 (`dieghv` root)** spelling with tone digit `1–8` on every syllable. Space-separated for phrases (`len(syllables) == len(phrase)`, unless tagged with layer `F` for contraction). | `die5`, `keng3`, `ziah8 bung7` |
+| `pengim` | Yes | Canonical **潮語拼音 (`dieghv` root)** spelling with tone digit `1–8` on every syllable. Space-separated for phrases (`len(syllables) == len(phrase)`, unless tagged with layer `F` for contraction). | `die5`, `kng3`, `ziah8 bung7` |
 | `accents` | Yes | Which regional accent(s) use this reading. Supports `all`, comma-separated accent IDs, or `all,-<accent>` exclusion syntax. No spaces. | `all`, `dieziu,tenghai`, `all,-dioion` |
 | `layer` | No | Optional comma-separated linguistic/etymological tag(s) from the table below (canonical order `L,C,B,S,J,H,F,T`). Rendered in Rime candidate comments when present. Leave empty if unverified. | `C`, `L`, `C,B`, `C,J` |
 | `weight` | No | Optional Rime frequency weight: non-negative integer (`200`) or percentage (`50%`). **Leave empty for ordinary characters** (see §6). | *(empty)*, `200`, `50%` |
@@ -50,18 +50,18 @@ Header: `phrase	pengim	accents	layer	weight	source	note`
 
 The 6 canonical accents (defined in `config/accents.json`) are always ordered as:
 
-| Accent ID | Chinese | English |
+| Accent ID | Chinese | Traditional Teochew Name |
 | :--- | :--- | :--- |
-| `dieziu` | 潮州 | Chaozhou |
-| `suantau` | 汕頭 | Shantou |
-| `tenghai` | 澄海 | Chenghai |
-| `riaupeng` | 饒平 | Raoping |
-| `gekion` | 揭陽 | Jieyang |
-| `dioion` | 潮陽 | Chaoyang |
+| `dieziu` | 潮州 | Teochew |
+| `suantau` | 汕頭 | Swatow |
+| `tenghai` | 澄海 | Tenghai |
+| `riaupeng` | 饒平 | Jaopeng |
+| `gekion` | 揭陽 | Kityang |
+| `dioion` | 潮陽 | Teoyeo |
 
 **Canonical compact notation** (auto-normalized by `scripts/validate.py --fix`):
 - **All 6 accents:** `all`
-- **5 of 6 accents:** `all,-<missing>` (e.g., `all,-dioion` for `語 ghv2` because only Chaoyang uses `ghu2`)
+- **5 of 6 accents:** `all,-<missing>` (e.g., `all,-dioion` for `語 ghv2` because only Teoyeo uses `ghu2`)
 - **1 to 4 accents:** comma-separated list in canonical order (e.g., `dieziu,tenghai` for `潮 die5`; `suantau,riaupeng,gekion,dioion` for `潮 dio5`)
 
 > **Uniqueness rule:** Within a TSV file, the same `(text, pengim, accent)` triple cannot appear twice—even across two rows with overlapping accent expressions (e.g., one row with `all` and another row with `dieziu` for the same `(char, pengim)`).
@@ -76,12 +76,12 @@ Layer codes clarify **reading strata** (文白異讀) and **character orthograph
 | :---: | :---: | :--- | :--- |
 | `L` | 文讀 | Literary / reading pronunciation (讀書音) | `分 hung1`, `貼 tiep4`, `飯 hueng6` |
 | `C` | 白讀 | Colloquial / vernacular pronunciation (白話音) | `分 bung1`, `貼 dah4`, `飯 bung7` |
-| `B` | 本字 | Etymological / original historical character | `囥 keng3`, `𨑨迌 tik4 to5` |
+| `B` | 本字 | Etymological / original historical character | `囥 kng3`, `𨑨迌 tik4 to5`, `㩼 zoi7` |
 | `S` | 俗字 | Common vernacular / popular written character | `傢俬 ge1 si1` |
 | `J` | 借字 | Phonetic-loan / borrowed character (同音假借) | `膠己人 ga1 gi7 nang5` |
-| `H` | 訓讀 | Semantic reading (借義不借音) | *(character borrowed for meaning with native reading)* |
+| `H` | 訓讀 | Semantic reading (借義不借音) | `多 zoi7`, `那 hia2` |
 | `F` | 合音 | Fused syllable / contraction (allows fewer syllables than characters in `phrases.tsv`) | `勿愛 mai3` |
-| `T` | 臺語 | Taiwanese / Hokkien-derived written convention | `查埔 da1 bou1` |
+| `T` | 臺語 | Taiwanese / Hokkien-derived written convention | `查埔 da1 bou1`, `查某 da1 bhou2` |
 
 - Leave `layer` **empty** if you are unsure—do not guess! (Baseline entries imported from `kahaani/dieghv` are left empty until verified.)
 - Combine multiple tags with commas in canonical order (`L,C,B,S,J,H,F,T`), e.g., `C,B` → renders as `【白本】`.
@@ -137,7 +137,7 @@ Compiled `*.dict.yaml` files set `use_preset_vocabulary: true`, which imports Ri
 char	pengim	accents	layer	weight	source	note
 分	bung1	all	C		community	白讀（分物）
 分	hung1	all	L		dieghv	
-囥	keng3	all	C,B		community	收起、藏
+囥	kng3	all	C,B		community	藏、收起
 潮	die5	dieziu,tenghai			dieghv	
 潮	dio5	suantau,riaupeng,gekion,dioion			dieghv	
 語	ghu2	dioion			dieghv	
@@ -151,5 +151,6 @@ phrase	pengim	accents	layer	weight	source	note
 食飯	ziah8 bung7	all	C	200	community	吃飯
 潮州	die5 ziu1	dieziu,tenghai	C	200	community	
 潮州	dio5 ziu1	suantau,riaupeng,gekion,dioion	C	200	community	
-𨑨迌	tik4 to5	all	C,B	200	community	玩耍
+𨑨迌	tik4 to5	all,-gekion	C,B	200	community	玩耍
+𨑨迌	tek4 to5	gekion	C,B	200	community	玩耍
 ```

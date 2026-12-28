@@ -3,7 +3,7 @@
     {
       "id": "dieziu",
       "zh_name": "潮州",
-      "en_name": "Chaozhou",
+      "en_name": "Teochew",
       "coda_mergers": [
         ["am", "ang"],
         ["ap", "ak"],
@@ -16,7 +16,7 @@
     {
       "id": "suantau",
       "zh_name": "汕頭",
-      "en_name": "Shantou",
+      "en_name": "Swatow",
       "coda_mergers": [
         ["am", "ang"],
         ["ap", "ak"],
@@ -27,25 +27,25 @@
     {
       "id": "tenghai",
       "zh_name": "澄海",
-      "en_name": "Chenghai",
+      "en_name": "Tenghai",
       "coda_mergers": []
     },
     {
       "id": "riaupeng",
       "zh_name": "饒平",
-      "en_name": "Raoping",
+      "en_name": "Jaopeng",
       "coda_mergers": []
     },
     {
       "id": "gekion",
       "zh_name": "揭陽",
-      "en_name": "Jieyang",
+      "en_name": "Kityang",
       "coda_mergers": []
     },
     {
       "id": "dioion",
       "zh_name": "潮陽",
-      "en_name": "Chaoyang",
+      "en_name": "Teoyeo",
       "coda_mergers": []
     }
   ]

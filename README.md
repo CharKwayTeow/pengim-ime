@@ -32,12 +32,12 @@
 
 | 口音 | 代號 | 支援單字數 | 單字讀音數 | 支援潮語詞彙數 | 詞彙讀音數 |
 | :--- | :--- | ---: | ---: | ---: | ---: |
-| 潮州（Chaozhou） | `dieziu` | 7,495 | 8,608 | 162 | 166 |
-| 汕頭（Shantou） | `suantau` | 7,495 | 8,640 | 161 | 165 |
-| 澄海（Chenghai） | `tenghai` | 7,492 | 8,583 | 157 | 161 |
-| 饒平（Raoping） | `riaupeng` | 7,492 | 8,591 | 157 | 161 |
-| 揭陽（Jieyang） | `gekion` | 7,493 | 8,592 | 157 | 161 |
-| 潮陽（Chaoyang） | `dioion` | 7,493 | 8,589 | 157 | 161 |
+| 潮州（Teochew） | `dieziu` | 7,495 | 8,608 | 162 | 166 |
+| 汕頭（Swatow） | `suantau` | 7,495 | 8,640 | 161 | 165 |
+| 澄海（Tenghai） | `tenghai` | 7,492 | 8,583 | 157 | 161 |
+| 饒平（Jaopeng） | `riaupeng` | 7,492 | 8,591 | 157 | 161 |
+| 揭陽（Kityang） | `gekion` | 7,493 | 8,592 | 157 | 161 |
+| 潮陽（Teoyeo） | `dioion` | 7,493 | 8,589 | 157 | 161 |
 <!-- METRICS:END -->
 
 更多來源與文白標記統計請見 **[docs/METRICS.md](docs/METRICS.md)**（機器可讀 JSON：[docs/metrics.json](docs/metrics.json)）。
@@ -80,7 +80,7 @@
 │   ├── build.py                # 編譯 dist/rime/*.yaml 與 dist/releases/*.zip
 │   ├── stats.py                # 計算詞庫統計指標並自動更新文件
 │   ├── migrate_dieghv.py       # 由原版 dieghv 遷移至規範 TSV 之可重現腳本
-│   └── tests/test_pipeline.py  # 單元與整合測試
+│   └── tests/                  # 分模組單元與整合測試（common / validate / build / migrate / stats）
 ├── CONTRIBUTING.md             # 貢獻指南（涵蓋非開發者回報與 PR 開發流程）
 └── LICENSE                     # GNU General Public License v3.0
 ```

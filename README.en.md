@@ -11,7 +11,7 @@ An open-source, multi-accent **Teochew Peng'im (潮州話拼音)** input method 
 ## Features
 
 - **6 Regional Teochew Accents** generated from one unified source of truth:
-  - 潮州 Chaozhou (`dieziu`) · 汕頭 Shantou (`suantau`) · 澄海 Chenghai (`tenghai`) · 饒平 Raoping (`riaupeng`) · 揭陽 Jieyang (`gekion`) · 潮陽 Chaoyang (`dioion`)
+  - 潮州 Teochew (`dieziu`) · 汕頭 Swatow (`suantau`) · 澄海 Tenghai (`tenghai`) · 饒平 Jaopeng (`riaupeng`) · 揭陽 Kityang (`gekion`) · 潮陽 Teoyeo (`dioion`)
 - **4 Romanization Frontends** per accent (24 Rime schemas total):
   - **潮語拼音** (`<accent>`) — `dieghv` Peng'im (default)
   - **省教潮拼** (`<accent>_60`) — 1960 Guangdong Provincial Education Dept. Peng'im
@@ -32,12 +32,12 @@ An open-source, multi-accent **Teochew Peng'im (潮州話拼音)** input method 
 
 | Accent | ID | Unique Chars | Char Readings | Unique Phrases | Phrase Readings |
 | :--- | :--- | ---: | ---: | ---: | ---: |
-| Chaozhou (潮州) | `dieziu` | 7,495 | 8,608 | 162 | 166 |
-| Shantou (汕頭) | `suantau` | 7,495 | 8,640 | 161 | 165 |
-| Chenghai (澄海) | `tenghai` | 7,492 | 8,583 | 157 | 161 |
-| Raoping (饒平) | `riaupeng` | 7,492 | 8,591 | 157 | 161 |
-| Jieyang (揭陽) | `gekion` | 7,493 | 8,592 | 157 | 161 |
-| Chaoyang (潮陽) | `dioion` | 7,493 | 8,589 | 157 | 161 |
+| Teochew (潮州) | `dieziu` | 7,495 | 8,608 | 162 | 166 |
+| Swatow (汕頭) | `suantau` | 7,495 | 8,640 | 161 | 165 |
+| Tenghai (澄海) | `tenghai` | 7,492 | 8,583 | 157 | 161 |
+| Jaopeng (饒平) | `riaupeng` | 7,492 | 8,591 | 157 | 161 |
+| Kityang (揭陽) | `gekion` | 7,493 | 8,592 | 157 | 161 |
+| Teoyeo (潮陽) | `dioion` | 7,493 | 8,589 | 157 | 161 |
 <!-- METRICS:END -->
 
 See **[docs/METRICS.md](docs/METRICS.md)** for source and layer breakdowns (machine-readable JSON: [docs/metrics.json](docs/metrics.json)).
@@ -77,7 +77,7 @@ See **[docs/METRICS.md](docs/METRICS.md)** for source and layer breakdowns (mach
 │   ├── build.py                # Compiles dist/rime/*.yaml and dist/releases/*.zip
 │   ├── stats.py                # Computes lexicon metrics & updates README/METRICS.md
 │   ├── migrate_dieghv.py       # Reproducible migration script from upstream dieghv
-│   └── tests/test_pipeline.py  # Unit & integration tests
+│   └── tests/                  # Modular unit & integration tests (common / validate / build / migrate / stats)
 ├── CONTRIBUTING.md / CONTRIBUTING.en.md
 └── LICENSE                     # GNU General Public License v3.0
 ```

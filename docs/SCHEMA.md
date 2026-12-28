@@ -50,14 +50,14 @@
 
 六種口音定義於 `config/accents.json`，規範排序固定如下：
 
-| 口音代號 | 中文名稱 | 英文名稱 |
+| 口音代號 | 中文名稱 | 英文名稱（傳統潮語譯名） |
 | :--- | :--- | :--- |
-| `dieziu` | 潮州 | Chaozhou |
-| `suantau` | 汕頭 | Shantou |
-| `tenghai` | 澄海 | Chenghai |
-| `riaupeng` | 饒平 | Raoping |
-| `gekion` | 揭陽 | Jieyang |
-| `dioion` | 潮陽 | Chaoyang |
+| `dieziu` | 潮州 | Teochew |
+| `suantau` | 汕頭 | Swatow |
+| `tenghai` | 澄海 | Tenghai |
+| `riaupeng` | 饒平 | Jaopeng |
+| `gekion` | 揭陽 | Kityang |
+| `dioion` | 潮陽 | Teoyeo |
 
 **規範精簡寫法**（可由 `scripts/validate.py --fix` 自動轉換）：
 - **全部 6 種口音皆同音：** `all`
