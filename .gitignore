@@ -14,3 +14,9 @@ venv/
 Thumbs.db
 .vscode/
 .idea/
+
+# Website dependencies & generated static data/build artifacts
+website/node_modules/
+website/dist/
+website/public/data/
+
