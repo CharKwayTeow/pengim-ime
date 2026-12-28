@@ -48,3 +48,11 @@ jobs:
 
           print("All generated YAML files parsed cleanly with PyYAML.")
           EOF
+
+      - name: Publish lexicon metrics to Job Summary
+        run: |
+          {
+            echo "## 詞庫收錄統計（Lexicon Metrics）"
+            echo ""
+            python3 scripts/stats.py --format zh
+          } >> "$GITHUB_STEP_SUMMARY"

@@ -253,21 +253,26 @@ def render_default_custom_yaml(schema_ids: list[str], title: str) -> str:
 def render_install_txt(bundle_name: str, version: str, schema_ids: list[str]) -> str:
     schemas_str = ", ".join(schema_ids)
     return (
-        f"pengim-ime ({bundle_name}) — {version}\n"
-        f"Project: {PROJECT_URL}\n"
-        f"License: GPL-3.0 (forked from {UPSTREAM_URL})\n"
+        f"潮拼輸入法 pengim-ime ({bundle_name}) — {version}\n"
+        f"項目主頁 / Project: {PROJECT_URL}\n"
+        f"授權協議 / License: GPL-3.0 (forked from {UPSTREAM_URL})\n"
         f"\n"
-        f"Included Rime schema(s): {schemas_str}\n"
+        f"內含 Rime 方案 / Included schema(s): {schemas_str}\n"
         f"\n"
-        f"Quick Install:\n"
-        f"- Windows (Weasel / 小狼毫): Extract all *.yaml files into %APPDATA%\\Rime, then right-click tray icon -> 重新部署 (Redeploy).\n"
-        f"- macOS (Squirrel / 鼠鬚管): Extract all *.yaml files into ~/Library/Rime, then click Squirrel menu -> 部署 (Deploy).\n"
-        f"- Linux (Fcitx5-Rime / IBus-Rime): Extract into ~/.local/share/fcitx5/rime or ~/.config/ibus/rime, then redeploy.\n"
-        f"- Android (Fcitx5-Android + Rime plugin / Trime): Copy *.yaml files into your Rime data directory and redeploy.\n"
-        f"- iOS (Hamster 仓输入法 / 元书输入法): Import this ZIP directly via 'Import Schema from ZIP' (压缩包导入新方案) and redeploy.\n"
+        f"快速安裝（中文）：\n"
+        f"- Windows（小狼毫 Weasel）：將所有 *.yaml 解壓到 %APPDATA%\\Rime，右鍵托盤圖標 →「重新部署」。\n"
+        f"- macOS（鼠鬚管 Squirrel）：將所有 *.yaml 解壓到 ~/Library/Rime，點選菜單欄圖標 →「部署」。\n"
+        f"- Linux（Fcitx5-Rime / IBus-Rime）：解壓到 ~/.local/share/fcitx5/rime 或 ~/.config/ibus/rime 後重新部署。\n"
+        f"- Android（Fcitx5-Android + Rime 插件 / 同文 Trime）：複製 *.yaml 到 Rime 資料目錄並重新部署。\n"
+        f"- iOS（元書輸入法 / 倉輸入法 Hamster）：在 App 內選擇「壓縮包導入新方案」直接匯入本 ZIP 後重新部署。\n"
         f"\n"
-        f"Note: If you already have a customized default.custom.yaml, do NOT overwrite it—just add the schema IDs above to your existing schema_list.\n"
-        f"Full guide: {PROJECT_URL}/blob/main/docs/INSTALL.md\n"
+        f"注意：若您已有自訂的 default.custom.yaml，請勿直接覆蓋，只需將上方方案 ID 加入原有的 schema_list 即可。\n"
+        f"完整安裝指南：{PROJECT_URL}/blob/main/docs/INSTALL.md\n"
+        f"\n"
+        f"Quick Install (English):\n"
+        f"- Extract *.yaml into your Rime user folder (or import ZIP directly in iOS Hamster/Yuanshu) and Redeploy.\n"
+        f"- Do not overwrite an existing customized default.custom.yaml; merge the schema_list entries instead.\n"
+        f"- Full guide: {PROJECT_URL}/blob/main/docs/INSTALL.en.md\n"
     )
 
 

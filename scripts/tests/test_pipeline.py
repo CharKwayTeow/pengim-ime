@@ -232,5 +232,23 @@ class ValidationAndBuildIntegrationTests(unittest.TestCase):
         self.assertEqual(sim_ggn_comment("ghv2"), "gheu2")
 
 
+class MetricsTests(unittest.TestCase):
+    def test_compute_and_render_metrics(self) -> None:
+        from stats import compute_metrics, render_metrics_doc, render_summary_en, render_summary_zh
+
+        m = compute_metrics(DATA_DIR, CONFIG_DIR)
+        self.assertGreater(m["totals"]["unique_chars"], 7400)
+        self.assertGreater(m["totals"]["unique_phrases"], 150)
+        self.assertEqual(len(m["per_accent"]), 6)
+        for row in m["per_accent"]:
+            self.assertGreater(row["unique_chars"], 7400)
+            self.assertGreater(row["unique_phrases"], 100)
+
+        self.assertIn("潮州", render_summary_zh(m))
+        self.assertIn("Chaozhou", render_summary_en(m))
+        self.assertIn("by_source", str(m))
+        self.assertIn("資料來源分佈", render_metrics_doc(m))
+
+
 if __name__ == "__main__":
     unittest.main()
