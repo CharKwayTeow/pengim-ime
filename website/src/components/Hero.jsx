@@ -116,7 +116,7 @@ export default function Hero({ locale, t, meta, assetPrefix = './' }) {
         <div className="hero-plate">
           <div className="hero-artwork-wrap">
             <img
-              src={`${assetPrefix}images/chaozhou-hero.jpg`}
+              src={`${assetPrefix}images/teochew-hero.jpg`}
               width="1152"
               height="864"
               alt="Ink wash editorial illustration of Guangji Bridge and tea leaves in Teochew"
