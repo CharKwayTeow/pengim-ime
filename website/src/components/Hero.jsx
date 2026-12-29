@@ -60,7 +60,7 @@ const SPECIMENS = [
 
 const ACCENT_IDS = ['dieziu', 'suantau', 'tenghai', 'riaupeng', 'gekion', 'dioion'];
 
-export default function Hero({ locale, t, meta }) {
+export default function Hero({ locale, t, meta, assetPrefix = './' }) {
   const [specimenIdx, setSpecimenIdx] = useState(0);
   const specimen = SPECIMENS[specimenIdx];
   const script = locale === 'zh-Hans' ? 'simp' : 'trad';
@@ -76,8 +76,10 @@ export default function Hero({ locale, t, meta }) {
     <section id="top" className="hero">
       <div className="container hero-grid">
         <div>
-          <p className="hero-kicker">{t.hero.kicker}</p>
-          <h1 className="hero-title">{t.hero.title}</h1>
+          <h1 className="hero-heading">
+            <span className="hero-kicker">{t.hero.kicker}</span>
+            <span className="hero-title">{t.hero.title}</span>
+          </h1>
           <p className="hero-subtitle">{t.hero.subtitle}</p>
 
           <div className="hero-actions">
@@ -93,11 +95,11 @@ export default function Hero({ locale, t, meta }) {
 
           <div className="hero-stats">
             <div className="stat-item">
-              <span className="stat-value tabular">{totals.unique_chars.toLocaleString()}</span>
+              <span className="stat-value tabular">{totals.unique_chars.toLocaleString('en-US')}</span>
               <span className="stat-label">{t.hero.statChars}</span>
             </div>
             <div className="stat-item">
-              <span className="stat-value tabular">{totals.unique_phrases.toLocaleString()}</span>
+              <span className="stat-value tabular">{totals.unique_phrases.toLocaleString('en-US')}</span>
               <span className="stat-label">{t.hero.statPhrases}</span>
             </div>
             <div className="stat-item">
@@ -114,7 +116,9 @@ export default function Hero({ locale, t, meta }) {
         <div className="hero-plate">
           <div className="hero-artwork-wrap">
             <img
-              src="./images/chaozhou-hero.jpg"
+              src={`${assetPrefix}images/teochew-hero.jpg`}
+              width="1152"
+              height="864"
               alt="Ink wash editorial illustration of Guangji Bridge and tea leaves in Teochew"
               className="hero-artwork"
             />

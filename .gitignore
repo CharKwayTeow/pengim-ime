@@ -18,5 +18,6 @@ Thumbs.db
 # Website dependencies & generated static data/build artifacts
 website/node_modules/
 website/dist/
+website/.ssr-temp/
 website/public/data/
 

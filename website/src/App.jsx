@@ -5,10 +5,17 @@ import TypingSandbox from './components/TypingSandbox';
 import LexiconExplorer from './components/LexiconExplorer';
 import PhonologyAndMetrics from './components/PhonologyAndMetrics';
 import DownloadInstall from './components/DownloadInstall';
+import FaqAndComparison from './components/FaqAndComparison';
 import Footer from './components/Footer';
 import { T } from './i18n/translations';
+import { getAssetPrefix, getLocaleFromPathname, isNestedLocalePathname } from './lib/routes';
 
-function detectInitialLocale() {
+export function detectInitialLocale() {
+  if (typeof window === 'undefined') {
+    return 'zh-Hant';
+  }
+  const pathLocale = getLocaleFromPathname(window.location.pathname);
+  if (pathLocale) return pathLocale;
   try {
     const saved = localStorage.getItem('pengim_locale');
     if (saved && T[saved]) return saved;
@@ -22,12 +29,19 @@ function detectInitialLocale() {
   if (navLang.startsWith('zh')) {
     return 'zh-Hant';
   }
+  if (navLang.startsWith('en')) {
+    return 'en';
+  }
   return 'zh-Hant';
 }
 
-export default function App() {
-  const [locale, setLocale] = useState(detectInitialLocale);
-  const [meta, setMeta] = useState(null);
+export default function App({
+  initialLocale,
+  initialMeta = null,
+  isNestedRoute: isNestedRouteProp,
+} = {}) {
+  const [locale, setLocale] = useState(() => initialLocale || detectInitialLocale());
+  const [meta, setMeta] = useState(initialMeta);
   const [lexicon, setLexicon] = useState(null);
   const [lexiconLoading, setLexiconLoading] = useState(true);
   const [loadError, setLoadError] = useState(null);
@@ -37,6 +51,12 @@ export default function App() {
   const [selectedBundle, setSelectedBundle] = useState('dieziu');
   const [sandboxTrigger, setSandboxTrigger] = useState(null);
   const [lexiconExternalSearch, setLexiconExternalSearch] = useState(null);
+
+  const isNestedRoute =
+    typeof isNestedRouteProp === 'boolean'
+      ? isNestedRouteProp
+      : typeof window !== 'undefined' && isNestedLocalePathname(window.location.pathname);
+  const assetPrefix = getAssetPrefix(isNestedRoute);
 
   const t = T[locale] || T['zh-Hant'];
 
@@ -50,19 +70,22 @@ export default function App() {
     }
   }, [locale, t]);
 
-  // Load static build-time exported metadata + compact lexicon JSON
+  // Load static build-time exported metadata (if not pre-hydrated) + compact lexicon JSON
   useEffect(() => {
     let cancelled = false;
     async function loadData() {
       try {
-        const [metaRes, lexRes] = await Promise.all([
-          fetch('./data/meta.json'),
-          fetch('./data/lexicon.json'),
-        ]);
-        if (!metaRes.ok || !lexRes.ok) {
-          throw new Error('Failed to fetch lexicon dataset');
-        }
-        const [metaJson, lexJson] = await Promise.all([metaRes.json(), lexRes.json()]);
+        const metaPromise = initialMeta
+          ? Promise.resolve(initialMeta)
+          : fetch(`${assetPrefix}data/meta.json`).then((res) => {
+              if (!res.ok) throw new Error('Failed to fetch metadata');
+              return res.json();
+            });
+        const lexPromise = fetch(`${assetPrefix}data/lexicon.json`).then((res) => {
+          if (!res.ok) throw new Error('Failed to fetch lexicon dataset');
+          return res.json();
+        });
+        const [metaJson, lexJson] = await Promise.all([metaPromise, lexPromise]);
         if (!cancelled) {
           setMeta(metaJson);
           setLexicon(lexJson);
@@ -79,7 +102,7 @@ export default function App() {
     return () => {
       cancelled = true;
     };
-  }, []);
+  }, [assetPrefix, initialMeta]);
 
   const handleTryInSandbox = ({ pengim, accentId }) => {
     setSandboxTrigger({ pengim, accentId, ts: Date.now() });
@@ -97,7 +120,7 @@ export default function App() {
 
   return (
     <>
-      <Header locale={locale} setLocale={setLocale} t={t} />
+      <Header locale={locale} setLocale={setLocale} isNestedRoute={isNestedRoute} t={t} />
       <main>
         {loadError && (
           <div className="container" style={{ paddingTop: 16 }}>
@@ -106,7 +129,7 @@ export default function App() {
             </div>
           </div>
         )}
-        <Hero locale={locale} t={t} meta={meta} />
+        <Hero locale={locale} t={t} meta={meta} assetPrefix={assetPrefix} />
         <TypingSandbox
           locale={locale}
           t={t}
@@ -142,6 +165,7 @@ export default function App() {
           selectedBundle={selectedBundle}
           setSelectedBundle={setSelectedBundle}
         />
+        <FaqAndComparison locale={locale} />
       </main>
       <Footer locale={locale} t={t} />
     </>

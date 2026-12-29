@@ -159,16 +159,23 @@ export const TONE_SYSTEM = [
 export const T = {
   'zh-Hant': {
     htmlLang: 'zh-Hant',
-    siteTitle: '潮拼輸入法 pengim-ime — 六口音潮州話拼音詞庫與 Rime 輸入方案',
+    siteTitle: '潮拼輸入法 pengim-ime — 六口音潮州話／潮汕話拼音輸入法與 Rime 方案',
+    metaDescription:
+      '開源多口音潮州話／潮汕話拼音（潮拼 / Peng’im）輸入法與統一詞庫：覆蓋潮州、汕頭、澄海、饒平、揭陽、潮陽 6 種口音與 4 種拼寫前端（潮語拼音、省教潮拼、MTR、家己人），共 48 個 Rime 方案，支援線上試打與 Windows／macOS／Linux／Android／iOS 安裝。',
+    ogTitle: '潮拼輸入法 pengim-ime — 六口音潮州話拼音輸入法與線上試打',
+    ogDescription:
+      '開源六口音潮州話拼音（潮拼 / Peng’im）統一詞庫與 48 個 Rime 方案，支援瀏覽器直接試打、六口音反查對比與全平台一鍵下載安裝。',
+    ogImageAlt: '潮拼輸入法 pengim-ime — 六口音潮州話拼音詞庫與 Rime 輸入方案',
     brandName: '潮拼輸入法',
     nav: {
       sandbox: '線上試打',
       lexicon: '詞庫查音',
       phonology: '音系與方案',
       download: '下載與安裝',
+      faq: '常見問題',
     },
     hero: {
-      kicker: '開源潮州話拼音詞庫 · RIME 輸入方案',
+      kicker: '開源潮州話拼音輸入法與詞庫 · RIME 輸入方案',
       title: '呾家己個話，拍家己個字',
       subtitle:
         'pengim-ime 將潮州、汕頭、澄海、饒平、揭陽、潮陽六種地域口音整合為單一規範化詞庫，一次編譯出四種潮拼前端與雙聲調模式共 48 個 Rime 輸入方案，跨桌面與手機全平台開箱即用。',
@@ -309,16 +316,23 @@ export const T = {
 
   'zh-Hans': {
     htmlLang: 'zh-Hans',
-    siteTitle: '潮拼输入法 pengim-ime — 六口音潮州话拼音词库与 Rime 输入方案',
+    siteTitle: '潮拼输入法 pengim-ime — 六口音潮州话／潮汕话拼音输入法与 Rime 方案',
+    metaDescription:
+      '开源多口音潮州话／潮汕话拼音（潮拼 / Peng’im）输入法与统一词库：覆盖潮州、汕头、澄海、饶平、揭阳、潮阳 6 种口音与 4 种拼写前端（潮语拼音、省教潮拼、MTR、家己人），共 48 个 Rime 方案，支持在线试打与 Windows／macOS／Linux／Android／iOS 安装。',
+    ogTitle: '潮拼输入法 pengim-ime — 六口音潮州话拼音输入法与在线试打',
+    ogDescription:
+      '开源六口音潮州话／潮汕话拼音（潮拼 / Peng’im）统一词库与 48 个 Rime 方案，支持浏览器直接试打、六口音反查对比与全平台一键下载安装。',
+    ogImageAlt: '潮拼输入法 pengim-ime — 六口音潮州话拼音词库与 Rime 输入方案',
     brandName: '潮拼输入法',
     nav: {
       sandbox: '在线试打',
       lexicon: '词库查音',
       phonology: '音系与方案',
       download: '下载与安装',
+      faq: '常见问题',
     },
     hero: {
-      kicker: '开源潮州话拼音词库 · RIME 输入方案',
+      kicker: '开源潮州话／潮汕话拼音输入法与词库 · RIME 输入方案',
       title: '呾家己个话，拍家己个字',
       subtitle:
         'pengim-ime 将潮州、汕头、澄海、饶平、揭阳、潮阳六种地域口音整合为单一规范化词库，一次编译出四种潮拼前端与双声调模式共 48 个 Rime 输入方案，跨桌面与手机全平台开箱即用。',
@@ -459,16 +473,23 @@ export const T = {
 
   en: {
     htmlLang: 'en',
-    siteTitle: "pengim-ime — Open-Source Multi-Accent Teochew Peng'im IME & Lexicon",
+    siteTitle: "pengim-ime — Teochew Peng'im IME, 6-Accent Lexicon & Rime Keyboard",
+    metaDescription:
+      "Open-source Teochew Peng'im input method (IME) and unified 6-accent lexicon (Teochew, Swatow, Tenghai, Jaopeng, Kityang, Teoyeo) compiling 48 Rime schemas across 4 romanizations including Gaginang Peng'im, 1960 GD Peng'im, and MTR. Try typing live in your browser or install on Windows, macOS, Linux, Android, and iOS.",
+    ogTitle: "pengim-ime — Multi-Accent Teochew Peng'im IME & Live Typing Sandbox",
+    ogDescription:
+      "Type Teochew in 6 Chaoshan accents and 4 romanizations (including Gaginang Peng'im & 1960 GD Peng'im). 13,284 characters, 2,803 phrases, 48 Rime schemas — try live in your browser.",
+    ogImageAlt: "pengim-ime — Open-source multi-accent Teochew Peng'im IME and 6-accent lexicon",
     brandName: "Teochew Peng'im",
     nav: {
       sandbox: 'Try Live',
       lexicon: 'Lexicon',
       phonology: 'Phonology',
       download: 'Download',
+      faq: 'FAQ',
     },
     hero: {
-      kicker: "OPEN-SOURCE TEOCHEW LEXICON · RIME INPUT SCHEMAS",
+      kicker: "OPEN-SOURCE TEOCHEW PENG'IM IME & LEXICON · RIME SCHEMAS",
       title: 'Type Teochew in your own accent, effortlessly',
       subtitle:
         "pengim-ime unifies 6 Chaoshan regional accents—Teochew, Swatow, Tenghai, Jaopeng, Kityang, and Teoyeo—into a single canonical lexicon, compiling 48 Rime schemas across 4 romanization frontends for Windows, macOS, Linux, Android, and iOS.",
