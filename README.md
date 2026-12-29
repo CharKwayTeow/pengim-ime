@@ -1,8 +1,8 @@
 # 潮拼輸入法（pengim-ime）
 
-**中文** | [English](README.en.md)
+**中文** | [English](README.en.md) | **[線上試打與詞庫網站（繁體）](https://charkwayteow.github.io/pengim-ime/)** · [简体中文](https://charkwayteow.github.io/pengim-ime/zh-hans/) · [English Site](https://charkwayteow.github.io/pengim-ime/en/)
 
-一套開源、多口音的 **潮州話拼音（潮拼 / Peng'im）** 統一詞庫與 Rime 輸入方案建置項目，支援 **6 種潮汕口音** 與 **4 種拼音方案**，可在 Windows、macOS、Linux、Android、iOS 全平台使用。
+一套開源、多口音的 **潮州話／潮汕話拼音（潮拼 / Peng'im）** 統一詞庫與 Rime 輸入方案建置項目，支援 **6 種潮汕口音** 與 **4 種拼音方案**，可在 Windows、macOS、Linux、Android、iOS 全平台安裝，亦可在 **[專案官網](https://charkwayteow.github.io/pengim-ime/)** 直接於瀏覽器免安裝試打與反查六口音。
 
 > **傳承與 GPL-3.0 授權聲明：** `pengim-ime` 是基於 [kahaani/dieghv](https://github.com/kahaani/dieghv)（原作者騰達 / Tenda Huang，最後更新於 2019 年）獨立延續並持續維護的分支項目，完整保留原始 Git 提交歷史與 **GPL-3.0** 授權協議。相較於原版 `dieghv`，本項目主要改進包括：將六份人工分別維護的 `*.dict.yaml` 整合為單一規範化 TSV 詞庫（實踐原項目 [Issue #9](https://github.com/kahaani/dieghv/issues/9) 構想）、自動化校驗與建置腳本、自動發布各口音開箱即用 Release ZIP 壓縮包、新增「家己人潮拼（`*_ggn`）」方案、支援候選字文白/來源標記，以及修復省教潮拼 `êng` 顯示為 `êen` 的錯誤（[Issue #13](https://github.com/kahaani/dieghv/issues/13)）。
 
@@ -118,6 +118,35 @@ python3 scripts/lookup.py diff --git origin/main
 ```
 
 想補充漏字、白讀音或日常潮汕話詞彙？歡迎閱讀 **[貢獻指南（CONTRIBUTING.md）](CONTRIBUTING.md)** 與 **[詞庫規範（docs/SCHEMA.md）](docs/SCHEMA.md)**！
+
+---
+
+## 與其他開源潮州話 Rime 方案對比
+
+| 項目 | **pengim-ime（本項目）** | **[kahaani/dieghv](https://github.com/kahaani/dieghv)** | **[LPC / Teochew-Rime](https://github.com/Language-Preservation-Community/Teochew-Rime)** | **[OpenTeochew / rime-teochew](https://github.com/OpenTeochew/rime-teochew)** |
+| :--- | :--- | :--- | :--- | :--- |
+| **開源授權** | GPL-3.0 | GPL-3.0 | GPL-3.0 | Apache-2.0 |
+| **口音覆蓋** | **6 種口音**由單一規範 TSV 同源編譯（潮州／汕頭／澄海／饒平／揭陽／潮陽） | 6 種口音分別維護 6 份 `.dict.yaml`（奠基原版） | 沿用 6 口音檔＋整合 `teochew` 詞典 | 統一潮州話詞典 |
+| **拼音／羅馬字前端** | **4 套前端**：潮語拼音、省教潮拼、MTR、家己人潮拼（`*_ggn`） | 3 套前端：潮語拼音、省教潮拼、MTR | 潮語拼音、省教潮拼、MTR，並首創家己人方案（`teochew_ggn`） | **白話字（PUJ）**＋**潮州話拼音（DP）**，支援漢字／羅馬字混排 |
+| **聲調輸入** | 預設免調＋選填 **`*_tone`** 帶調版（`1–8`） | 免調 | 免調 | 數字標調自動轉聲調符號（Lua 過濾器） |
+| **反查支援** | 普通話拼音反查（`` ` ``） | 普通話拼音反查 | 普通話拼音反查 | **普通話＋英文**反查 |
+| **安裝包與線上工具** | 自動建置單口音／合集 ZIP＋**瀏覽器線上試打與六口音對比網站** | 手動部署＋配套《潮語拼音教程》 | 手動部署 | 提供建置腳本與 Lua 過濾器 |
+| **最適合情境** | 需要六口音分腔、四種潮拼（含家己人）、可選帶調與線上試打 | 參考原版設計與閱讀《潮語拼音教程》 | 參考家己人社群原始考證 | 需要**白話字（PUJ）**、羅馬字混打或**英文反查** |
+
+---
+
+## 常見問題（FAQ）
+
+- **如何在 Windows、macOS、Linux、Android 或 iOS 上輸入潮州話？**
+  先安裝對應平台的 Rime 客戶端（Windows 小狼毫、macOS 鼠鬚管或 Fcitx5-macOS、Linux Fcitx5-Rime 或 IBus-Rime、Android Fcitx5-Android＋Rime 插件或同文、iOS 元書輸入法或倉輸入法），從 [GitHub Releases](https://github.com/CharKwayTeow/pengim-ime/releases) 下載對應口音的 `pengim-ime-*.zip` 解壓（iOS 可直接壓縮包匯入）並重新部署即可；亦可直接於[線上試打台](https://charkwayteow.github.io/pengim-ime/)免安裝體驗。
+- **六種潮汕口音應該怎麼選？**
+  依日常口音選擇即可：潮州（`dieziu`，府城腔，保留 `-m/-p` 並相容新派模糊音）、汕頭（`suantau`，市區通行音）、澄海（`tenghai`，韻尾併歸 `-ng/-k/-h`、「潮」讀 `die5`）、饒平（`riaupeng`、「潮」讀 `dio5`）、揭陽（`gekion`，保留 `-m/-p`、「𨑨」讀 `tek4`）、潮陽（`dioion`，`/ɯ/` 多讀 `-u`，如「語 `ghu2`」、「事 `su7`」）。不確定時建議先試 `dieziu` 或 `suantau`，或下載 `all` 六口音合集按 `F4` 隨時切換。
+- **四種拼寫方案（潮語拼音、省教潮拼、MTR、家己人）該選哪一套？**
+  四套前端共用同一份六口音詞庫：**潮語拼音（預設）**適合日常打字（`v` 表 `/ɯ/`、`-p/-k/-h`）；**省教潮拼（`*_60`）**對應 1960 年廣東省教方案（`e/ê`、`-b/-g/-h`、`ao`）；**潮語羅馬字（`*_mtr`）**聲母接近閩南羅馬字（`p/ph/b`、`ts/tsh/j`、`ur`）；**家己人潮拼（`*_ggn`）**對應海外社群與 WhatTCSay 常用的家己人拼音（`j/ch/y`、`eu`、`ao`）。
+- **打字一定要輸入聲調嗎？是否支援簡體中文？**
+  不必強迫輸聲調。標準方案預設免調、`1–9` 固定選字；按 `F4` 或 ``Ctrl+` `` 切換至 `*_tone` 帶調方案後可選填聲調 `1–8` 精準篩選同音字。內建 OpenCC 繁簡切換，可在 `F4` 選單隨時切換繁體「漢字」與簡體「汉字」。
+- **忘記某字的潮州音或發現漏字漏詞怎麼辦？**
+  先按反引號 `` ` `` 再輸入普通話拼音（如 `` `chao ``）即可在候選列反查潮拼讀音與聲調。若發現漏字、漏詞或讀音差異，免寫程式即可提交「新增漏字／詞彙」Issue，或向 `data/characters.tsv`、`data/phrases.tsv` 提交 PR。
 
 ---
 

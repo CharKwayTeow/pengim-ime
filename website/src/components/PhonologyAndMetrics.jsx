@@ -311,10 +311,10 @@ export default function PhonologyAndMetrics({ locale, t, meta, onSelectLayer }) 
                           {acc.id}
                         </span>
                       </span>
-                      <div className="bar-track" title={`${totalReadings.toLocaleString()} ${t.phonology.readingsUnit}`}>
+                      <div className="bar-track" title={`${totalReadings.toLocaleString('en-US')} ${t.phonology.readingsUnit}`}>
                         <div className="bar-fill" style={{ width: `${pct}%` }} />
                       </div>
-                      <span className="bar-val tabular">{totalReadings.toLocaleString()}</span>
+                      <span className="bar-val tabular">{totalReadings.toLocaleString('en-US')}</span>
                     </div>
                   );
                 })}
@@ -336,7 +336,7 @@ export default function PhonologyAndMetrics({ locale, t, meta, onSelectLayer }) 
                       </span>
                       <div
                         className="bar-track"
-                        title={`${src.chars.toLocaleString()} + ${src.phrases.toLocaleString()}`}
+                        title={`${src.chars.toLocaleString('en-US')} + ${src.phrases.toLocaleString('en-US')}`}
                       >
                         <div
                           className={`bar-fill ${
@@ -345,7 +345,7 @@ export default function PhonologyAndMetrics({ locale, t, meta, onSelectLayer }) 
                           style={{ width: `${pct}%` }}
                         />
                       </div>
-                      <span className="bar-val tabular">{src.total.toLocaleString()}</span>
+                      <span className="bar-val tabular">{src.total.toLocaleString('en-US')}</span>
                     </div>
                   );
                 })}

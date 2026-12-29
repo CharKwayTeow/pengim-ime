@@ -183,8 +183,6 @@ export default function DownloadInstall({ locale, t, meta, selectedBundle, setSe
     }
   };
 
-  const steps = getInstallSteps(osTab, locale);
-
   return (
     <section id="download" className="section">
       <div className="container">
@@ -299,6 +297,7 @@ export default function DownloadInstall({ locale, t, meta, selectedBundle, setSe
                   id={`os-tab-${id}`}
                   role="tab"
                   aria-selected={osTab === id}
+                  aria-controls={`os-panel-${id}`}
                   className={`os-tab ${osTab === id ? 'is-active' : ''}`}
                   onClick={() => setOsTab(id)}
                 >
@@ -308,41 +307,58 @@ export default function DownloadInstall({ locale, t, meta, selectedBundle, setSe
               ))}
             </div>
 
-            <ol className="install-steps">
-              {steps.map((step, i) => (
-                <li key={i} className="install-step">
-                  <span className="step-num">{i + 1}</span>
-                  <div>
-                    <span>{step.text}</span>
-                    {step.link && (
-                      <a
-                        href={step.link.href}
-                        target="_blank"
-                        rel="noopener noreferrer"
-                        style={{ fontWeight: 600 }}
-                      >
-                        {step.link.label}
-                      </a>
-                    )}
-                    {step.copyPath && (
-                      <button
-                        type="button"
-                        className="path-copy"
-                        onClick={() => handleCopyPath(step.copyPath)}
-                        title="Copy path"
-                      >
-                        <span>{step.copyPath}</span>
-                        {copiedPath === step.copyPath ? (
-                          <Check size={13} style={{ color: 'var(--celadon)' }} />
-                        ) : (
-                          <Copy size={13} />
-                        )}
-                      </button>
-                    )}
-                  </div>
-                </li>
-              ))}
-            </ol>
+            {OS_TABS.map(({ id, label, client }) => {
+              const tabSteps = getInstallSteps(id, locale);
+              const isActive = osTab === id;
+              return (
+                <div
+                  key={id}
+                  id={`os-panel-${id}`}
+                  role="tabpanel"
+                  aria-labelledby={`os-tab-${id}`}
+                  hidden={!isActive}
+                >
+                  <h4 className="sr-only">
+                    {label} ({client})
+                  </h4>
+                  <ol className="install-steps">
+                    {tabSteps.map((step, i) => (
+                      <li key={i} className="install-step">
+                        <span className="step-num">{i + 1}</span>
+                        <div>
+                          <span>{step.text}</span>
+                          {step.link && (
+                            <a
+                              href={step.link.href}
+                              target="_blank"
+                              rel="noopener noreferrer"
+                              style={{ fontWeight: 600 }}
+                            >
+                              {step.link.label}
+                            </a>
+                          )}
+                          {step.copyPath && (
+                            <button
+                              type="button"
+                              className="path-copy"
+                              onClick={() => handleCopyPath(step.copyPath)}
+                              title="Copy path"
+                            >
+                              <span>{step.copyPath}</span>
+                              {copiedPath === step.copyPath ? (
+                                <Check size={13} style={{ color: 'var(--celadon)' }} />
+                              ) : (
+                                <Copy size={13} />
+                              )}
+                            </button>
+                          )}
+                        </div>
+                      </li>
+                    ))}
+                  </ol>
+                </div>
+              );
+            })}
 
             <div className="callout">
               <strong>{t.download.existingRimeWarnTitle}</strong> {t.download.existingRimeWarnBody}

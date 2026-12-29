@@ -1,8 +1,8 @@
 # pengim-ime (潮拼輸入法)
 
-[中文](README.md) | **English**
+[中文](README.md) | **English** | **[Live Typing Sandbox & Lexicon Explorer](https://charkwayteow.github.io/pengim-ime/en/)** · [繁體中文網站](https://charkwayteow.github.io/pengim-ime/) · [简体中文网站](https://charkwayteow.github.io/pengim-ime/zh-hans/)
 
-An open-source, multi-accent **Teochew Peng'im (潮州話拼音)** input method lexicon and Rime schema generator covering **6 regional accents** and **4 romanization frontends** across Windows, macOS, Linux, Android, and iOS.
+An open-source, multi-accent **Teochew Peng'im (潮州話拼音)** input method (IME), unified lexicon, and Rime schema generator covering **6 regional Chaoshan accents** and **4 romanization frontends** across Windows, macOS, Linux, Android, and iOS — plus a zero-install **[live browser typing sandbox and 6-accent lexicon explorer](https://charkwayteow.github.io/pengim-ime/en/)**.
 
 > **Lineage & GPL-3.0 Notice:** `pengim-ime` is an actively maintained, independent continuation forked from [kahaani/dieghv](https://github.com/kahaani/dieghv) (by Tenda Huang / 騰達, last updated in 2019), preserving its full Git history and **GPL-3.0** license. Major changes since upstream `dieghv` include migrating the 6 duplicated `*.dict.yaml` files into a single canonical TSV dataset ([Issue #9](https://github.com/kahaani/dieghv/issues/9)), automated validation & Rime schema/dictionary compilation, ready-to-install Release ZIP packages, support for Gaginang Peng'im (`*_ggn`), etymological/reading layer annotations, and fixing the 1960 Peng'im `êng` → `êen` comment bug ([Issue #13](https://github.com/kahaani/dieghv/issues/13)).
 
@@ -115,6 +115,35 @@ python3 scripts/lookup.py diff --git origin/main
 ```
 
 Want to add missing characters, colloquial readings, or Teochew phrases? See **[CONTRIBUTING.en.md](CONTRIBUTING.en.md)** and **[docs/SCHEMA.en.md](docs/SCHEMA.en.md)**.
+
+---
+
+## Comparison with Other Teochew Rime Projects
+
+| Feature | **pengim-ime** (this project) | **[kahaani/dieghv](https://github.com/kahaani/dieghv)** | **[LPC / Teochew-Rime](https://github.com/Language-Preservation-Community/Teochew-Rime)** | **[OpenTeochew / rime-teochew](https://github.com/OpenTeochew/rime-teochew)** |
+| :--- | :--- | :--- | :--- | :--- |
+| **License** | GPL-3.0 | GPL-3.0 | GPL-3.0 | Apache-2.0 |
+| **Regional Accents** | **6 accents** compiled from 1 canonical TSV (`dieziu`, `suantau`, `tenghai`, `riaupeng`, `gekion`, `dioion`) | 6 accents in 6 separate `.dict.yaml` files (original foundation) | 6 `dieghv` accent files + unified `teochew` dict | Unified Teochew dictionary |
+| **Romanization Systems** | **4 frontends**: `dieghv`, 1960 GD Peng'im, MTR, Gaginang (`*_ggn`) | 3 frontends: `dieghv`, 1960 GD, MTR | `dieghv`, 1960 GD, MTR, plus pioneered Gaginang (`teochew_ggn`) | **PUJ (Pe̍h-ūe-jī)** + **DP (Peng'im)**, with mixed Hanzi/romanization output |
+| **Tone Input** | Toneless default + optional **`*_tone`** schemas (`1–8`) | Toneless | Toneless | Tone numbers with auto-diacritics (via Lua filters) |
+| **Reverse Lookup** | Mandarin Pinyin (`` ` ``) | Mandarin Pinyin | Mandarin Pinyin | **Mandarin + English** reverse lookup |
+| **Packaging & Web Tools** | Prebuilt flat per-accent Release ZIPs + **live browser sandbox & 6-accent lexicon comparator** | Manual repo install + *Gatian* tutorial | Manual repo install | Build/release scripts + Lua filters |
+| **Best fit when you want…** | All 6 Chaoshan accents, 4 Peng'im variants (incl. Gaginang), optional tones, and zero-setup browser tryout | The original reference repo and *Gatian* Peng'im tutorial | Original Gaginang community curation | **PUJ (Pe̍h-ūe-jī)**, mixed romanization typing, or **English reverse lookup** |
+
+---
+
+## Frequently Asked Questions (FAQ)
+
+- **How do I type Teochew on Windows, macOS, Linux, Android, or iOS?**
+  Install a Rime client for your OS — Weasel (Windows), Squirrel or Fcitx5-macOS (macOS), Fcitx5-Rime or IBus-Rime (Linux), Fcitx5-Android with the Rime plugin or Trime (Android), or Hamster / 元書輸入法 (iOS) — then download a ready-to-install `pengim-ime-*.zip` from [GitHub Releases](https://github.com/CharKwayTeow/pengim-ime/releases), extract (or import on iOS), and Redeploy. You can also test all 6 accents and 4 romanizations immediately in the [live browser sandbox](https://charkwayteow.github.io/pengim-ime/en/).
+- **Which of the 6 Chaoshan accents should I choose?**
+  Pick the variety closest to how you speak: Teochew (`dieziu`, prefectural standard preserving `-m/-p` with modern fuzzy `-ng/-k`), Swatow (`suantau`, urban coastal variety), Tenghai (`tenghai`, velarized `-ng/-k/-h` codas and `潮 die5`), Jaopeng (`riaupeng`, northeastern variety with `潮 dio5`), Kityang (`gekion`, Rongcheng variety with `-m/-p` and `𨑨 tek4`), or Teoyeo (`dioion`, Lianjiang variety with `-u` for `/ɯ/` such as `語 ghu2` and `事 su7`). If unsure, start with `dieziu` or `suantau`, or download `-all.zip` and switch anytime via `F4`.
+- **Which romanization frontend should I use (`dieghv`, 1960 GD, MTR, or Gaginang)?**
+  All 4 frontends share the same 6-accent lexicon: **潮語拼音 (`dieghv`, default)** for everyday ASCII typing (`v` for `/ɯ/`, `-p/-k/-h`); **省教潮拼 (`*_60`)** for the 1960 Guangdong Provincial Education Department scheme (`e/ê`, `-b/-g/-h`, `ao`); **潮語羅馬字 (`*_mtr`)** for POJ/Hokkien-like stops (`p/ph/b`, `ts/tsh/j`, `ur`); or **家己人潮拼 (`*_ggn`)** for Gaginang / WhatTCSay spelling (`j/ch/y`, `eu`, `ao`).
+- **Do I have to type tones, and does it support Simplified Chinese?**
+  No — standard schemas are toneless by default so keys `1–9` select candidates directly. Press `F4` or ``Ctrl+` `` to switch to any `*_tone` schema for optional tone-digit (`1–8`) filtering. Traditional/Simplified switching via OpenCC is built in via `F4`.
+- **What if I forget a Teochew reading or find a missing word?**
+  Prefix any Mandarin Pinyin query with a backtick (e.g. `` `chao ``) to reverse-lookup its Teochew Peng'im reading and tone. To add missing words or regional readings, open a **Missing Entry** issue on GitHub (no coding required) or submit a PR to `data/characters.tsv` / `data/phrases.tsv`.
 
 ---
 

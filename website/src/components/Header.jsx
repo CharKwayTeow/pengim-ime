@@ -1,13 +1,8 @@
 import React, { useState } from 'react';
 import { Github, Menu, X } from 'lucide-react';
+import { LOCALE_ROUTES, getRelativeLocaleHref } from '../lib/routes';
 
-const LOCALES = [
-  { id: 'zh-Hant', label: '繁體' },
-  { id: 'zh-Hans', label: '简体' },
-  { id: 'en', label: 'EN' },
-];
-
-export default function Header({ locale, setLocale, t }) {
+export default function Header({ locale, setLocale, isNestedRoute = false, t }) {
   const [menuOpen, setMenuOpen] = useState(false);
 
   const navItems = [
@@ -15,7 +10,22 @@ export default function Header({ locale, setLocale, t }) {
     { href: '#lexicon', label: t.nav.lexicon },
     { href: '#phonology', label: t.nav.phonology },
     { href: '#download', label: t.nav.download },
+    { href: '#faq', label: t.nav.faq },
   ];
+
+  const handleLocaleClick = (event, targetLocale) => {
+    if (targetLocale === locale) {
+      event.preventDefault();
+      return;
+    }
+    // In Vite dev server, separate static locale subdirectories do not exist yet,
+    // so toggle in-memory state; in production builds, let the browser follow
+    // the real static locale URL (/, /zh-hans/, /en/).
+    if (import.meta.env.DEV) {
+      event.preventDefault();
+      setLocale(targetLocale);
+    }
+  };
 
   return (
     <header className="site-header">
@@ -39,20 +49,25 @@ export default function Header({ locale, setLocale, t }) {
         </nav>
 
         <div className="header-actions">
-          <div className="locale-switcher" role="group" aria-label="Language switcher">
-            {LOCALES.map((loc) => (
-              <button
-                key={loc.id}
-                type="button"
-                id={`locale-btn-${loc.id}`}
-                className={`locale-btn ${locale === loc.id ? 'is-active' : ''}`}
-                onClick={() => setLocale(loc.id)}
-                aria-pressed={locale === loc.id}
-              >
-                {loc.label}
-              </button>
-            ))}
-          </div>
+          <nav className="locale-switcher" aria-label="Language switcher">
+            {LOCALE_ROUTES.map((loc) => {
+              const active = locale === loc.id;
+              return (
+                <a
+                  key={loc.id}
+                  id={`locale-btn-${loc.id}`}
+                  href={getRelativeLocaleHref(isNestedRoute, loc.id)}
+                  hrefLang={loc.hrefLang}
+                  lang={loc.htmlLang}
+                  className={`locale-btn ${active ? 'is-active' : ''}`}
+                  aria-current={active ? 'page' : undefined}
+                  onClick={(e) => handleLocaleClick(e, loc.id)}
+                >
+                  {loc.label}
+                </a>
+              );
+            })}
+          </nav>
 
           <a
             href="https://github.com/CharKwayTeow/pengim-ime"
