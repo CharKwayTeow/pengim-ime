@@ -7,9 +7,11 @@ import argparse
 import hashlib
 import re
 import shutil
+import stat
+import struct
 import sys
 import zipfile
-from datetime import datetime, timezone
+from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
 from common import (
@@ -337,6 +339,54 @@ def render_install_txt(bundle_name: str, version: str, schema_ids: list[str]) ->
     )
 
 
+# Legacy MS-DOS ZIP headers carry no timezone, so naive extractors (notably
+# Windows File Explorer and PowerShell Expand-Archive) interpret them as local
+# time. Shifting the DOS timestamp back by 14 hours guarantees extracted files
+# stay in the past even in UTC-12 (with 2 hours of headroom for DST and client
+# clock skew), avoiding Rime/Weasel's infinite maintenance loop on future mtimes.
+ZIP_DOS_UTC_OFFSET = timedelta(hours=14)
+# Small safety margin on the UTC Info-ZIP Extended Timestamp (0x5455) field to
+# absorb minor client clock skew on extractors that honor UTC timestamps (macOS
+# Archive Utility/ditto, Linux unzip, 7-Zip).
+ZIP_UT_CLOCK_SKEW_BUFFER = timedelta(minutes=5)
+ZIP_EXTENDED_TIMESTAMP_ID = 0x5455
+
+
+def make_zip_info(arcname: str, build_time: datetime) -> zipfile.ZipInfo:
+    """Create a ZipInfo with UTC-12-safe DOS and Info-ZIP 0x5455 UTC timestamps."""
+    utc_time = (
+        build_time.replace(tzinfo=timezone.utc)
+        if build_time.tzinfo is None
+        else build_time.astimezone(timezone.utc)
+    )
+    dos_dt = utc_time - ZIP_DOS_UTC_OFFSET
+    # MS-DOS timestamps have 2-second granularity (even seconds only).
+    dos_tuple = (
+        dos_dt.year,
+        dos_dt.month,
+        dos_dt.day,
+        dos_dt.hour,
+        dos_dt.minute,
+        dos_dt.second & ~1,
+    )
+    info = zipfile.ZipInfo(filename=arcname, date_time=dos_tuple)
+    info.compress_type = zipfile.ZIP_DEFLATED
+    info.create_system = 3  # Unix, so POSIX mode bits in external_attr apply
+    info.external_attr = (stat.S_IFREG | 0o644) << 16
+    unix_ts = int((utc_time - ZIP_UT_CLOCK_SKEW_BUFFER).timestamp())
+    # Info-ZIP Extended Timestamp (0x5455): header ID, payload size (5),
+    # flags=0x01 (mtime in both local & central headers), uint32 UTC mtime.
+    info.extra = struct.pack("<HHBI", ZIP_EXTENDED_TIMESTAMP_ID, 5, 1, unix_ts)
+    return info
+
+
+def _write_zip_entry(
+    zf: zipfile.ZipFile, arcname: str, data: bytes | str, build_time: datetime
+) -> None:
+    payload = data.encode("utf-8") if isinstance(data, str) else data
+    zf.writestr(make_zip_info(arcname, build_time), payload)
+
+
 def sha256_file(path: Path) -> str:
     h = hashlib.sha256()
     with path.open("rb") as f:
@@ -351,6 +401,7 @@ def build_all(
     out_dir: Path = REPO_ROOT / "dist" / "rime",
     release_dir: Path | None = None,
     version: str | None = None,
+    build_time: datetime | None = None,
 ) -> dict[str, int]:
     errors, _ = validate_dataset(data_dir=data_dir, config_dir=config_dir)
     if errors:
@@ -358,8 +409,15 @@ def build_all(
             print(f"ERROR: {err}", file=sys.stderr)
         raise RuntimeError(f"Refusing to build: {len(errors)} validation error(s).")
 
+    if build_time is None:
+        build_utc = datetime.now(timezone.utc)
+    elif build_time.tzinfo is None:
+        build_utc = build_time.replace(tzinfo=timezone.utc)
+    else:
+        build_utc = build_time.astimezone(timezone.utc)
+
     if not version:
-        version = datetime.now(timezone.utc).strftime("%Y.%m.%d")
+        version = build_utc.strftime("%Y.%m.%d")
 
     accents = load_accents(config_dir)
     frontends = load_frontends(config_dir)
@@ -421,6 +479,7 @@ def build_all(
             shutil.rmtree(release_dir)
         release_dir.mkdir(parents=True, exist_ok=True)
         license_path = REPO_ROOT / "LICENSE"
+        license_bytes = license_path.read_bytes() if license_path.exists() else None
         checksums: list[str] = []
 
         # All-in-one bundle
@@ -428,13 +487,15 @@ def build_all(
         all_zip_path = release_dir / all_zip_name
         with zipfile.ZipFile(all_zip_path, "w", compression=zipfile.ZIP_DEFLATED) as zf:
             for yaml_file in sorted(out_dir.glob("*.yaml")):
-                zf.write(yaml_file, arcname=yaml_file.name)
-            zf.writestr(
+                _write_zip_entry(zf, yaml_file.name, yaml_file.read_bytes(), build_utc)
+            _write_zip_entry(
+                zf,
                 "INSTALL.txt",
                 render_install_txt("all accents", version, all_schema_ids),
+                build_utc,
             )
-            if license_path.exists():
-                zf.write(license_path, arcname="LICENSE")
+            if license_bytes is not None:
+                _write_zip_entry(zf, "LICENSE", license_bytes, build_utc)
         checksums.append(f"{sha256_file(all_zip_path)}  {all_zip_name}")
         zips_created += 1
 
@@ -445,28 +506,31 @@ def build_all(
             zip_path = release_dir / zip_name
             accent_schemas = schemas_by_accent[aid]
             with zipfile.ZipFile(zip_path, "w", compression=zipfile.ZIP_DEFLATED) as zf:
-                zf.write(out_dir / f"{aid}.dict.yaml", arcname=f"{aid}.dict.yaml")
+                dict_file = out_dir / f"{aid}.dict.yaml"
+                _write_zip_entry(zf, dict_file.name, dict_file.read_bytes(), build_utc)
                 for sid in accent_schemas:
-                    zf.write(
-                        out_dir / f"{sid}.schema.yaml",
-                        arcname=f"{sid}.schema.yaml",
-                    )
-                zf.writestr(
+                    schema_file = out_dir / f"{sid}.schema.yaml"
+                    _write_zip_entry(zf, schema_file.name, schema_file.read_bytes(), build_utc)
+                _write_zip_entry(
+                    zf,
                     "default.custom.yaml",
                     render_default_custom_yaml(
                         accent_schemas, f"{accent['zh_name']} / {accent['en_name']}"
                     ),
+                    build_utc,
                 )
-                zf.writestr(
+                _write_zip_entry(
+                    zf,
                     "INSTALL.txt",
                     render_install_txt(
                         f"{accent['zh_name']} ({accent['en_name']})",
                         version,
                         accent_schemas,
                     ),
+                    build_utc,
                 )
-                if license_path.exists():
-                    zf.write(license_path, arcname="LICENSE")
+                if license_bytes is not None:
+                    _write_zip_entry(zf, "LICENSE", license_bytes, build_utc)
             checksums.append(f"{sha256_file(zip_path)}  {zip_name}")
             zips_created += 1
 
