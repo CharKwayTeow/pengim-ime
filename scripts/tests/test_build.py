@@ -6,10 +6,13 @@ import contextlib
 import hashlib
 import io
 import re
+import stat
+import struct
 import sys
 import tempfile
 import unittest
 import zipfile
+from datetime import datetime, timedelta, timezone
 from pathlib import Path
 from unittest import mock
 
@@ -19,10 +22,14 @@ if str(SCRIPTS_DIR) not in sys.path:
 
 import build
 from build import (
+    ZIP_DOS_UTC_OFFSET,
+    ZIP_EXTENDED_TIMESTAMP_ID,
+    ZIP_UT_CLOCK_SKEW_BUFFER,
     adapt_coda_merger,
     adapt_rule_for_tones,
     build_all,
     format_dict_code,
+    make_zip_info,
     render_default_custom_yaml,
     render_dict_yaml,
     render_install_txt,
@@ -211,6 +218,51 @@ class BuildUnitTests(unittest.TestCase):
         self.assertIn("快速安裝（中文）", install)
         self.assertIn("Quick Install (English)", install)
 
+    def test_make_zip_info_timezone_safe_timestamps(self) -> None:
+        # 2026-12-28 22:41:13 UTC (odd second tests DOS 2-second rounding)
+        build_utc = datetime(2026, 12, 28, 22, 41, 13, tzinfo=timezone.utc)
+        info = make_zip_info("dieziu.schema.yaml", build_utc)
+
+        self.assertEqual(info.filename, "dieziu.schema.yaml")
+        self.assertEqual(info.compress_type, zipfile.ZIP_DEFLATED)
+        self.assertEqual(info.create_system, 3)
+        self.assertEqual(info.external_attr, (stat.S_IFREG | 0o644) << 16)
+
+        # DOS timestamp must be 14h behind UTC and even-second aligned
+        expected_dos = build_utc - ZIP_DOS_UTC_OFFSET
+        self.assertEqual(
+            info.date_time,
+            (
+                expected_dos.year,
+                expected_dos.month,
+                expected_dos.day,
+                expected_dos.hour,
+                expected_dos.minute,
+                expected_dos.second & ~1,
+            ),
+        )
+        # Even if interpreted as local time in UTC-12 (westernmost timezone),
+        # extracted mtime must remain strictly in the past relative to build_utc.
+        utc_minus_12 = timezone(timedelta(hours=-12))
+        extracted_in_utc_minus_12 = datetime(*info.date_time, tzinfo=utc_minus_12)
+        self.assertLess(extracted_in_utc_minus_12, build_utc)
+
+        # Info-ZIP 0x5455 UTC extended timestamp carries build_utc - 5m
+        header_id, size, flags, unix_ts = struct.unpack("<HHBI", info.extra)
+        self.assertEqual(header_id, ZIP_EXTENDED_TIMESTAMP_ID)
+        self.assertEqual(size, 5)
+        self.assertEqual(flags, 1)
+        self.assertEqual(unix_ts, int((build_utc - ZIP_UT_CLOCK_SKEW_BUFFER).timestamp()))
+
+        # Non-UTC aware and naive datetimes normalize identically to UTC
+        pst = timezone(timedelta(hours=-8))
+        info_from_pst = make_zip_info("dieziu.schema.yaml", build_utc.astimezone(pst))
+        info_from_naive = make_zip_info("dieziu.schema.yaml", build_utc.replace(tzinfo=None))
+        self.assertEqual(info_from_pst.date_time, info.date_time)
+        self.assertEqual(info_from_pst.extra, info.extra)
+        self.assertEqual(info_from_naive.date_time, info.date_time)
+        self.assertEqual(info_from_naive.extra, info.extra)
+
 
 class FrontendOrthographyTests(unittest.TestCase):
     """Execute actual Rime rules from config/frontends.json to guard against regex regressions."""
@@ -340,6 +392,7 @@ class BuildIntegrationTests(unittest.TestCase):
             rel_dir.mkdir(parents=True)
             (rel_dir / "stale.zip").write_text("stale", encoding="utf-8")
 
+            before_build_utc = datetime.now(timezone.utc)
             stats = build_all(
                 data_dir=DATA_DIR,
                 config_dir=CONFIG_DIR,
@@ -347,6 +400,7 @@ class BuildIntegrationTests(unittest.TestCase):
                 release_dir=rel_dir,
                 version="v0.1.0-test",
             )
+            after_build_utc = datetime.now(timezone.utc)
             self.assertEqual(stats, {"dicts": 6, "schemas": 48, "zips": 7})
             self.assertFalse((out_dir / "stale.yaml").exists())
             self.assertFalse((rel_dir / "stale.zip").exists())
@@ -400,6 +454,7 @@ class BuildIntegrationTests(unittest.TestCase):
             # Verify all 7 flat ZIP bundles and SHA256SUMS.txt cryptographic integrity
             sums_lines = (rel_dir / "SHA256SUMS.txt").read_text(encoding="utf-8").strip().splitlines()
             self.assertEqual(len(sums_lines), 7)
+            utc_minus_12 = timezone(timedelta(hours=-12))
             for line in sums_lines:
                 digest, zip_name = line.split("  ", 1)
                 zip_path = rel_dir / zip_name
@@ -415,6 +470,23 @@ class BuildIntegrationTests(unittest.TestCase):
                     self.assertIn("default.custom.yaml", names)
                     self.assertIn("INSTALL.txt", names)
                     self.assertIn("LICENSE", names)
+                    for info in zf.infolist():
+                        self.assertEqual(info.compress_type, zipfile.ZIP_DEFLATED)
+                        # Naive DOS timestamp must never land in the future, even in UTC-12
+                        dos_in_utc_minus_12 = datetime(*info.date_time, tzinfo=utc_minus_12)
+                        self.assertLess(dos_in_utc_minus_12, before_build_utc)
+                        # Info-ZIP 0x5455 UTC extended timestamp must exist and be strictly <= build time
+                        self.assertEqual(len(info.extra), 9)
+                        header_id, size, flags, unix_ts = struct.unpack("<HHBI", info.extra)
+                        self.assertEqual(header_id, ZIP_EXTENDED_TIMESTAMP_ID)
+                        self.assertEqual(size, 5)
+                        self.assertEqual(flags, 1)
+                        self.assertLessEqual(
+                            unix_ts, int((after_build_utc - ZIP_UT_CLOCK_SKEW_BUFFER).timestamp())
+                        )
+                        self.assertGreaterEqual(
+                            unix_ts, int((before_build_utc - ZIP_UT_CLOCK_SKEW_BUFFER).timestamp()) - 1
+                        )
 
             # Spot-check per-accent ZIP contents (4 standard + 4 tone schemas) & traditional name
             dz_zip = rel_dir / "pengim-ime-v0.1.0-test-dieziu.zip"
@@ -440,6 +512,40 @@ class BuildIntegrationTests(unittest.TestCase):
                 install_txt = zf.read("INSTALL.txt").decode("utf-8")
                 self.assertIn("潮州 (Teochew)", install_txt)
                 self.assertIn("dieziu_tone", install_txt)
+
+    def test_release_zips_reproducible_with_fixed_build_time(self) -> None:
+        fixed_time = datetime(2026, 12, 28, 22, 41, 12, tzinfo=timezone.utc)
+        with tempfile.TemporaryDirectory() as tmp:
+            tmp_data = Path(tmp) / "data"
+            write_tsv(
+                tmp_data / "characters.tsv",
+                CHAR_COLUMNS,
+                [LexiconEntry("潮", "die5", "all")],
+            )
+            write_tsv(tmp_data / "phrases.tsv", PHRASE_COLUMNS, [])
+
+            rel_a = Path(tmp) / "rel_a"
+            rel_b = Path(tmp) / "rel_b"
+            build_all(
+                data_dir=tmp_data,
+                config_dir=CONFIG_DIR,
+                out_dir=Path(tmp) / "out_a",
+                release_dir=rel_a,
+                version="v0.1.1-test",
+                build_time=fixed_time,
+            )
+            build_all(
+                data_dir=tmp_data,
+                config_dir=CONFIG_DIR,
+                out_dir=Path(tmp) / "out_b",
+                release_dir=rel_b,
+                version="v0.1.1-test",
+                build_time=fixed_time,
+            )
+            self.assertEqual(
+                (rel_a / "SHA256SUMS.txt").read_text(encoding="utf-8"),
+                (rel_b / "SHA256SUMS.txt").read_text(encoding="utf-8"),
+            )
 
     def test_cli_main_builds_without_release_zips_and_default_version(self) -> None:
         with tempfile.TemporaryDirectory() as tmp:
