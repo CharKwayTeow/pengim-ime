@@ -1,0 +1,46 @@
+cff-version: 1.2.0
+type: software
+title: "pengim-ime: Multi-Accent Teochew Peng'im IME and Unified Lexicon"
+message: >-
+  If you use pengim-ime, its Rime input schemas, or its canonical 6-accent
+  Teochew Peng'im lexicon in your research or project, please cite it using
+  the metadata from this file.
+authors:
+  - family-names: Lim
+    given-names: Wat
+    alias: CharKwayTeow
+repository-code: "https://github.com/CharKwayTeow/pengim-ime"
+url: "https://charkwayteow.github.io/pengim-ime/"
+abstract: >-
+  An open-source, multi-accent Teochew Peng'im (潮州話拼音) unified canonical
+  TSV lexicon and zero-dependency Rime schema compiler covering 6 regional
+  Teochew accents (Teochew/dieziu, Swatow/suantau, Tenghai/tenghai,
+  Jaopeng/riaupeng, Kityang/gekion, Teoyeo/dioion) and 4 romanization
+  frontends (dieghv Peng'im, 1960 Guangdong Provincial Education Department
+  Peng'im, Modern Teochew Romanization, and Gaginang Peng'im) in both toneless
+  and optional tone-enabled modes (48 Rime schemas total), accompanied by an
+  interactive browser typing sandbox and 6-accent phonological comparator.
+keywords:
+  - Teochew
+  - Peng'im
+  - 潮州話
+  - 潮拼
+  - Southern Min
+  - Min Nan
+  - Chinese dialects
+  - input method
+  - IME
+  - Rime
+  - lexicon
+  - phonology
+  - open data
+license: GPL-3.0
+references:
+  - type: software
+    title: "dieghv: 潮语拼音输入法 (Rime schema for Teochew dialect)"
+    authors:
+      - family-names: Huang
+        given-names: Tenda
+        alias: kahaani
+    repository-code: "https://github.com/kahaani/dieghv"
+    license: GPL-3.0
