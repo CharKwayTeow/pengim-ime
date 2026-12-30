@@ -1,5 +1,7 @@
 # 潮拼輸入法（pengim-ime）
 
+[![DOI](https://zenodo.org/badge/github/1515605067.svg)](https://doi.org/10.5281/zenodo.25778430)
+
 **中文** | [English](README.en.md) | **[線上試打與詞庫網站（繁體）](https://charkwayteow.github.io/pengim-ime/)** · [简体中文](https://charkwayteow.github.io/pengim-ime/zh-hans/) · [English Site](https://charkwayteow.github.io/pengim-ime/en/)
 
 一套開源、多口音的 **潮州話／潮汕話拼音（潮拼 / Peng'im）** 統一詞庫與 Rime 輸入方案建置項目，支援 **6 種潮汕口音** 與 **4 種拼音方案**，可在 Windows、macOS、Linux、Android、iOS 全平台安裝，亦可在 **[專案官網](https://charkwayteow.github.io/pengim-ime/)** 直接於瀏覽器免安裝試打與反查六口音。

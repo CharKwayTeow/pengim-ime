@@ -1,5 +1,7 @@
 # pengim-ime (潮拼輸入法)
 
+[![DOI](https://zenodo.org/badge/github/1515605067.svg)](https://doi.org/10.5281/zenodo.25778430)
+
 [中文](README.md) | **English** | **[Live Typing Sandbox & Lexicon Explorer](https://charkwayteow.github.io/pengim-ime/en/)** · [繁體中文網站](https://charkwayteow.github.io/pengim-ime/) · [简体中文网站](https://charkwayteow.github.io/pengim-ime/zh-hans/)
 
 An open-source, multi-accent **Teochew Peng'im (潮州話拼音)** input method (IME), unified lexicon, and Rime schema generator covering **6 regional Chaoshan accents** and **4 romanization frontends** across Windows, macOS, Linux, Android, and iOS — plus a zero-install **[live browser typing sandbox and 6-accent lexicon explorer](https://charkwayteow.github.io/pengim-ime/en/)**.

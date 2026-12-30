@@ -101,9 +101,18 @@ export default function Footer({ locale, t }) {
 
         <div className="footer-bottom">
           <span>{t.footer.licenseNote}</span>
-          <a href={`${REPO_URL}/blob/main/LICENSE`} target="_blank" rel="noopener noreferrer">
-            LICENSE (GPL-3.0)
-          </a>
+          <span style={{ display: 'inline-flex', alignItems: 'center', gap: 14, flexWrap: 'wrap' }}>
+            <a
+              href="https://doi.org/10.5281/zenodo.25778430"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              DOI: 10.5281/zenodo.25778430
+            </a>
+            <a href={`${REPO_URL}/blob/main/LICENSE`} target="_blank" rel="noopener noreferrer">
+              LICENSE (GPL-3.0)
+            </a>
+          </span>
         </div>
       </div>
     </footer>

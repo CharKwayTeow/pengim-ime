@@ -11,6 +11,7 @@ authors:
     alias: CharKwayTeow
 repository-code: "https://github.com/CharKwayTeow/pengim-ime"
 url: "https://charkwayteow.github.io/pengim-ime/"
+doi: 10.5281/zenodo.25778430
 abstract: >-
   An open-source, multi-accent Teochew Peng'im (潮州話拼音) unified canonical
   TSV lexicon and zero-dependency Rime schema compiler covering 6 regional
